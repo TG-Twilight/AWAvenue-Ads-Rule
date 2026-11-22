@@ -34,6 +34,13 @@ def format_ip(List):
         ip.append(ip_lines)
     return ip
 
+def format_ip6(List):
+    ip6 = []
+    for line in List:
+        ip6_lines = f"IP6-CIDR,{line.strip()},reject"
+        ip6.append(ip6_lines)
+    return ip6
+
 def build(rule):
-    list = format_ip(rule.ip_list) + format_domain(rule.domain_list) + format_suffix(rule.suffix_list) + format_keyword(rule.keyword_list) + format_regex(rule.regex_list)
+    list = format_ip(rule.ip_list) + format_ip6(rule.ip6_list) + format_domain(rule.domain_list) + format_suffix(rule.suffix_list) + format_keyword(rule.keyword_list) + format_regex(rule.regex_list)
     return {'list': list, 'suffix': '.list', 'comment': '#', 'total': len(list)}

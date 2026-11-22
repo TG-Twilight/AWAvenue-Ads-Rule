@@ -43,10 +43,17 @@ def format_regex(List):
 def format_ip(List):
     ip = []
     for line in List:
-        ip_lines = f"IP-CIDR,{line.strip()},REJECT,pre-matching"
+        ip_lines = f"IP-CIDR,{line.strip()},REJECT,no-resolve,pre-matching"
         ip.append(ip_lines)
     return ip
 
+def format_ip6(List):
+    ip6 = []
+    for line in List:
+        ip6_lines = f"IP-CIDR6,{line.strip()},REJECT,no-resolve,pre-matching"
+        ip6.append(ip6_lines)
+    return ip6
+
 def build(rule):
-    list = format_ip(rule.ip_list) + format_domain(rule.domain_list) + format_suffix(rule.suffix_list) + format_keyword(rule.keyword_list) + format_regex(rule.regex_list)
+    list = format_ip(rule.ip_list) + format_ip6(rule.ip6_list) + format_domain(rule.domain_list) + format_suffix(rule.suffix_list) + format_keyword(rule.keyword_list) + format_regex(rule.regex_list)
     return {'list': format_comments() + list, 'suffix': '.module', 'comment': '', 'total': len(list)}
