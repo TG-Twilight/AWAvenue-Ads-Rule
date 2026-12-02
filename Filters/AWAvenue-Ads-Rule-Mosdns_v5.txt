@@ -1,9 +1,9 @@
 #Title: AWAvenue Ads Rule
 #--------------------------------------
-#Total lines: 985
+#Total lines: 984
 #Version: 1.7.9-release
-#Update time: 2026-11-23 00:33:15 UTC+8
-#Update content: IP规则补充no-resolve并修正IPv6与正则输出#221，感谢@hhh2210
+#Update time: 2026-12-02 11:21:54 UTC+8
+#Update content: 移除误杀抖音图片的字节通用图片CDN域名p3-tt.byteimg.com fix #222，感谢@ashanzzz
 
 #Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 #License: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
@@ -666,7 +666,6 @@ full:p2pupdate.gamedl.qq.com
 full:p2pupgrade.gamedl.qq.com
 full:p3-be-pack-sign.pglstatp-toutiao.com
 full:p3-lm.adkwai.com
-full:p3-tt.byteimg.com
 full:p4-be-pack-sign.pglstatp-toutiao.com
 full:p5-be-pack-sign.pglstatp-toutiao.com
 full:p6-be-pack-sign.pglstatp-toutiao.com

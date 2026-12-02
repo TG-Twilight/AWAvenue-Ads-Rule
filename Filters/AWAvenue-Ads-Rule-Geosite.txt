@@ -667,7 +667,6 @@ full:p2pupdate.gamedl.qq.com
 full:p2pupgrade.gamedl.qq.com
 full:p3-be-pack-sign.pglstatp-toutiao.com
 full:p3-lm.adkwai.com
-full:p3-tt.byteimg.com
 full:p4-be-pack-sign.pglstatp-toutiao.com
 full:p5-be-pack-sign.pglstatp-toutiao.com
 full:p6-be-pack-sign.pglstatp-toutiao.com
