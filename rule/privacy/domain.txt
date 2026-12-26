@@ -207,6 +207,7 @@ udc.yahoo.com
 udcm.yahoo.com
 uedas.qidian.com
 ulog-sdk.gifshow.com
+ulog-sdk.ksapisrv.com
 ulogjs.gifshow.com
 ulogs.umeng.com
 ulogs.umengcloud.com
@@ -215,6 +216,7 @@ umengjmacs.m.taobao.com
 umini.shujupie.com
 union-mlog.bigda.com
 union-record.oss-cn-zhangjiakou.aliyuncs.com
+union.eff.qq.com
 upc.zztfly.com
 utoken.umeng.com
 virusinfo-cloudscan-cn.heytapmobi.com
