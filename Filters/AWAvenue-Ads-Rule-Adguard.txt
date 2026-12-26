@@ -1,8 +1,8 @@
 !Title: AWAvenue Ads Rule
 !--------------------------------------
 !Total lines: 1000
-!Version: 1.7.9-release
-!Update time: 2026-12-26 14:10:00 UTC+8
+!Version: 1.8.0-release
+!Update time: 2026-12-26 14:43:02 UTC+8
 !Update content: 新增拦截领页、旺脉、优量汇、Sigmob、泛为等广告SDK请求域名#225，感谢@lidecpu
 
 !Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
