@@ -805,4 +805,40 @@ Build:
 
 ---
 
+## 1.8.0-release：12月26日，2026年
+<br />
+
+**规则数首次来到 1000 条，不多不少。（2023.03.03 - 2026.12.26）**
+<br />
+**从建仓第一版的 71 条走到这里，用了 1394 天。**
+<br />
+**山间小路，秋风徐徐。** <img src="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/assets/emoji/maple.svg" alt="🍁" width="20" height="20" align="absmiddle">
+
+main：
+<br />
+[新增]拦截 TopOn 聚合广告（含同套 SDK 的备用域名）7 条与 领页 广告竞价接口 1 条。
+<br />
+[新增]拦截 领页、旺脉、优x汇、Sigmob、泛为、穿x甲 等广告 SDK 的请求、素材与曝光上报域名 12 条，来自某公交 App 的实机抓包与 SDK 配置。#225
+<br />
+[新增]拦截 崩溃日志、埋点与 SDK 日志上报域名 8 条（友x、Bugly、火x引擎、快x、优x汇），归入「隐私」类。
+<br />
+[新增]后缀规则收录 fancyapi.com 与 pglstatp-toutiao.com，覆盖其全部子域。
+<br />
+[清理]移除误杀的 p3-tt.byteimg.com，此前会导致抖x图片无法加载。#222
+<br />
+[调整]README 访问计数器改用自托管服务。
+<br />
+
+Build:
+<br />
+[修复]Surge-module、Surge-RULE-SET、Loon、Shadowrocket 的 IP 规则补充 no-resolve，避免为匹配 IP 规则而额外触发 DNS 解析；同时修正 IPv6 与正则规则的输出。#221
+<br />
+<br />
+
+*本次更新由 Claude Opus 5.6 协作完成* <img src="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/assets/emoji/clawd-santa.svg" alt="Clawd" width="20" height="20" align="absmiddle">
+<br />
+<br />
+
+---
+
 <a name="bottom"></a>
