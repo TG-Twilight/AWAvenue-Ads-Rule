@@ -4,6 +4,8 @@ ad.gameley.com
 adintl.cn
 adsmoloco.com
 adx.adwangmai.com
+fancyapi.com
+pglstatp-toutiao.com
 ubixioe.com
 unityads.unity3d.com
 vlion.cn
@@ -39,6 +41,7 @@ full:ad.iot.360.cn
 full:ad.jia.360.cn
 full:ad.life.360.cn
 full:ad.maoyan.com
+full:ad.nbxskeji.com
 full:ad.partner.gifshow.com
 full:ad.player.baidu.com
 full:ad.qingting.fm
@@ -252,10 +255,12 @@ full:business-api.tiktok.com
 full:c.bidtoolads.com
 full:c.etoolads.cn
 full:c.evidon.com
+full:c.gdt.qq.com
 full:c.gj.qq.com
 full:c.kuaiduizuoye.com
 full:c.sayhi.360.cn
 full:c2.gdt.qq.com
+full:c3.gdt.qq.com
 full:canvas-cdn.gdt.qq.com
 full:catalog.fjwhcbsh.com
 full:cbjs.baidu.com
@@ -483,6 +488,7 @@ full:qmlog.baertt.com
 full:qzs.gdtimg.com
 full:recmd-cmp.hismarttv.com
 full:recommend-drcn.hms.dbankcloud.cn
+full:report.shunchangzhixing.com
 full:res.hubcloud.com.cn
 full:res1.applovin.com
 full:res1.hubcloud.com.cn
@@ -502,6 +508,7 @@ full:s1.cdn-sg.advlion.com
 full:s8t.teads.tv
 full:saad.ms.zhangyue.net
 full:samsungads.com
+full:sdk-adx.shanghailingye.cn
 full:sdk-cache.video.ptqy.gitv.tv
 full:sdk-track.66mobi.com
 full:sdk.1rtb.net
@@ -524,6 +531,7 @@ full:sdkconfig.ad.intl.xiaomi.com
 full:sdkconfig.ad.xiaomi.com
 full:sdkconfig.play.aiseet.atianqi.com
 full:sdkconfig.video.qq.com
+full:sdkg.fancyapi.com
 full:sdklog.zhangyuyidong.cn
 full:sdkreport.e.qq.com
 full:sdktmp.hubcloud.com.cn
@@ -536,6 +544,7 @@ full:securepubads.g.doubleclick.net
 full:service.vmos.cn
 full:sf16-static.i18n-pglstatp.com
 full:sf3-fe-tos.pglstatp-toutiao.com
+full:sf6-fe-tos.pglstatp-toutiao.com
 full:sigmob.com
 full:skdisplay.jd.com
 full:sl.hpplay.cn
@@ -546,6 +555,7 @@ full:ssapi.anythinktech.com
 full:ssp.cloooud.com
 full:static-s.iqiyi.com
 full:static.ads-twitter.com
+full:static.fancyapi.com
 full:statichf.shihuocdn.cn
 full:statics.woozooo.com
 full:stg-data.ads.heytapmobi.com
@@ -576,6 +586,7 @@ full:test.ad.xiaomi.com
 full:test.e.ad.xiaomi.com
 full:tk.anythinktech.com
 full:tk.statisticslinks.com
+full:tm.sigmob.cn
 full:tmead.y.qq.com
 full:tmeadcomm.y.qq.com
 full:tpc.googlesyndication-cn.com
@@ -586,6 +597,7 @@ full:tracelog-debug.aiclk.com
 full:tracelog-debug.qquanquan.com
 full:tracelog-debug.yunxish.com
 full:tracking-adnet.vivo.com.cn
+full:tstatic.66mobi.com
 full:tuiguang.meitu.com
 full:tvapp.hpplay.cn
 full:tx-ad.a.yximgs.com
@@ -598,6 +610,7 @@ full:usr-api.aiclk.com
 full:v.110route.cn
 full:v.adintl.cn
 full:v.adx.hubcloud.com.cn
+full:v.gdt.qq.com
 full:v1-ad.video.yximgs.com
 full:v2-ad.video.yximgs.com
 full:v2-api-channel-launcher.hismarttv.com
@@ -606,6 +619,7 @@ full:v2.reachmax.cn
 full:v2mi.gdt.qq.com
 full:v3-ad.video.yximgs.com
 full:v3.gdt.qq.com
+full:v3mi.gdt.qq.com
 full:vd6.l.qq.com
 full:vi.l.qq.com
 full:video-ad.sm.cn

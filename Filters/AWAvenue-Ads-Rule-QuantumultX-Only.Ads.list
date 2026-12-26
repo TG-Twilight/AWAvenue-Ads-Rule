@@ -1,9 +1,9 @@
 #Title: AWAvenue Ads Rule (Only.Ads)
 #--------------------------------------
-#Total lines: 670
+#Total lines: 684
 #Version: 1.7.9-release
-#Update time: 2026-12-02 11:21:54 UTC+8
-#Update content: 移除误杀抖音图片的字节通用图片CDN域名p3-tt.byteimg.com fix #222，感谢@ashanzzz
+#Update time: 2026-12-26 14:10:00 UTC+8
+#Update content: 新增拦截领页、旺脉、优量汇、Sigmob、泛为等广告SDK请求域名#225，感谢@lidecpu
 
 #Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 #License: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
@@ -52,6 +52,7 @@ DOMAIN,ad.iot.360.cn,reject
 DOMAIN,ad.jia.360.cn,reject
 DOMAIN,ad.life.360.cn,reject
 DOMAIN,ad.maoyan.com,reject
+DOMAIN,ad.nbxskeji.com,reject
 DOMAIN,ad.partner.gifshow.com,reject
 DOMAIN,ad.player.baidu.com,reject
 DOMAIN,ad.qingting.fm,reject
@@ -265,10 +266,12 @@ DOMAIN,business-api.tiktok.com,reject
 DOMAIN,c.bidtoolads.com,reject
 DOMAIN,c.etoolads.cn,reject
 DOMAIN,c.evidon.com,reject
+DOMAIN,c.gdt.qq.com,reject
 DOMAIN,c.gj.qq.com,reject
 DOMAIN,c.kuaiduizuoye.com,reject
 DOMAIN,c.sayhi.360.cn,reject
 DOMAIN,c2.gdt.qq.com,reject
+DOMAIN,c3.gdt.qq.com,reject
 DOMAIN,canvas-cdn.gdt.qq.com,reject
 DOMAIN,catalog.fjwhcbsh.com,reject
 DOMAIN,cbjs.baidu.com,reject
@@ -496,6 +499,7 @@ DOMAIN,qmlog.baertt.com,reject
 DOMAIN,qzs.gdtimg.com,reject
 DOMAIN,recmd-cmp.hismarttv.com,reject
 DOMAIN,recommend-drcn.hms.dbankcloud.cn,reject
+DOMAIN,report.shunchangzhixing.com,reject
 DOMAIN,res.hubcloud.com.cn,reject
 DOMAIN,res1.applovin.com,reject
 DOMAIN,res1.hubcloud.com.cn,reject
@@ -515,6 +519,7 @@ DOMAIN,s1.cdn-sg.advlion.com,reject
 DOMAIN,s8t.teads.tv,reject
 DOMAIN,saad.ms.zhangyue.net,reject
 DOMAIN,samsungads.com,reject
+DOMAIN,sdk-adx.shanghailingye.cn,reject
 DOMAIN,sdk-cache.video.ptqy.gitv.tv,reject
 DOMAIN,sdk-track.66mobi.com,reject
 DOMAIN,sdk.1rtb.net,reject
@@ -537,6 +542,7 @@ DOMAIN,sdkconfig.ad.intl.xiaomi.com,reject
 DOMAIN,sdkconfig.ad.xiaomi.com,reject
 DOMAIN,sdkconfig.play.aiseet.atianqi.com,reject
 DOMAIN,sdkconfig.video.qq.com,reject
+DOMAIN,sdkg.fancyapi.com,reject
 DOMAIN,sdklog.zhangyuyidong.cn,reject
 DOMAIN,sdkreport.e.qq.com,reject
 DOMAIN,sdktmp.hubcloud.com.cn,reject
@@ -549,6 +555,7 @@ DOMAIN,securepubads.g.doubleclick.net,reject
 DOMAIN,service.vmos.cn,reject
 DOMAIN,sf16-static.i18n-pglstatp.com,reject
 DOMAIN,sf3-fe-tos.pglstatp-toutiao.com,reject
+DOMAIN,sf6-fe-tos.pglstatp-toutiao.com,reject
 DOMAIN,sigmob.com,reject
 DOMAIN,skdisplay.jd.com,reject
 DOMAIN,sl.hpplay.cn,reject
@@ -559,6 +566,7 @@ DOMAIN,ssapi.anythinktech.com,reject
 DOMAIN,ssp.cloooud.com,reject
 DOMAIN,static-s.iqiyi.com,reject
 DOMAIN,static.ads-twitter.com,reject
+DOMAIN,static.fancyapi.com,reject
 DOMAIN,statichf.shihuocdn.cn,reject
 DOMAIN,statics.woozooo.com,reject
 DOMAIN,stg-data.ads.heytapmobi.com,reject
@@ -589,6 +597,7 @@ DOMAIN,test.ad.xiaomi.com,reject
 DOMAIN,test.e.ad.xiaomi.com,reject
 DOMAIN,tk.anythinktech.com,reject
 DOMAIN,tk.statisticslinks.com,reject
+DOMAIN,tm.sigmob.cn,reject
 DOMAIN,tmead.y.qq.com,reject
 DOMAIN,tmeadcomm.y.qq.com,reject
 DOMAIN,tpc.googlesyndication-cn.com,reject
@@ -599,6 +608,7 @@ DOMAIN,tracelog-debug.aiclk.com,reject
 DOMAIN,tracelog-debug.qquanquan.com,reject
 DOMAIN,tracelog-debug.yunxish.com,reject
 DOMAIN,tracking-adnet.vivo.com.cn,reject
+DOMAIN,tstatic.66mobi.com,reject
 DOMAIN,tuiguang.meitu.com,reject
 DOMAIN,tvapp.hpplay.cn,reject
 DOMAIN,tx-ad.a.yximgs.com,reject
@@ -611,6 +621,7 @@ DOMAIN,usr-api.aiclk.com,reject
 DOMAIN,v.110route.cn,reject
 DOMAIN,v.adintl.cn,reject
 DOMAIN,v.adx.hubcloud.com.cn,reject
+DOMAIN,v.gdt.qq.com,reject
 DOMAIN,v1-ad.video.yximgs.com,reject
 DOMAIN,v2-ad.video.yximgs.com,reject
 DOMAIN,v2-api-channel-launcher.hismarttv.com,reject
@@ -619,6 +630,7 @@ DOMAIN,v2.reachmax.cn,reject
 DOMAIN,v2mi.gdt.qq.com,reject
 DOMAIN,v3-ad.video.yximgs.com,reject
 DOMAIN,v3.gdt.qq.com,reject
+DOMAIN,v3mi.gdt.qq.com,reject
 DOMAIN,vd6.l.qq.com,reject
 DOMAIN,vi.l.qq.com,reject
 DOMAIN,video-ad.sm.cn,reject
@@ -670,6 +682,8 @@ DOMAIN-SUFFIX,ad.gameley.com,reject
 DOMAIN-SUFFIX,adintl.cn,reject
 DOMAIN-SUFFIX,adsmoloco.com,reject
 DOMAIN-SUFFIX,adx.adwangmai.com,reject
+DOMAIN-SUFFIX,fancyapi.com,reject
+DOMAIN-SUFFIX,pglstatp-toutiao.com,reject
 DOMAIN-SUFFIX,ubixioe.com,reject
 DOMAIN-SUFFIX,unityads.unity3d.com,reject
 DOMAIN-SUFFIX,vlion.cn,reject

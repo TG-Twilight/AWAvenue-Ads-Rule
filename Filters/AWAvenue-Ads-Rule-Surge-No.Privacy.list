@@ -1,9 +1,9 @@
 #Title: AWAvenue Ads Rule (No.Privacy)
 #--------------------------------------
-#Total lines: 750
+#Total lines: 764
 #Version: 1.7.9-release
-#Update time: 2026-12-02 11:21:54 UTC+8
-#Update content: 移除误杀抖音图片的字节通用图片CDN域名p3-tt.byteimg.com fix #222，感谢@ashanzzz
+#Update time: 2026-12-26 14:10:00 UTC+8
+#Update content: 新增拦截领页、旺脉、优量汇、Sigmob、泛为等广告SDK请求域名#225，感谢@lidecpu
 
 #Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 #License: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
@@ -40,6 +40,7 @@
 .ad.jia.360.cn
 .ad.life.360.cn
 .ad.maoyan.com
+.ad.nbxskeji.com
 .ad.partner.gifshow.com
 .ad.player.baidu.com
 .ad.qingting.fm
@@ -264,10 +265,12 @@
 .c.bidtoolads.com
 .c.etoolads.cn
 .c.evidon.com
+.c.gdt.qq.com
 .c.gj.qq.com
 .c.kuaiduizuoye.com
 .c.sayhi.360.cn
 .c2.gdt.qq.com
+.c3.gdt.qq.com
 .canvas-cdn.gdt.qq.com
 .catalog.fjwhcbsh.com
 .cbjs.baidu.com
@@ -540,6 +543,7 @@
 .qzs.gdtimg.com
 .recmd-cmp.hismarttv.com
 .recommend-drcn.hms.dbankcloud.cn
+.report.shunchangzhixing.com
 .res.hubcloud.com.cn
 .res1.applovin.com
 .res1.hubcloud.com.cn
@@ -563,6 +567,7 @@
 .samsungads.com
 .saxysec.com
 .sdk-ab-config.qquanquan.com
+.sdk-adx.shanghailingye.cn
 .sdk-cache.video.ptqy.gitv.tv
 .sdk-track.66mobi.com
 .sdk.1rtb.net
@@ -586,6 +591,7 @@
 .sdkconfig.ad.xiaomi.com
 .sdkconfig.play.aiseet.atianqi.com
 .sdkconfig.video.qq.com
+.sdkg.fancyapi.com
 .sdklog.zhangyuyidong.cn
 .sdkoptedge.chinanetcenter.com
 .sdkreport.e.qq.com
@@ -600,6 +606,7 @@
 .service.vmos.cn
 .sf16-static.i18n-pglstatp.com
 .sf3-fe-tos.pglstatp-toutiao.com
+.sf6-fe-tos.pglstatp-toutiao.com
 .sigmob.com
 .skdisplay.jd.com
 .sl.hpplay.cn
@@ -612,6 +619,7 @@
 .staging-notify.sec.miui.com
 .static-s.iqiyi.com
 .static.ads-twitter.com
+.static.fancyapi.com
 .statichf.shihuocdn.cn
 .statics.woozooo.com
 .stg-data.ads.heytapmobi.com
@@ -644,6 +652,7 @@
 .test.e.ad.xiaomi.com
 .tk.anythinktech.com
 .tk.statisticslinks.com
+.tm.sigmob.cn
 .tmead.y.qq.com
 .tmeadcomm.y.qq.com
 .tmfmazu-wangka.m.qq.com
@@ -670,6 +679,7 @@
 .tracelog-debug.qquanquan.com
 .tracelog-debug.yunxish.com
 .tracking-adnet.vivo.com.cn
+.tstatic.66mobi.com
 .tuiguang.meitu.com
 .tvapp.hpplay.cn
 .tx-ad.a.yximgs.com
@@ -690,6 +700,7 @@
 .v.110route.cn
 .v.adintl.cn
 .v.adx.hubcloud.com.cn
+.v.gdt.qq.com
 .v1-ad.video.yximgs.com
 .v2-ad.video.yximgs.com
 .v2-api-channel-launcher.hismarttv.com
@@ -698,6 +709,7 @@
 .v2mi.gdt.qq.com
 .v3-ad.video.yximgs.com
 .v3.gdt.qq.com
+.v3mi.gdt.qq.com
 .vd6.l.qq.com
 .vi.l.qq.com
 .video-ad.sm.cn
@@ -754,6 +766,8 @@
 .adintl.cn
 .adsmoloco.com
 .adx.adwangmai.com
+.fancyapi.com
+.pglstatp-toutiao.com
 .ubixioe.com
 .unityads.unity3d.com
 .vlion.cn

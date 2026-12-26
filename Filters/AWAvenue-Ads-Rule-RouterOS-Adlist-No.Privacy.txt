@@ -1,9 +1,9 @@
 #Title: AWAvenue Ads Rule (No.Privacy)
 #--------------------------------------
-#Total lines: 1494
+#Total lines: 1518
 #Version: 1.7.9-release
-#Update time: 2026-12-02 11:21:54 UTC+8
-#Update content: 移除误杀抖音图片的字节通用图片CDN域名p3-tt.byteimg.com fix #222，感谢@ashanzzz
+#Update time: 2026-12-26 14:10:00 UTC+8
+#Update content: 新增拦截领页、旺脉、优量汇、Sigmob、泛为等广告SDK请求域名#225，感谢@lidecpu
 
 #Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 #License: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
@@ -79,6 +79,8 @@
 :: ad.life.360.cn
 0.0.0.0 ad.maoyan.com
 :: ad.maoyan.com
+0.0.0.0 ad.nbxskeji.com
+:: ad.nbxskeji.com
 0.0.0.0 ad.partner.gifshow.com
 :: ad.partner.gifshow.com
 0.0.0.0 ad.player.baidu.com
@@ -531,6 +533,8 @@
 :: c.etoolads.cn
 0.0.0.0 c.evidon.com
 :: c.evidon.com
+0.0.0.0 c.gdt.qq.com
+:: c.gdt.qq.com
 0.0.0.0 c.gj.qq.com
 :: c.gj.qq.com
 0.0.0.0 c.kuaiduizuoye.com
@@ -539,6 +543,8 @@
 :: c.sayhi.360.cn
 0.0.0.0 c2.gdt.qq.com
 :: c2.gdt.qq.com
+0.0.0.0 c3.gdt.qq.com
+:: c3.gdt.qq.com
 0.0.0.0 canvas-cdn.gdt.qq.com
 :: canvas-cdn.gdt.qq.com
 0.0.0.0 catalog.fjwhcbsh.com
@@ -1083,6 +1089,8 @@
 :: recmd-cmp.hismarttv.com
 0.0.0.0 recommend-drcn.hms.dbankcloud.cn
 :: recommend-drcn.hms.dbankcloud.cn
+0.0.0.0 report.shunchangzhixing.com
+:: report.shunchangzhixing.com
 0.0.0.0 res.hubcloud.com.cn
 :: res.hubcloud.com.cn
 0.0.0.0 res1.applovin.com
@@ -1129,6 +1137,8 @@
 :: saxysec.com
 0.0.0.0 sdk-ab-config.qquanquan.com
 :: sdk-ab-config.qquanquan.com
+0.0.0.0 sdk-adx.shanghailingye.cn
+:: sdk-adx.shanghailingye.cn
 0.0.0.0 sdk-cache.video.ptqy.gitv.tv
 :: sdk-cache.video.ptqy.gitv.tv
 0.0.0.0 sdk-track.66mobi.com
@@ -1175,6 +1185,8 @@
 :: sdkconfig.play.aiseet.atianqi.com
 0.0.0.0 sdkconfig.video.qq.com
 :: sdkconfig.video.qq.com
+0.0.0.0 sdkg.fancyapi.com
+:: sdkg.fancyapi.com
 0.0.0.0 sdklog.zhangyuyidong.cn
 :: sdklog.zhangyuyidong.cn
 0.0.0.0 sdkoptedge.chinanetcenter.com
@@ -1203,6 +1215,8 @@
 :: sf16-static.i18n-pglstatp.com
 0.0.0.0 sf3-fe-tos.pglstatp-toutiao.com
 :: sf3-fe-tos.pglstatp-toutiao.com
+0.0.0.0 sf6-fe-tos.pglstatp-toutiao.com
+:: sf6-fe-tos.pglstatp-toutiao.com
 0.0.0.0 sigmob.com
 :: sigmob.com
 0.0.0.0 skdisplay.jd.com
@@ -1227,6 +1241,8 @@
 :: static-s.iqiyi.com
 0.0.0.0 static.ads-twitter.com
 :: static.ads-twitter.com
+0.0.0.0 static.fancyapi.com
+:: static.fancyapi.com
 0.0.0.0 statichf.shihuocdn.cn
 :: statichf.shihuocdn.cn
 0.0.0.0 statics.woozooo.com
@@ -1291,6 +1307,8 @@
 :: tk.anythinktech.com
 0.0.0.0 tk.statisticslinks.com
 :: tk.statisticslinks.com
+0.0.0.0 tm.sigmob.cn
+:: tm.sigmob.cn
 0.0.0.0 tmead.y.qq.com
 :: tmead.y.qq.com
 0.0.0.0 tmeadcomm.y.qq.com
@@ -1343,6 +1361,8 @@
 :: tracelog-debug.yunxish.com
 0.0.0.0 tracking-adnet.vivo.com.cn
 :: tracking-adnet.vivo.com.cn
+0.0.0.0 tstatic.66mobi.com
+:: tstatic.66mobi.com
 0.0.0.0 tuiguang.meitu.com
 :: tuiguang.meitu.com
 0.0.0.0 tvapp.hpplay.cn
@@ -1385,6 +1405,8 @@
 :: v.adintl.cn
 0.0.0.0 v.adx.hubcloud.com.cn
 :: v.adx.hubcloud.com.cn
+0.0.0.0 v.gdt.qq.com
+:: v.gdt.qq.com
 0.0.0.0 v1-ad.video.yximgs.com
 :: v1-ad.video.yximgs.com
 0.0.0.0 v2-ad.video.yximgs.com
@@ -1401,6 +1423,8 @@
 :: v3-ad.video.yximgs.com
 0.0.0.0 v3.gdt.qq.com
 :: v3.gdt.qq.com
+0.0.0.0 v3mi.gdt.qq.com
+:: v3mi.gdt.qq.com
 0.0.0.0 vd6.l.qq.com
 :: vd6.l.qq.com
 0.0.0.0 vi.l.qq.com

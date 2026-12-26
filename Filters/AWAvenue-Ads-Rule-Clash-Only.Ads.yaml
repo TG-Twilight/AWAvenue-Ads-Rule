@@ -1,9 +1,9 @@
 #Title: AWAvenue Ads Rule (Only.Ads)
 #--------------------------------------
-#Total lines: 653
+#Total lines: 667
 #Version: 1.7.9-release
-#Update time: 2026-12-02 11:21:54 UTC+8
-#Update content: 移除误杀抖音图片的字节通用图片CDN域名p3-tt.byteimg.com fix #222，感谢@ashanzzz
+#Update time: 2026-12-26 14:10:00 UTC+8
+#Update content: 新增拦截领页、旺脉、优量汇、Sigmob、泛为等广告SDK请求域名#225，感谢@lidecpu
 
 #Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 #License: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
@@ -40,6 +40,7 @@ payload:
   - 'ad.jia.360.cn'
   - 'ad.life.360.cn'
   - 'ad.maoyan.com'
+  - 'ad.nbxskeji.com'
   - 'ad.partner.gifshow.com'
   - 'ad.player.baidu.com'
   - 'ad.qingting.fm'
@@ -253,10 +254,12 @@ payload:
   - 'c.bidtoolads.com'
   - 'c.etoolads.cn'
   - 'c.evidon.com'
+  - 'c.gdt.qq.com'
   - 'c.gj.qq.com'
   - 'c.kuaiduizuoye.com'
   - 'c.sayhi.360.cn'
   - 'c2.gdt.qq.com'
+  - 'c3.gdt.qq.com'
   - 'canvas-cdn.gdt.qq.com'
   - 'catalog.fjwhcbsh.com'
   - 'cbjs.baidu.com'
@@ -484,6 +487,7 @@ payload:
   - 'qzs.gdtimg.com'
   - 'recmd-cmp.hismarttv.com'
   - 'recommend-drcn.hms.dbankcloud.cn'
+  - 'report.shunchangzhixing.com'
   - 'res.hubcloud.com.cn'
   - 'res1.applovin.com'
   - 'res1.hubcloud.com.cn'
@@ -503,6 +507,7 @@ payload:
   - 's8t.teads.tv'
   - 'saad.ms.zhangyue.net'
   - 'samsungads.com'
+  - 'sdk-adx.shanghailingye.cn'
   - 'sdk-cache.video.ptqy.gitv.tv'
   - 'sdk-track.66mobi.com'
   - 'sdk.1rtb.net'
@@ -525,6 +530,7 @@ payload:
   - 'sdkconfig.ad.xiaomi.com'
   - 'sdkconfig.play.aiseet.atianqi.com'
   - 'sdkconfig.video.qq.com'
+  - 'sdkg.fancyapi.com'
   - 'sdklog.zhangyuyidong.cn'
   - 'sdkreport.e.qq.com'
   - 'sdktmp.hubcloud.com.cn'
@@ -537,6 +543,7 @@ payload:
   - 'service.vmos.cn'
   - 'sf16-static.i18n-pglstatp.com'
   - 'sf3-fe-tos.pglstatp-toutiao.com'
+  - 'sf6-fe-tos.pglstatp-toutiao.com'
   - 'sigmob.com'
   - 'skdisplay.jd.com'
   - 'sl.hpplay.cn'
@@ -547,6 +554,7 @@ payload:
   - 'ssp.cloooud.com'
   - 'static-s.iqiyi.com'
   - 'static.ads-twitter.com'
+  - 'static.fancyapi.com'
   - 'statichf.shihuocdn.cn'
   - 'statics.woozooo.com'
   - 'stg-data.ads.heytapmobi.com'
@@ -577,6 +585,7 @@ payload:
   - 'test.e.ad.xiaomi.com'
   - 'tk.anythinktech.com'
   - 'tk.statisticslinks.com'
+  - 'tm.sigmob.cn'
   - 'tmead.y.qq.com'
   - 'tmeadcomm.y.qq.com'
   - 'tpc.googlesyndication-cn.com'
@@ -587,6 +596,7 @@ payload:
   - 'tracelog-debug.qquanquan.com'
   - 'tracelog-debug.yunxish.com'
   - 'tracking-adnet.vivo.com.cn'
+  - 'tstatic.66mobi.com'
   - 'tuiguang.meitu.com'
   - 'tvapp.hpplay.cn'
   - 'tx-ad.a.yximgs.com'
@@ -599,6 +609,7 @@ payload:
   - 'v.110route.cn'
   - 'v.adintl.cn'
   - 'v.adx.hubcloud.com.cn'
+  - 'v.gdt.qq.com'
   - 'v1-ad.video.yximgs.com'
   - 'v2-ad.video.yximgs.com'
   - 'v2-api-channel-launcher.hismarttv.com'
@@ -607,6 +618,7 @@ payload:
   - 'v2mi.gdt.qq.com'
   - 'v3-ad.video.yximgs.com'
   - 'v3.gdt.qq.com'
+  - 'v3mi.gdt.qq.com'
   - 'vd6.l.qq.com'
   - 'vi.l.qq.com'
   - 'video-ad.sm.cn'
@@ -658,6 +670,8 @@ payload:
   - '+.adintl.cn'
   - '+.adsmoloco.com'
   - '+.adx.adwangmai.com'
+  - '+.fancyapi.com'
+  - '+.pglstatp-toutiao.com'
   - '+.ubixioe.com'
   - '+.unityads.unity3d.com'
   - '+.vlion.cn'

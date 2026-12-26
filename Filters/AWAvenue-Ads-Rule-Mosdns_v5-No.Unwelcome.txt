@@ -1,9 +1,9 @@
 #Title: AWAvenue Ads Rule (No.Unwelcome)
 #--------------------------------------
-#Total lines: 887
+#Total lines: 903
 #Version: 1.7.9-release
-#Update time: 2026-12-02 11:21:54 UTC+8
-#Update content: 移除误杀抖音图片的字节通用图片CDN域名p3-tt.byteimg.com fix #222，感谢@ashanzzz
+#Update time: 2026-12-26 14:10:00 UTC+8
+#Update content: 新增拦截领页、旺脉、优量汇、Sigmob、泛为等广告SDK请求域名#225，感谢@lidecpu
 
 #Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 #License: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
@@ -41,6 +41,7 @@ full:ad.iot.360.cn
 full:ad.jia.360.cn
 full:ad.life.360.cn
 full:ad.maoyan.com
+full:ad.nbxskeji.com
 full:ad.partner.gifshow.com
 full:ad.player.baidu.com
 full:ad.qingting.fm
@@ -292,10 +293,12 @@ full:business-api.tiktok.com
 full:c.bidtoolads.com
 full:c.etoolads.cn
 full:c.evidon.com
+full:c.gdt.qq.com
 full:c.gj.qq.com
 full:c.kuaiduizuoye.com
 full:c.sayhi.360.cn
 full:c2.gdt.qq.com
+full:c3.gdt.qq.com
 full:canvas-cdn.gdt.qq.com
 full:catalog.fjwhcbsh.com
 full:cbjs.baidu.com
@@ -649,6 +652,7 @@ full:qzs.gdtimg.com
 full:recmd-cmp.hismarttv.com
 full:recommend-drcn.hms.dbankcloud.cn
 full:report.dxunion.cn
+full:report.shunchangzhixing.com
 full:report.tencentmusic.com
 full:report.tv.kohesport.qq.com
 full:res.hubcloud.com.cn
@@ -676,6 +680,7 @@ full:safebrowsing.urlsec.qq.com
 full:samsung-com.112.2o7.net
 full:samsungads.com
 full:scs.openspeech.cn
+full:sdk-adx.shanghailingye.cn
 full:sdk-cache.video.ptqy.gitv.tv
 full:sdk-track.66mobi.com
 full:sdk.1rtb.net
@@ -698,6 +703,7 @@ full:sdkconfig.ad.intl.xiaomi.com
 full:sdkconfig.ad.xiaomi.com
 full:sdkconfig.play.aiseet.atianqi.com
 full:sdkconfig.video.qq.com
+full:sdkg.fancyapi.com
 full:sdklog.zhangyuyidong.cn
 full:sdkreport.e.qq.com
 full:sdktmp.hubcloud.com.cn
@@ -713,6 +719,7 @@ full:sentry.music.163.com
 full:service.vmos.cn
 full:sf16-static.i18n-pglstatp.com
 full:sf3-fe-tos.pglstatp-toutiao.com
+full:sf6-fe-tos.pglstatp-toutiao.com
 full:shihuo-new.log.shihuocdn.cn
 full:shihuo.log.shihuocdn.cn
 full:shouji.sogou.com
@@ -731,6 +738,7 @@ full:stat.dongqiudi.com
 full:stat.y.qq.com
 full:static-s.iqiyi.com
 full:static.ads-twitter.com
+full:static.fancyapi.com
 full:statichf.shihuocdn.cn
 full:statics.woozooo.com
 full:stats.wp.com
@@ -769,6 +777,7 @@ full:tj.b.qq.com
 full:tj.video.qq.com
 full:tk.anythinktech.com
 full:tk.statisticslinks.com
+full:tm.sigmob.cn
 full:tmead.y.qq.com
 full:tmeadcomm.y.qq.com
 full:tobapplog.ctobsnssdk.com
@@ -789,6 +798,7 @@ full:tracker.gitee.com
 full:tracking-adnet.vivo.com.cn
 full:tracking.miui.com
 full:tracking.rus.miui.com
+full:tstatic.66mobi.com
 full:tuiguang.meitu.com
 full:tvapp.hpplay.cn
 full:tvuser-ch.cedock.com
@@ -800,6 +810,7 @@ full:udc.yahoo.com
 full:udcm.yahoo.com
 full:uedas.qidian.com
 full:ulog-sdk.gifshow.com
+full:ulog-sdk.ksapisrv.com
 full:ulogjs.gifshow.com
 full:ulogs.umeng.com
 full:ulogs.umengcloud.com
@@ -808,6 +819,7 @@ full:umengjmacs.m.taobao.com
 full:umini.shujupie.com
 full:union-mlog.bigda.com
 full:union-record.oss-cn-zhangjiakou.aliyuncs.com
+full:union.eff.qq.com
 full:unityads.unity3d.com
 full:upc.zztfly.com
 full:update0.aiclk.com
@@ -817,6 +829,7 @@ full:utoken.umeng.com
 full:v.110route.cn
 full:v.adintl.cn
 full:v.adx.hubcloud.com.cn
+full:v.gdt.qq.com
 full:v1-ad.video.yximgs.com
 full:v2-ad.video.yximgs.com
 full:v2-api-channel-launcher.hismarttv.com
@@ -825,6 +838,7 @@ full:v2.reachmax.cn
 full:v2mi.gdt.qq.com
 full:v3-ad.video.yximgs.com
 full:v3.gdt.qq.com
+full:v3mi.gdt.qq.com
 full:vd6.l.qq.com
 full:vi.l.qq.com
 full:video-ad.sm.cn
@@ -887,6 +901,8 @@ domain:adintl.cn
 domain:adsmoloco.com
 domain:adx.adwangmai.com
 domain:data.hicloud.com
+domain:fancyapi.com
+domain:pglstatp-toutiao.com
 domain:ubixioe.com
 domain:unityads.unity3d.com
 domain:vlion.cn

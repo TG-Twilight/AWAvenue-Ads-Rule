@@ -1,9 +1,9 @@
 #Title: AWAvenue Ads Rule
 #--------------------------------------
-#Total lines: 981
+#Total lines: 995
 #Version: 1.7.9-release
-#Update time: 2026-12-02 11:21:54 UTC+8
-#Update content: 移除误杀抖音图片的字节通用图片CDN域名p3-tt.byteimg.com fix #222，感谢@ashanzzz
+#Update time: 2026-12-26 14:10:00 UTC+8
+#Update content: 新增拦截领页、旺脉、优量汇、Sigmob、泛为等广告SDK请求域名#225，感谢@lidecpu
 
 #Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 #License: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
@@ -47,6 +47,7 @@ domain, ad.iot.360.cn
 domain, ad.jia.360.cn
 domain, ad.life.360.cn
 domain, ad.maoyan.com
+domain, ad.nbxskeji.com
 domain, ad.partner.gifshow.com
 domain, ad.player.baidu.com
 domain, ad.qingting.fm
@@ -311,10 +312,12 @@ domain, business-api.tiktok.com
 domain, c.bidtoolads.com
 domain, c.etoolads.cn
 domain, c.evidon.com
+domain, c.gdt.qq.com
 domain, c.gj.qq.com
 domain, c.kuaiduizuoye.com
 domain, c.sayhi.360.cn
 domain, c2.gdt.qq.com
+domain, c3.gdt.qq.com
 domain, canvas-cdn.gdt.qq.com
 domain, catalog.fjwhcbsh.com
 domain, cbjs.baidu.com
@@ -714,6 +717,7 @@ domain, qzs.gdtimg.com
 domain, recmd-cmp.hismarttv.com
 domain, recommend-drcn.hms.dbankcloud.cn
 domain, report.dxunion.cn
+domain, report.shunchangzhixing.com
 domain, report.tencentmusic.com
 domain, report.tv.kohesport.qq.com
 domain, res.hubcloud.com.cn
@@ -745,6 +749,7 @@ domain, samsungads.com
 domain, saxysec.com
 domain, scs.openspeech.cn
 domain, sdk-ab-config.qquanquan.com
+domain, sdk-adx.shanghailingye.cn
 domain, sdk-cache.video.ptqy.gitv.tv
 domain, sdk-track.66mobi.com
 domain, sdk.1rtb.net
@@ -768,6 +773,7 @@ domain, sdkconfig.ad.intl.xiaomi.com
 domain, sdkconfig.ad.xiaomi.com
 domain, sdkconfig.play.aiseet.atianqi.com
 domain, sdkconfig.video.qq.com
+domain, sdkg.fancyapi.com
 domain, sdklog.zhangyuyidong.cn
 domain, sdkoptedge.chinanetcenter.com
 domain, sdkreport.e.qq.com
@@ -785,6 +791,7 @@ domain, service.changhong.upgrade2.huan.tv
 domain, service.vmos.cn
 domain, sf16-static.i18n-pglstatp.com
 domain, sf3-fe-tos.pglstatp-toutiao.com
+domain, sf6-fe-tos.pglstatp-toutiao.com
 domain, shihuo-new.log.shihuocdn.cn
 domain, shihuo.log.shihuocdn.cn
 domain, shouji.sogou.com
@@ -805,6 +812,7 @@ domain, stat.dongqiudi.com
 domain, stat.y.qq.com
 domain, static-s.iqiyi.com
 domain, static.ads-twitter.com
+domain, static.fancyapi.com
 domain, statichf.shihuocdn.cn
 domain, statics.woozooo.com
 domain, stats.wp.com
@@ -845,6 +853,7 @@ domain, tj.b.qq.com
 domain, tj.video.qq.com
 domain, tk.anythinktech.com
 domain, tk.statisticslinks.com
+domain, tm.sigmob.cn
 domain, tmead.y.qq.com
 domain, tmeadcomm.y.qq.com
 domain, tmfmazu-wangka.m.qq.com
@@ -881,6 +890,7 @@ domain, tracker.gitee.com
 domain, tracking-adnet.vivo.com.cn
 domain, tracking.miui.com
 domain, tracking.rus.miui.com
+domain, tstatic.66mobi.com
 domain, tuiguang.meitu.com
 domain, tvapp.hpplay.cn
 domain, tvuser-ch.cedock.com
@@ -897,6 +907,7 @@ domain, udcm.yahoo.com
 domain, uedas.qidian.com
 domain, uhabo.com
 domain, ulog-sdk.gifshow.com
+domain, ulog-sdk.ksapisrv.com
 domain, ulogjs.gifshow.com
 domain, ulogs.umeng.com
 domain, ulogs.umengcloud.com
@@ -905,6 +916,7 @@ domain, umengjmacs.m.taobao.com
 domain, umini.shujupie.com
 domain, union-mlog.bigda.com
 domain, union-record.oss-cn-zhangjiakou.aliyuncs.com
+domain, union.eff.qq.com
 domain, unityads.unity3d.com
 domain, upc.zztfly.com
 domain, update.avlyun.sec.miui.com
@@ -918,6 +930,7 @@ domain, utoken.umeng.com
 domain, v.110route.cn
 domain, v.adintl.cn
 domain, v.adx.hubcloud.com.cn
+domain, v.gdt.qq.com
 domain, v1-ad.video.yximgs.com
 domain, v2-ad.video.yximgs.com
 domain, v2-api-channel-launcher.hismarttv.com
@@ -926,6 +939,7 @@ domain, v2.reachmax.cn
 domain, v2mi.gdt.qq.com
 domain, v3-ad.video.yximgs.com
 domain, v3.gdt.qq.com
+domain, v3mi.gdt.qq.com
 domain, vd6.l.qq.com
 domain, vi.l.qq.com
 domain, video-ad.sm.cn
