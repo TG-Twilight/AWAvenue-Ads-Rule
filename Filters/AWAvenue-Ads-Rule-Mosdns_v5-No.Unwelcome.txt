@@ -1,9 +1,9 @@
 #Title: AWAvenue Ads Rule (No.Unwelcome)
 #--------------------------------------
-#Total lines: 903
+#Total lines: 916
 #Version: 1.8.0-release
-#Update time: 2026-12-29 01:32:24 UTC+8
-#Update content: 新增拦截更多TikTok、Weibo广告域名，移除误拦Google Ads、AdSense、Yahoo广告主后台
+#Update time: 2026-12-29 02:20:12 UTC+8
+#Update content: 新增拦截Weibo、Zhihu、JD广告与埋点域名，修复误拦Weibo个性化广告设置页
 
 #Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 #License: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
@@ -278,13 +278,14 @@ full:bes-mtj.baidu.com
 full:bgg.baidu.com
 full:bianxian.com
 full:bid.shanghailingye.cn
-full:biz.weibo.com
 full:bj-td-menta-01-callback.advlion.com
 full:bj.ad.track.66mobi.com
 full:books-analytics-events.apple.com
 full:boost-cmp.hismarttv.com
 full:bootpreload.uve.weibo.com
+full:bootrealtime.uve.weibo.com
 full:brandadsstatic.vivo.com.cn
+full:brandvideo.biz.weibo.com
 full:browser.events.data.msn.cn
 full:browser.events.data.msn.com
 full:bsrv.qq.com
@@ -446,6 +447,7 @@ full:iadsdk.apple.com
 full:ifacelog.iqiyi.com
 full:ifs.tanx.com
 full:ii.gdt.qq.com
+full:im-x.jd.com
 full:image-ad.sm.cn
 full:image.hpplay.cn
 full:images.outbrainimg.com
@@ -639,6 +641,8 @@ full:pl.cp31.ott.cibntv.net
 full:plbslog.umeng.com
 full:pms.mb.qq.com
 full:pos.baidu.com
+full:preload-click.uve.weibo.com
+full:preload-impression.uve.weibo.com
 full:prod-mediate-events.applovin.com
 full:prom-sdkv2.jysper.net
 full:promotion-partner.kuaishou.com
@@ -696,15 +700,19 @@ full:sdk.hzzfcm.com
 full:sdk.markmedia.com.cn
 full:sdk.mobads.adwangmai.com
 full:sdk.zhangyuyidong.cn
+full:sdkaction.biz.weibo.com
 full:sdkapi.cloooud.com
 full:sdkapp.uve.weibo.com
 full:sdkauth.hpplay.cn
+full:sdkclick.biz.weibo.com
+full:sdkclick.uve.weibo.com
 full:sdkconfig.ad.intl.xiaomi.com
 full:sdkconfig.ad.xiaomi.com
 full:sdkconfig.play.aiseet.atianqi.com
 full:sdkconfig.video.qq.com
 full:sdkg.fancyapi.com
 full:sdklog.zhangyuyidong.cn
+full:sdkmonitor.biz.weibo.com
 full:sdkreport.e.qq.com
 full:sdktmp.hubcloud.com.cn
 full:sdownload.stargame.com
@@ -745,6 +753,7 @@ full:stats.wp.com
 full:statsigapi.net
 full:stg-data.ads.heytapmobi.com
 full:success.ctobsnssdk.com
+full:sugar.zhihu.com
 full:supply.inmobicdn.net
 full:sv-video.play.aiseet.atianqi.com
 full:syh-imp.cdnjtzy.com
@@ -782,6 +791,7 @@ full:tmead.y.qq.com
 full:tmeadcomm.y.qq.com
 full:tobapplog.ctobsnssdk.com
 full:toblog.ctobsnssdk.com
+full:toblog.volceapplog.com
 full:tpc.googlesyndication-cn.com
 full:tpc.googlesyndication.com
 full:tr-asia.adsmoloco.com
@@ -850,10 +860,13 @@ full:vipgslb.hpplay.cn
 full:virusinfo-cloudscan-cn.heytapmobi.com
 full:vlive.qqvideo.tc.qq.com
 full:volc.bj.ad.track.66mobi.com
+full:vs.biz.weibo.com
 full:vungle.com
 full:w.l.qq.com
 full:watson.microsoft.com
 full:watson.telemetry.microsoft.com
+full:wbapp.mobile.sina.cn
+full:wbapp.uve.weibo.com
 full:wcp.taobao.com
 full:weather-analytics-events.apple.com
 full:weather-community-drcn.weather.dbankcloud.cn

@@ -1,9 +1,9 @@
 #Title: AWAvenue Ads Rule (Only.Ads)
 #--------------------------------------
-#Total lines: 666
+#Total lines: 678
 #Version: 1.8.0-release
-#Update time: 2026-12-29 01:32:24 UTC+8
-#Update content: 新增拦截更多TikTok、Weibo广告域名，移除误拦Google Ads、AdSense、Yahoo广告主后台
+#Update time: 2026-12-29 02:20:12 UTC+8
+#Update content: 新增拦截Weibo、Zhihu、JD广告与埋点域名，修复误拦Weibo个性化广告设置页
 
 #Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 #License: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
@@ -248,12 +248,13 @@ domain, beizi.biz
 domain, bgg.baidu.com
 domain, bianxian.com
 domain, bid.shanghailingye.cn
-domain, biz.weibo.com
 domain, bj-td-menta-01-callback.advlion.com
 domain, bj.ad.track.66mobi.com
 domain, boost-cmp.hismarttv.com
 domain, bootpreload.uve.weibo.com
+domain, bootrealtime.uve.weibo.com
 domain, brandadsstatic.vivo.com.cn
+domain, brandvideo.biz.weibo.com
 domain, bsrv.qq.com
 domain, business-api.tiktok.com
 domain, c.bidtoolads.com
@@ -368,6 +369,7 @@ domain, iadmusicmat.music.126.net
 domain, iadsdk.apple.com
 domain, ifs.tanx.com
 domain, ii.gdt.qq.com
+domain, im-x.jd.com
 domain, image-ad.sm.cn
 domain, image.hpplay.cn
 domain, images.outbrainimg.com
@@ -482,6 +484,8 @@ domain, pica-ad-api.diwodiwo.xyz
 domain, pixon.ads-pixiv.net
 domain, pms.mb.qq.com
 domain, pos.baidu.com
+domain, preload-click.uve.weibo.com
+domain, preload-impression.uve.weibo.com
 domain, prod-mediate-events.applovin.com
 domain, prom-sdkv2.jysper.net
 domain, promotion-partner.kuaishou.com
@@ -529,15 +533,19 @@ domain, sdk.hzzfcm.com
 domain, sdk.markmedia.com.cn
 domain, sdk.mobads.adwangmai.com
 domain, sdk.zhangyuyidong.cn
+domain, sdkaction.biz.weibo.com
 domain, sdkapi.cloooud.com
 domain, sdkapp.uve.weibo.com
 domain, sdkauth.hpplay.cn
+domain, sdkclick.biz.weibo.com
+domain, sdkclick.uve.weibo.com
 domain, sdkconfig.ad.intl.xiaomi.com
 domain, sdkconfig.ad.xiaomi.com
 domain, sdkconfig.play.aiseet.atianqi.com
 domain, sdkconfig.video.qq.com
 domain, sdkg.fancyapi.com
 domain, sdklog.zhangyuyidong.cn
+domain, sdkmonitor.biz.weibo.com
 domain, sdkreport.e.qq.com
 domain, sdktmp.hubcloud.com.cn
 domain, sdownload.stargame.com
@@ -564,6 +572,7 @@ domain, static.fancyapi.com
 domain, statichf.shihuocdn.cn
 domain, statics.woozooo.com
 domain, stg-data.ads.heytapmobi.com
+domain, sugar.zhihu.com
 domain, supply.inmobicdn.net
 domain, sv-video.play.aiseet.atianqi.com
 domain, syh-imp.cdnjtzy.com
@@ -637,8 +646,11 @@ domain, vipgslb.hpplay.cn
 domain, vlion.cn
 domain, vlive.qqvideo.tc.qq.com
 domain, volc.bj.ad.track.66mobi.com
+domain, vs.biz.weibo.com
 domain, vungle.com
 domain, w.l.qq.com
+domain, wbapp.mobile.sina.cn
+domain, wbapp.uve.weibo.com
 domain, wcp.taobao.com
 domain, weather-community-drcn.weather.dbankcloud.cn
 domain, webview.unityads.unity3d.com

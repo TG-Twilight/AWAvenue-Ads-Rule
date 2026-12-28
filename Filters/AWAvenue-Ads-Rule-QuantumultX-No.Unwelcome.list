@@ -1,9 +1,9 @@
 #Title: AWAvenue Ads Rule (No.Unwelcome)
 #--------------------------------------
-#Total lines: 916
+#Total lines: 929
 #Version: 1.8.0-release
-#Update time: 2026-12-29 01:32:24 UTC+8
-#Update content: 新增拦截更多TikTok、Weibo广告域名，移除误拦Google Ads、AdSense、Yahoo广告主后台
+#Update time: 2026-12-29 02:20:12 UTC+8
+#Update content: 新增拦截Weibo、Zhihu、JD广告与埋点域名，修复误拦Weibo个性化广告设置页
 
 #Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 #License: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
@@ -291,13 +291,14 @@ DOMAIN,bes-mtj.baidu.com,reject
 DOMAIN,bgg.baidu.com,reject
 DOMAIN,bianxian.com,reject
 DOMAIN,bid.shanghailingye.cn,reject
-DOMAIN,biz.weibo.com,reject
 DOMAIN,bj-td-menta-01-callback.advlion.com,reject
 DOMAIN,bj.ad.track.66mobi.com,reject
 DOMAIN,books-analytics-events.apple.com,reject
 DOMAIN,boost-cmp.hismarttv.com,reject
 DOMAIN,bootpreload.uve.weibo.com,reject
+DOMAIN,bootrealtime.uve.weibo.com,reject
 DOMAIN,brandadsstatic.vivo.com.cn,reject
+DOMAIN,brandvideo.biz.weibo.com,reject
 DOMAIN,browser.events.data.msn.cn,reject
 DOMAIN,browser.events.data.msn.com,reject
 DOMAIN,bsrv.qq.com,reject
@@ -459,6 +460,7 @@ DOMAIN,iadsdk.apple.com,reject
 DOMAIN,ifacelog.iqiyi.com,reject
 DOMAIN,ifs.tanx.com,reject
 DOMAIN,ii.gdt.qq.com,reject
+DOMAIN,im-x.jd.com,reject
 DOMAIN,image-ad.sm.cn,reject
 DOMAIN,image.hpplay.cn,reject
 DOMAIN,images.outbrainimg.com,reject
@@ -652,6 +654,8 @@ DOMAIN,pl.cp31.ott.cibntv.net,reject
 DOMAIN,plbslog.umeng.com,reject
 DOMAIN,pms.mb.qq.com,reject
 DOMAIN,pos.baidu.com,reject
+DOMAIN,preload-click.uve.weibo.com,reject
+DOMAIN,preload-impression.uve.weibo.com,reject
 DOMAIN,prod-mediate-events.applovin.com,reject
 DOMAIN,prom-sdkv2.jysper.net,reject
 DOMAIN,promotion-partner.kuaishou.com,reject
@@ -709,15 +713,19 @@ DOMAIN,sdk.hzzfcm.com,reject
 DOMAIN,sdk.markmedia.com.cn,reject
 DOMAIN,sdk.mobads.adwangmai.com,reject
 DOMAIN,sdk.zhangyuyidong.cn,reject
+DOMAIN,sdkaction.biz.weibo.com,reject
 DOMAIN,sdkapi.cloooud.com,reject
 DOMAIN,sdkapp.uve.weibo.com,reject
 DOMAIN,sdkauth.hpplay.cn,reject
+DOMAIN,sdkclick.biz.weibo.com,reject
+DOMAIN,sdkclick.uve.weibo.com,reject
 DOMAIN,sdkconfig.ad.intl.xiaomi.com,reject
 DOMAIN,sdkconfig.ad.xiaomi.com,reject
 DOMAIN,sdkconfig.play.aiseet.atianqi.com,reject
 DOMAIN,sdkconfig.video.qq.com,reject
 DOMAIN,sdkg.fancyapi.com,reject
 DOMAIN,sdklog.zhangyuyidong.cn,reject
+DOMAIN,sdkmonitor.biz.weibo.com,reject
 DOMAIN,sdkreport.e.qq.com,reject
 DOMAIN,sdktmp.hubcloud.com.cn,reject
 DOMAIN,sdownload.stargame.com,reject
@@ -758,6 +766,7 @@ DOMAIN,stats.wp.com,reject
 DOMAIN,statsigapi.net,reject
 DOMAIN,stg-data.ads.heytapmobi.com,reject
 DOMAIN,success.ctobsnssdk.com,reject
+DOMAIN,sugar.zhihu.com,reject
 DOMAIN,supply.inmobicdn.net,reject
 DOMAIN,sv-video.play.aiseet.atianqi.com,reject
 DOMAIN,syh-imp.cdnjtzy.com,reject
@@ -795,6 +804,7 @@ DOMAIN,tmead.y.qq.com,reject
 DOMAIN,tmeadcomm.y.qq.com,reject
 DOMAIN,tobapplog.ctobsnssdk.com,reject
 DOMAIN,toblog.ctobsnssdk.com,reject
+DOMAIN,toblog.volceapplog.com,reject
 DOMAIN,tpc.googlesyndication-cn.com,reject
 DOMAIN,tpc.googlesyndication.com,reject
 DOMAIN,tr-asia.adsmoloco.com,reject
@@ -863,10 +873,13 @@ DOMAIN,vipgslb.hpplay.cn,reject
 DOMAIN,virusinfo-cloudscan-cn.heytapmobi.com,reject
 DOMAIN,vlive.qqvideo.tc.qq.com,reject
 DOMAIN,volc.bj.ad.track.66mobi.com,reject
+DOMAIN,vs.biz.weibo.com,reject
 DOMAIN,vungle.com,reject
 DOMAIN,w.l.qq.com,reject
 DOMAIN,watson.microsoft.com,reject
 DOMAIN,watson.telemetry.microsoft.com,reject
+DOMAIN,wbapp.mobile.sina.cn,reject
+DOMAIN,wbapp.uve.weibo.com,reject
 DOMAIN,wcp.taobao.com,reject
 DOMAIN,weather-analytics-events.apple.com,reject
 DOMAIN,weather-community-drcn.weather.dbankcloud.cn,reject

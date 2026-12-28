@@ -292,13 +292,14 @@ full:bes-mtj.baidu.com
 full:bgg.baidu.com
 full:bianxian.com
 full:bid.shanghailingye.cn
-full:biz.weibo.com
 full:bj-td-menta-01-callback.advlion.com
 full:bj.ad.track.66mobi.com
 full:books-analytics-events.apple.com
 full:boost-cmp.hismarttv.com
 full:bootpreload.uve.weibo.com
+full:bootrealtime.uve.weibo.com
 full:brandadsstatic.vivo.com.cn
+full:brandvideo.biz.weibo.com
 full:browser.events.data.msn.cn
 full:browser.events.data.msn.com
 full:browsercfg-drcn.cloud.dbankcloud.cn
@@ -482,6 +483,7 @@ full:iadsdk.apple.com
 full:ifacelog.iqiyi.com
 full:ifs.tanx.com
 full:ii.gdt.qq.com
+full:im-x.jd.com
 full:image-ad.sm.cn
 full:image.hpplay.cn
 full:images.outbrainimg.com
@@ -698,6 +700,8 @@ full:plbslog.umeng.com
 full:pms.mb.qq.com
 full:policy.video.ptqy.gitv.tv
 full:pos.baidu.com
+full:preload-click.uve.weibo.com
+full:preload-impression.uve.weibo.com
 full:prod-mediate-events.applovin.com
 full:prom-sdkv2.jysper.net
 full:promotion-partner.kuaishou.com
@@ -760,9 +764,12 @@ full:sdk.hzzfcm.com
 full:sdk.markmedia.com.cn
 full:sdk.mobads.adwangmai.com
 full:sdk.zhangyuyidong.cn
+full:sdkaction.biz.weibo.com
 full:sdkapi.cloooud.com
 full:sdkapp.uve.weibo.com
 full:sdkauth.hpplay.cn
+full:sdkclick.biz.weibo.com
+full:sdkclick.uve.weibo.com
 full:sdkconf.avlyun.com
 full:sdkconfig.ad.intl.xiaomi.com
 full:sdkconfig.ad.xiaomi.com
@@ -770,6 +777,7 @@ full:sdkconfig.play.aiseet.atianqi.com
 full:sdkconfig.video.qq.com
 full:sdkg.fancyapi.com
 full:sdklog.zhangyuyidong.cn
+full:sdkmonitor.biz.weibo.com
 full:sdkoptedge.chinanetcenter.com
 full:sdkreport.e.qq.com
 full:sdktmp.hubcloud.com.cn
@@ -780,6 +788,7 @@ full:search5-search-hl.ixigua.com
 full:search5-search.ixigua.com
 full:securemetrics.apple.com
 full:securepubads.g.doubleclick.net
+full:seeds-sina.xycdn.com
 full:sensors-log.dongqiudi.com
 full:sentry.music.163.com
 full:service.changhong.upgrade2.huan.tv
@@ -815,6 +824,7 @@ full:statsigapi.net
 full:stg-data.ads.heytapmobi.com
 full:stun.hitv.com
 full:success.ctobsnssdk.com
+full:sugar.zhihu.com
 full:supply.inmobicdn.net
 full:sv-video.play.aiseet.atianqi.com
 full:syh-imp.cdnjtzy.com
@@ -868,6 +878,7 @@ full:tnc3-bjlgy.snssdk.com
 full:tnc3-bjlgy.toutiaoapi.com
 full:tobapplog.ctobsnssdk.com
 full:toblog.ctobsnssdk.com
+full:toblog.volceapplog.com
 full:tpa-hcdn.iqiyi.com
 full:tpc.googlesyndication-cn.com
 full:tpc.googlesyndication.com
@@ -945,6 +956,7 @@ full:vipgslb.hpplay.cn
 full:virusinfo-cloudscan-cn.heytapmobi.com
 full:vlive.qqvideo.tc.qq.com
 full:volc.bj.ad.track.66mobi.com
+full:vs.biz.weibo.com
 full:vungle.com
 full:w.l.qq.com
 full:w1.askwai.com
@@ -952,6 +964,8 @@ full:w1.gskwai.com
 full:w1.kskwai.com
 full:watson.microsoft.com
 full:watson.telemetry.microsoft.com
+full:wbapp.mobile.sina.cn
+full:wbapp.uve.weibo.com
 full:wcp.taobao.com
 full:weather-analytics-events.apple.com
 full:weather-community-drcn.weather.dbankcloud.cn

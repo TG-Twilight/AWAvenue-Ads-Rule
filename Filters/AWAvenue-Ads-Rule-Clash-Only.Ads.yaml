@@ -1,9 +1,9 @@
 #Title: AWAvenue Ads Rule (Only.Ads)
 #--------------------------------------
-#Total lines: 667
+#Total lines: 679
 #Version: 1.8.0-release
-#Update time: 2026-12-29 01:32:24 UTC+8
-#Update content: 新增拦截更多TikTok、Weibo广告域名，移除误拦Google Ads、AdSense、Yahoo广告主后台
+#Update time: 2026-12-29 02:20:12 UTC+8
+#Update content: 新增拦截Weibo、Zhihu、JD广告与埋点域名，修复误拦Weibo个性化广告设置页
 
 #Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 #License: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
@@ -242,12 +242,13 @@ payload:
   - 'bgg.baidu.com'
   - 'bianxian.com'
   - 'bid.shanghailingye.cn'
-  - 'biz.weibo.com'
   - 'bj-td-menta-01-callback.advlion.com'
   - 'bj.ad.track.66mobi.com'
   - 'boost-cmp.hismarttv.com'
   - 'bootpreload.uve.weibo.com'
+  - 'bootrealtime.uve.weibo.com'
   - 'brandadsstatic.vivo.com.cn'
+  - 'brandvideo.biz.weibo.com'
   - 'bsrv.qq.com'
   - 'business-api.tiktok.com'
   - 'c.bidtoolads.com'
@@ -362,6 +363,7 @@ payload:
   - 'iadsdk.apple.com'
   - 'ifs.tanx.com'
   - 'ii.gdt.qq.com'
+  - 'im-x.jd.com'
   - 'image-ad.sm.cn'
   - 'image.hpplay.cn'
   - 'images.outbrainimg.com'
@@ -476,6 +478,8 @@ payload:
   - 'pixon.ads-pixiv.net'
   - 'pms.mb.qq.com'
   - 'pos.baidu.com'
+  - 'preload-click.uve.weibo.com'
+  - 'preload-impression.uve.weibo.com'
   - 'prod-mediate-events.applovin.com'
   - 'prom-sdkv2.jysper.net'
   - 'promotion-partner.kuaishou.com'
@@ -523,15 +527,19 @@ payload:
   - 'sdk.markmedia.com.cn'
   - 'sdk.mobads.adwangmai.com'
   - 'sdk.zhangyuyidong.cn'
+  - 'sdkaction.biz.weibo.com'
   - 'sdkapi.cloooud.com'
   - 'sdkapp.uve.weibo.com'
   - 'sdkauth.hpplay.cn'
+  - 'sdkclick.biz.weibo.com'
+  - 'sdkclick.uve.weibo.com'
   - 'sdkconfig.ad.intl.xiaomi.com'
   - 'sdkconfig.ad.xiaomi.com'
   - 'sdkconfig.play.aiseet.atianqi.com'
   - 'sdkconfig.video.qq.com'
   - 'sdkg.fancyapi.com'
   - 'sdklog.zhangyuyidong.cn'
+  - 'sdkmonitor.biz.weibo.com'
   - 'sdkreport.e.qq.com'
   - 'sdktmp.hubcloud.com.cn'
   - 'sdownload.stargame.com'
@@ -558,6 +566,7 @@ payload:
   - 'statichf.shihuocdn.cn'
   - 'statics.woozooo.com'
   - 'stg-data.ads.heytapmobi.com'
+  - 'sugar.zhihu.com'
   - 'supply.inmobicdn.net'
   - 'sv-video.play.aiseet.atianqi.com'
   - 'syh-imp.cdnjtzy.com'
@@ -629,8 +638,11 @@ payload:
   - 'vipgslb.hpplay.cn'
   - 'vlive.qqvideo.tc.qq.com'
   - 'volc.bj.ad.track.66mobi.com'
+  - 'vs.biz.weibo.com'
   - 'vungle.com'
   - 'w.l.qq.com'
+  - 'wbapp.mobile.sina.cn'
+  - 'wbapp.uve.weibo.com'
   - 'wcp.taobao.com'
   - 'weather-community-drcn.weather.dbankcloud.cn'
   - 'webview.unityads.unity3d.com'

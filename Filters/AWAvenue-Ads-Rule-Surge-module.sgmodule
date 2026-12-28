@@ -1,5 +1,5 @@
 #!name=AWAvenue Ads Rule
-#!desc=Update time: 2026-12-29 01:32:23 UTC+8\nHomepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
+#!desc=Update time: 2026-12-29 02:20:12 UTC+8\nHomepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 #!category=广告拦截
 #!author=TG-Twilight[https://github.com/TG-Twilight]
 #!icon=https://avatars.githubusercontent.com/u/121682528?s=144
@@ -299,13 +299,14 @@ DOMAIN,bes-mtj.baidu.com,REJECT,extended-matching,pre-matching
 DOMAIN,bgg.baidu.com,REJECT,extended-matching,pre-matching
 DOMAIN,bianxian.com,REJECT,extended-matching,pre-matching
 DOMAIN,bid.shanghailingye.cn,REJECT,extended-matching,pre-matching
-DOMAIN,biz.weibo.com,REJECT,extended-matching,pre-matching
 DOMAIN,bj-td-menta-01-callback.advlion.com,REJECT,extended-matching,pre-matching
 DOMAIN,bj.ad.track.66mobi.com,REJECT,extended-matching,pre-matching
 DOMAIN,books-analytics-events.apple.com,REJECT,extended-matching,pre-matching
 DOMAIN,boost-cmp.hismarttv.com,REJECT,extended-matching,pre-matching
 DOMAIN,bootpreload.uve.weibo.com,REJECT,extended-matching,pre-matching
+DOMAIN,bootrealtime.uve.weibo.com,REJECT,extended-matching,pre-matching
 DOMAIN,brandadsstatic.vivo.com.cn,REJECT,extended-matching,pre-matching
+DOMAIN,brandvideo.biz.weibo.com,REJECT,extended-matching,pre-matching
 DOMAIN,browser.events.data.msn.cn,REJECT,extended-matching,pre-matching
 DOMAIN,browser.events.data.msn.com,REJECT,extended-matching,pre-matching
 DOMAIN,browsercfg-drcn.cloud.dbankcloud.cn,REJECT,extended-matching,pre-matching
@@ -489,6 +490,7 @@ DOMAIN,iadsdk.apple.com,REJECT,extended-matching,pre-matching
 DOMAIN,ifacelog.iqiyi.com,REJECT,extended-matching,pre-matching
 DOMAIN,ifs.tanx.com,REJECT,extended-matching,pre-matching
 DOMAIN,ii.gdt.qq.com,REJECT,extended-matching,pre-matching
+DOMAIN,im-x.jd.com,REJECT,extended-matching,pre-matching
 DOMAIN,image-ad.sm.cn,REJECT,extended-matching,pre-matching
 DOMAIN,image.hpplay.cn,REJECT,extended-matching,pre-matching
 DOMAIN,images.outbrainimg.com,REJECT,extended-matching,pre-matching
@@ -705,6 +707,8 @@ DOMAIN,plbslog.umeng.com,REJECT,extended-matching,pre-matching
 DOMAIN,pms.mb.qq.com,REJECT,extended-matching,pre-matching
 DOMAIN,policy.video.ptqy.gitv.tv,REJECT,extended-matching,pre-matching
 DOMAIN,pos.baidu.com,REJECT,extended-matching,pre-matching
+DOMAIN,preload-click.uve.weibo.com,REJECT,extended-matching,pre-matching
+DOMAIN,preload-impression.uve.weibo.com,REJECT,extended-matching,pre-matching
 DOMAIN,prod-mediate-events.applovin.com,REJECT,extended-matching,pre-matching
 DOMAIN,prom-sdkv2.jysper.net,REJECT,extended-matching,pre-matching
 DOMAIN,promotion-partner.kuaishou.com,REJECT,extended-matching,pre-matching
@@ -767,9 +771,12 @@ DOMAIN,sdk.hzzfcm.com,REJECT,extended-matching,pre-matching
 DOMAIN,sdk.markmedia.com.cn,REJECT,extended-matching,pre-matching
 DOMAIN,sdk.mobads.adwangmai.com,REJECT,extended-matching,pre-matching
 DOMAIN,sdk.zhangyuyidong.cn,REJECT,extended-matching,pre-matching
+DOMAIN,sdkaction.biz.weibo.com,REJECT,extended-matching,pre-matching
 DOMAIN,sdkapi.cloooud.com,REJECT,extended-matching,pre-matching
 DOMAIN,sdkapp.uve.weibo.com,REJECT,extended-matching,pre-matching
 DOMAIN,sdkauth.hpplay.cn,REJECT,extended-matching,pre-matching
+DOMAIN,sdkclick.biz.weibo.com,REJECT,extended-matching,pre-matching
+DOMAIN,sdkclick.uve.weibo.com,REJECT,extended-matching,pre-matching
 DOMAIN,sdkconf.avlyun.com,REJECT,extended-matching,pre-matching
 DOMAIN,sdkconfig.ad.intl.xiaomi.com,REJECT,extended-matching,pre-matching
 DOMAIN,sdkconfig.ad.xiaomi.com,REJECT,extended-matching,pre-matching
@@ -777,6 +784,7 @@ DOMAIN,sdkconfig.play.aiseet.atianqi.com,REJECT,extended-matching,pre-matching
 DOMAIN,sdkconfig.video.qq.com,REJECT,extended-matching,pre-matching
 DOMAIN,sdkg.fancyapi.com,REJECT,extended-matching,pre-matching
 DOMAIN,sdklog.zhangyuyidong.cn,REJECT,extended-matching,pre-matching
+DOMAIN,sdkmonitor.biz.weibo.com,REJECT,extended-matching,pre-matching
 DOMAIN,sdkoptedge.chinanetcenter.com,REJECT,extended-matching,pre-matching
 DOMAIN,sdkreport.e.qq.com,REJECT,extended-matching,pre-matching
 DOMAIN,sdktmp.hubcloud.com.cn,REJECT,extended-matching,pre-matching
@@ -787,6 +795,7 @@ DOMAIN,search5-search-hl.ixigua.com,REJECT,extended-matching,pre-matching
 DOMAIN,search5-search.ixigua.com,REJECT,extended-matching,pre-matching
 DOMAIN,securemetrics.apple.com,REJECT,extended-matching,pre-matching
 DOMAIN,securepubads.g.doubleclick.net,REJECT,extended-matching,pre-matching
+DOMAIN,seeds-sina.xycdn.com,REJECT,extended-matching,pre-matching
 DOMAIN,sensors-log.dongqiudi.com,REJECT,extended-matching,pre-matching
 DOMAIN,sentry.music.163.com,REJECT,extended-matching,pre-matching
 DOMAIN,service.changhong.upgrade2.huan.tv,REJECT,extended-matching,pre-matching
@@ -822,6 +831,7 @@ DOMAIN,statsigapi.net,REJECT,extended-matching,pre-matching
 DOMAIN,stg-data.ads.heytapmobi.com,REJECT,extended-matching,pre-matching
 DOMAIN,stun.hitv.com,REJECT,extended-matching,pre-matching
 DOMAIN,success.ctobsnssdk.com,REJECT,extended-matching,pre-matching
+DOMAIN,sugar.zhihu.com,REJECT,extended-matching,pre-matching
 DOMAIN,supply.inmobicdn.net,REJECT,extended-matching,pre-matching
 DOMAIN,sv-video.play.aiseet.atianqi.com,REJECT,extended-matching,pre-matching
 DOMAIN,syh-imp.cdnjtzy.com,REJECT,extended-matching,pre-matching
@@ -875,6 +885,7 @@ DOMAIN,tnc3-bjlgy.snssdk.com,REJECT,extended-matching,pre-matching
 DOMAIN,tnc3-bjlgy.toutiaoapi.com,REJECT,extended-matching,pre-matching
 DOMAIN,tobapplog.ctobsnssdk.com,REJECT,extended-matching,pre-matching
 DOMAIN,toblog.ctobsnssdk.com,REJECT,extended-matching,pre-matching
+DOMAIN,toblog.volceapplog.com,REJECT,extended-matching,pre-matching
 DOMAIN,tpa-hcdn.iqiyi.com,REJECT,extended-matching,pre-matching
 DOMAIN,tpc.googlesyndication-cn.com,REJECT,extended-matching,pre-matching
 DOMAIN,tpc.googlesyndication.com,REJECT,extended-matching,pre-matching
@@ -952,6 +963,7 @@ DOMAIN,vipgslb.hpplay.cn,REJECT,extended-matching,pre-matching
 DOMAIN,virusinfo-cloudscan-cn.heytapmobi.com,REJECT,extended-matching,pre-matching
 DOMAIN,vlive.qqvideo.tc.qq.com,REJECT,extended-matching,pre-matching
 DOMAIN,volc.bj.ad.track.66mobi.com,REJECT,extended-matching,pre-matching
+DOMAIN,vs.biz.weibo.com,REJECT,extended-matching,pre-matching
 DOMAIN,vungle.com,REJECT,extended-matching,pre-matching
 DOMAIN,w.l.qq.com,REJECT,extended-matching,pre-matching
 DOMAIN,w1.askwai.com,REJECT,extended-matching,pre-matching
@@ -959,6 +971,8 @@ DOMAIN,w1.gskwai.com,REJECT,extended-matching,pre-matching
 DOMAIN,w1.kskwai.com,REJECT,extended-matching,pre-matching
 DOMAIN,watson.microsoft.com,REJECT,extended-matching,pre-matching
 DOMAIN,watson.telemetry.microsoft.com,REJECT,extended-matching,pre-matching
+DOMAIN,wbapp.mobile.sina.cn,REJECT,extended-matching,pre-matching
+DOMAIN,wbapp.uve.weibo.com,REJECT,extended-matching,pre-matching
 DOMAIN,wcp.taobao.com,REJECT,extended-matching,pre-matching
 DOMAIN,weather-analytics-events.apple.com,REJECT,extended-matching,pre-matching
 DOMAIN,weather-community-drcn.weather.dbankcloud.cn,REJECT,extended-matching,pre-matching

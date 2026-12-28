@@ -1,9 +1,9 @@
 !Title: AWAvenue Ads Rule (Only.Ads)
 !--------------------------------------
-!Total lines: 1324
+!Total lines: 1348
 !Version: 1.8.0-release
-!Update time: 2026-12-29 01:32:24 UTC+8
-!Update content: 新增拦截更多TikTok、Weibo广告域名，移除误拦Google Ads、AdSense、Yahoo广告主后台
+!Update time: 2026-12-29 02:20:12 UTC+8
+!Update content: 新增拦截Weibo、Zhihu、JD广告与埋点域名，修复误拦Weibo个性化广告设置页
 
 !Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 !License: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
@@ -481,8 +481,6 @@ ip dns static add address=240.0.0.1 name=bianxian.com
 ip dns static add address=:: name=bianxian.com
 ip dns static add address=240.0.0.1 name=bid.shanghailingye.cn
 ip dns static add address=:: name=bid.shanghailingye.cn
-ip dns static add address=240.0.0.1 name=biz.weibo.com
-ip dns static add address=:: name=biz.weibo.com
 ip dns static add address=240.0.0.1 name=bj-td-menta-01-callback.advlion.com
 ip dns static add address=:: name=bj-td-menta-01-callback.advlion.com
 ip dns static add address=240.0.0.1 name=bj.ad.track.66mobi.com
@@ -491,8 +489,12 @@ ip dns static add address=240.0.0.1 name=boost-cmp.hismarttv.com
 ip dns static add address=:: name=boost-cmp.hismarttv.com
 ip dns static add address=240.0.0.1 name=bootpreload.uve.weibo.com
 ip dns static add address=:: name=bootpreload.uve.weibo.com
+ip dns static add address=240.0.0.1 name=bootrealtime.uve.weibo.com
+ip dns static add address=:: name=bootrealtime.uve.weibo.com
 ip dns static add address=240.0.0.1 name=brandadsstatic.vivo.com.cn
 ip dns static add address=:: name=brandadsstatic.vivo.com.cn
+ip dns static add address=240.0.0.1 name=brandvideo.biz.weibo.com
+ip dns static add address=:: name=brandvideo.biz.weibo.com
 ip dns static add address=240.0.0.1 name=bsrv.qq.com
 ip dns static add address=:: name=bsrv.qq.com
 ip dns static add address=240.0.0.1 name=business-api.tiktok.com
@@ -721,6 +723,8 @@ ip dns static add address=240.0.0.1 name=ifs.tanx.com
 ip dns static add address=:: name=ifs.tanx.com
 ip dns static add address=240.0.0.1 name=ii.gdt.qq.com
 ip dns static add address=:: name=ii.gdt.qq.com
+ip dns static add address=240.0.0.1 name=im-x.jd.com
+ip dns static add address=:: name=im-x.jd.com
 ip dns static add address=240.0.0.1 name=image-ad.sm.cn
 ip dns static add address=:: name=image-ad.sm.cn
 ip dns static add address=240.0.0.1 name=image.hpplay.cn
@@ -949,6 +953,10 @@ ip dns static add address=240.0.0.1 name=pms.mb.qq.com
 ip dns static add address=:: name=pms.mb.qq.com
 ip dns static add address=240.0.0.1 name=pos.baidu.com
 ip dns static add address=:: name=pos.baidu.com
+ip dns static add address=240.0.0.1 name=preload-click.uve.weibo.com
+ip dns static add address=:: name=preload-click.uve.weibo.com
+ip dns static add address=240.0.0.1 name=preload-impression.uve.weibo.com
+ip dns static add address=:: name=preload-impression.uve.weibo.com
 ip dns static add address=240.0.0.1 name=prod-mediate-events.applovin.com
 ip dns static add address=:: name=prod-mediate-events.applovin.com
 ip dns static add address=240.0.0.1 name=prom-sdkv2.jysper.net
@@ -1043,12 +1051,18 @@ ip dns static add address=240.0.0.1 name=sdk.mobads.adwangmai.com
 ip dns static add address=:: name=sdk.mobads.adwangmai.com
 ip dns static add address=240.0.0.1 name=sdk.zhangyuyidong.cn
 ip dns static add address=:: name=sdk.zhangyuyidong.cn
+ip dns static add address=240.0.0.1 name=sdkaction.biz.weibo.com
+ip dns static add address=:: name=sdkaction.biz.weibo.com
 ip dns static add address=240.0.0.1 name=sdkapi.cloooud.com
 ip dns static add address=:: name=sdkapi.cloooud.com
 ip dns static add address=240.0.0.1 name=sdkapp.uve.weibo.com
 ip dns static add address=:: name=sdkapp.uve.weibo.com
 ip dns static add address=240.0.0.1 name=sdkauth.hpplay.cn
 ip dns static add address=:: name=sdkauth.hpplay.cn
+ip dns static add address=240.0.0.1 name=sdkclick.biz.weibo.com
+ip dns static add address=:: name=sdkclick.biz.weibo.com
+ip dns static add address=240.0.0.1 name=sdkclick.uve.weibo.com
+ip dns static add address=:: name=sdkclick.uve.weibo.com
 ip dns static add address=240.0.0.1 name=sdkconfig.ad.intl.xiaomi.com
 ip dns static add address=:: name=sdkconfig.ad.intl.xiaomi.com
 ip dns static add address=240.0.0.1 name=sdkconfig.ad.xiaomi.com
@@ -1061,6 +1075,8 @@ ip dns static add address=240.0.0.1 name=sdkg.fancyapi.com
 ip dns static add address=:: name=sdkg.fancyapi.com
 ip dns static add address=240.0.0.1 name=sdklog.zhangyuyidong.cn
 ip dns static add address=:: name=sdklog.zhangyuyidong.cn
+ip dns static add address=240.0.0.1 name=sdkmonitor.biz.weibo.com
+ip dns static add address=:: name=sdkmonitor.biz.weibo.com
 ip dns static add address=240.0.0.1 name=sdkreport.e.qq.com
 ip dns static add address=:: name=sdkreport.e.qq.com
 ip dns static add address=240.0.0.1 name=sdktmp.hubcloud.com.cn
@@ -1113,6 +1129,8 @@ ip dns static add address=240.0.0.1 name=statics.woozooo.com
 ip dns static add address=:: name=statics.woozooo.com
 ip dns static add address=240.0.0.1 name=stg-data.ads.heytapmobi.com
 ip dns static add address=:: name=stg-data.ads.heytapmobi.com
+ip dns static add address=240.0.0.1 name=sugar.zhihu.com
+ip dns static add address=:: name=sugar.zhihu.com
 ip dns static add address=240.0.0.1 name=supply.inmobicdn.net
 ip dns static add address=:: name=supply.inmobicdn.net
 ip dns static add address=240.0.0.1 name=sv-video.play.aiseet.atianqi.com
@@ -1259,10 +1277,16 @@ ip dns static add address=240.0.0.1 name=vlive.qqvideo.tc.qq.com
 ip dns static add address=:: name=vlive.qqvideo.tc.qq.com
 ip dns static add address=240.0.0.1 name=volc.bj.ad.track.66mobi.com
 ip dns static add address=:: name=volc.bj.ad.track.66mobi.com
+ip dns static add address=240.0.0.1 name=vs.biz.weibo.com
+ip dns static add address=:: name=vs.biz.weibo.com
 ip dns static add address=240.0.0.1 name=vungle.com
 ip dns static add address=:: name=vungle.com
 ip dns static add address=240.0.0.1 name=w.l.qq.com
 ip dns static add address=:: name=w.l.qq.com
+ip dns static add address=240.0.0.1 name=wbapp.mobile.sina.cn
+ip dns static add address=:: name=wbapp.mobile.sina.cn
+ip dns static add address=240.0.0.1 name=wbapp.uve.weibo.com
+ip dns static add address=:: name=wbapp.uve.weibo.com
 ip dns static add address=240.0.0.1 name=wcp.taobao.com
 ip dns static add address=:: name=wcp.taobao.com
 ip dns static add address=240.0.0.1 name=weather-community-drcn.weather.dbankcloud.cn

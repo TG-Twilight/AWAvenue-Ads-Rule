@@ -1,9 +1,9 @@
 #Title: AWAvenue Ads Rule (No.Privacy)
 #--------------------------------------
-#Total lines: 781
+#Total lines: 794
 #Version: 1.8.0-release
-#Update time: 2026-12-29 01:32:24 UTC+8
-#Update content: 新增拦截更多TikTok、Weibo广告域名，移除误拦Google Ads、AdSense、Yahoo广告主后台
+#Update time: 2026-12-29 02:20:12 UTC+8
+#Update content: 新增拦截Weibo、Zhihu、JD广告与埋点域名，修复误拦Weibo个性化广告设置页
 
 #Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 #License: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
@@ -266,12 +266,13 @@ payload:
   - DOMAIN,bgg.baidu.com
   - DOMAIN,bianxian.com
   - DOMAIN,bid.shanghailingye.cn
-  - DOMAIN,biz.weibo.com
   - DOMAIN,bj-td-menta-01-callback.advlion.com
   - DOMAIN,bj.ad.track.66mobi.com
   - DOMAIN,boost-cmp.hismarttv.com
   - DOMAIN,bootpreload.uve.weibo.com
+  - DOMAIN,bootrealtime.uve.weibo.com
   - DOMAIN,brandadsstatic.vivo.com.cn
+  - DOMAIN,brandvideo.biz.weibo.com
   - DOMAIN,browsercfg-drcn.cloud.dbankcloud.cn
   - DOMAIN,bsrv.qq.com
   - DOMAIN,business-api.tiktok.com
@@ -408,6 +409,7 @@ payload:
   - DOMAIN,iadsdk.apple.com
   - DOMAIN,ifs.tanx.com
   - DOMAIN,ii.gdt.qq.com
+  - DOMAIN,im-x.jd.com
   - DOMAIN,image-ad.sm.cn
   - DOMAIN,image.hpplay.cn
   - DOMAIN,images.outbrainimg.com
@@ -545,6 +547,8 @@ payload:
   - DOMAIN,pms.mb.qq.com
   - DOMAIN,policy.video.ptqy.gitv.tv
   - DOMAIN,pos.baidu.com
+  - DOMAIN,preload-click.uve.weibo.com
+  - DOMAIN,preload-impression.uve.weibo.com
   - DOMAIN,prod-mediate-events.applovin.com
   - DOMAIN,prom-sdkv2.jysper.net
   - DOMAIN,promotion-partner.kuaishou.com
@@ -597,9 +601,12 @@ payload:
   - DOMAIN,sdk.markmedia.com.cn
   - DOMAIN,sdk.mobads.adwangmai.com
   - DOMAIN,sdk.zhangyuyidong.cn
+  - DOMAIN,sdkaction.biz.weibo.com
   - DOMAIN,sdkapi.cloooud.com
   - DOMAIN,sdkapp.uve.weibo.com
   - DOMAIN,sdkauth.hpplay.cn
+  - DOMAIN,sdkclick.biz.weibo.com
+  - DOMAIN,sdkclick.uve.weibo.com
   - DOMAIN,sdkconf.avlyun.com
   - DOMAIN,sdkconfig.ad.intl.xiaomi.com
   - DOMAIN,sdkconfig.ad.xiaomi.com
@@ -607,6 +614,7 @@ payload:
   - DOMAIN,sdkconfig.video.qq.com
   - DOMAIN,sdkg.fancyapi.com
   - DOMAIN,sdklog.zhangyuyidong.cn
+  - DOMAIN,sdkmonitor.biz.weibo.com
   - DOMAIN,sdkoptedge.chinanetcenter.com
   - DOMAIN,sdkreport.e.qq.com
   - DOMAIN,sdktmp.hubcloud.com.cn
@@ -616,6 +624,7 @@ payload:
   - DOMAIN,search5-search-hl.ixigua.com
   - DOMAIN,search5-search.ixigua.com
   - DOMAIN,securepubads.g.doubleclick.net
+  - DOMAIN,seeds-sina.xycdn.com
   - DOMAIN,service.changhong.upgrade2.huan.tv
   - DOMAIN,service.vmos.cn
   - DOMAIN,sf16-static.i18n-pglstatp.com
@@ -638,6 +647,7 @@ payload:
   - DOMAIN,statics.woozooo.com
   - DOMAIN,stg-data.ads.heytapmobi.com
   - DOMAIN,stun.hitv.com
+  - DOMAIN,sugar.zhihu.com
   - DOMAIN,supply.inmobicdn.net
   - DOMAIN,sv-video.play.aiseet.atianqi.com
   - DOMAIN,syh-imp.cdnjtzy.com
@@ -734,11 +744,14 @@ payload:
   - DOMAIN,vipgslb.hpplay.cn
   - DOMAIN,vlive.qqvideo.tc.qq.com
   - DOMAIN,volc.bj.ad.track.66mobi.com
+  - DOMAIN,vs.biz.weibo.com
   - DOMAIN,vungle.com
   - DOMAIN,w.l.qq.com
   - DOMAIN,w1.askwai.com
   - DOMAIN,w1.gskwai.com
   - DOMAIN,w1.kskwai.com
+  - DOMAIN,wbapp.mobile.sina.cn
+  - DOMAIN,wbapp.uve.weibo.com
   - DOMAIN,wcp.taobao.com
   - DOMAIN,weather-community-drcn.weather.dbankcloud.cn
   - DOMAIN,webview.unityads.unity3d.com
