@@ -2,8 +2,8 @@
 #--------------------------------------
 #Total lines: 763
 #Version: 1.8.0-release
-#Update time: 2026-12-26 14:43:03 UTC+8
-#Update content: 新增拦截领页、旺脉、优量汇、Sigmob、泛为等广告SDK请求域名#225，感谢@lidecpu
+#Update time: 2026-12-29 01:32:24 UTC+8
+#Update content: 新增拦截更多TikTok、Weibo广告域名，移除误拦Google Ads、AdSense、Yahoo广告主后台
 
 #Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 #License: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
@@ -106,7 +106,6 @@ domain, ads.adfunlink.com
 domain, ads.auctions.yahoo.com
 domain, ads.cup.com.cn
 domain, ads.finance.yahoo.com
-domain, ads.google.cn
 domain, ads.huan.tv
 domain, ads.huantest.com
 domain, ads.icloseli.cn
@@ -135,7 +134,6 @@ domain, adse.test.ximalaya.com
 domain, adse.wsa.ximalaya.com
 domain, adse.ximalaya.com
 domain, adsebs.ximalaya.com
-domain, adsense.google.cn
 domain, adserver.unityads.unity3d.com
 domain, adservice.google.com
 domain, adservice.sigmob.cn
@@ -209,6 +207,7 @@ domain, analytics.adjust.cn
 domain, analytics.oceanengine.com
 domain, analytics.rayjump.com
 domain, analytics.tiktok.com
+domain, analytics.us.tiktok.com
 domain, andrqd.play.aiseet.atianqi.com
 domain, ap.dongdianqiu.com
 domain, ap.dongqiudi.com
@@ -293,6 +292,7 @@ domain, cdn.iads.unitychina.cn
 domain, cdn.liftoff-creatives.io
 domain, cfg.imtt.qq.com
 domain, chat1.jd.com
+domain, cheka.biz.weibo.com
 domain, chiq-cloud.com
 domain, ck.ads.oppomobile.com
 domain, click.chinaliftoff.io
@@ -351,7 +351,6 @@ domain, g.dtv.cn.miaozhen.com
 domain, g.fancyapi.com
 domain, g2.ganjing.world
 domain, game.loveota.com
-domain, gemini.yahoo.com
 domain, getui.cn
 domain, ggx.cmvideo.cn
 domain, ggx01.miguvideo.com
@@ -423,6 +422,7 @@ domain, jp.ad.gameley.com
 domain, jpush.cn
 domain, jpush.html5.qq.com
 domain, jpush.io
+domain, kadmimage.biz.weibo.com
 domain, kde.qq.com
 domain, kepler.jd.com
 domain, kl.67it.com

@@ -100,7 +100,6 @@ full:ads.adfunlink.com
 full:ads.auctions.yahoo.com
 full:ads.cup.com.cn
 full:ads.finance.yahoo.com
-full:ads.google.cn
 full:ads.huan.tv
 full:ads.huantest.com
 full:ads.icloseli.cn
@@ -129,7 +128,6 @@ full:adse.test.ximalaya.com
 full:adse.wsa.ximalaya.com
 full:adse.ximalaya.com
 full:adsebs.ximalaya.com
-full:adsense.google.cn
 full:adserver.unityads.unity3d.com
 full:adservice.google.com
 full:adservice.sigmob.cn
@@ -199,6 +197,7 @@ full:analytics.adjust.cn
 full:analytics.oceanengine.com
 full:analytics.rayjump.com
 full:analytics.tiktok.com
+full:analytics.us.tiktok.com
 full:andrqd.play.aiseet.atianqi.com
 full:ap.dongdianqiu.com
 full:ap.dongqiudi.com
@@ -273,6 +272,7 @@ full:cdn.chinaliftoff-creatives.io
 full:cdn.hpplay.com.cn
 full:cdn.iads.unitychina.cn
 full:cdn.liftoff-creatives.io
+full:cheka.biz.weibo.com
 full:chiq-cloud.com
 full:ck.ads.oppomobile.com
 full:click.chinaliftoff.io
@@ -324,7 +324,6 @@ full:g.cn.miaozhen.com
 full:g.dtv.cn.miaozhen.com
 full:g.fancyapi.com
 full:g2.ganjing.world
-full:gemini.yahoo.com
 full:ggx.cmvideo.cn
 full:ggx01.miguvideo.com
 full:ggx03.miguvideo.com
@@ -380,6 +379,7 @@ full:inner-hw.huazirc.com
 full:irc.qubiankeji.com
 full:iyfbodn.com
 full:jp.ad.gameley.com
+full:kadmimage.biz.weibo.com
 full:kde.qq.com
 full:kepler.jd.com
 full:kl.67it.com

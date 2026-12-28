@@ -2,8 +2,8 @@
 !--------------------------------------
 !Total lines: 1000
 !Version: 1.8.0-release
-!Update time: 2026-12-26 14:43:02 UTC+8
-!Update content: 新增拦截领页、旺脉、优量汇、Sigmob、泛为等广告SDK请求域名#225，感谢@lidecpu
+!Update time: 2026-12-29 01:32:23 UTC+8
+!Update content: 新增拦截更多TikTok、Weibo广告域名，移除误拦Google Ads、AdSense、Yahoo广告主后台
 
 !Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 !License: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
@@ -106,7 +106,6 @@
 ||ads.auctions.yahoo.com^
 ||ads.cup.com.cn^
 ||ads.finance.yahoo.com^
-||ads.google.cn^
 ||ads.huan.tv^
 ||ads.huantest.com^
 ||ads.icloseli.cn^
@@ -135,7 +134,6 @@
 ||adse.wsa.ximalaya.com^
 ||adse.ximalaya.com^
 ||adsebs.ximalaya.com^
-||adsense.google.cn^
 ||adserver.unityads.unity3d.com^
 ||adservice.google.com^
 ||adservice.sigmob.cn^
@@ -219,6 +217,7 @@
 ||analytics.rayjump.com^
 ||analytics.s3.amazonaws.com^
 ||analytics.tiktok.com^
+||analytics.us.tiktok.com^
 ||analytics.woozooo.com^
 ||analyticsengine.s3.amazonaws.com^
 ||analyze.lemurbrowser.com^
@@ -328,6 +327,7 @@
 ||cdn.ynuf.aliapp.org^
 ||cfg.imtt.qq.com^
 ||chat1.jd.com^
+||cheka.biz.weibo.com^
 ||chiq-cloud.com^
 ||ck.ads.oppomobile.com^
 ||click.chinaliftoff.io^
@@ -418,7 +418,6 @@
 ||g2.ganjing.world^
 ||game.loveota.com^
 ||gdfp.gifshow.com^
-||gemini.yahoo.com^
 ||geo.yahoo.com^
 ||getui.cn^
 ||ggx.cmvideo.cn^
@@ -509,6 +508,7 @@
 ||jpush.html5.qq.com^
 ||jpush.io^
 ||jswebcollects.kugou.com^
+||kadmimage.biz.weibo.com^
 ||kde.qq.com^
 ||kepler.jd.com^
 ||kl.67it.com^

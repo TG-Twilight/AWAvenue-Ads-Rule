@@ -2,8 +2,8 @@
 #--------------------------------------
 #Total lines: 1518
 #Version: 1.8.0-release
-#Update time: 2026-12-26 14:43:03 UTC+8
-#Update content: 新增拦截领页、旺脉、优量汇、Sigmob、泛为等广告SDK请求域名#225，感谢@lidecpu
+#Update time: 2026-12-29 01:32:24 UTC+8
+#Update content: 新增拦截更多TikTok、Weibo广告域名，移除误拦Google Ads、AdSense、Yahoo广告主后台
 
 #Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 #License: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
@@ -201,8 +201,6 @@
 :: ads.cup.com.cn
 0.0.0.0 ads.finance.yahoo.com
 :: ads.finance.yahoo.com
-0.0.0.0 ads.google.cn
-:: ads.google.cn
 0.0.0.0 ads.huan.tv
 :: ads.huan.tv
 0.0.0.0 ads.huantest.com
@@ -259,8 +257,6 @@
 :: adse.ximalaya.com
 0.0.0.0 adsebs.ximalaya.com
 :: adsebs.ximalaya.com
-0.0.0.0 adsense.google.cn
-:: adsense.google.cn
 0.0.0.0 adserver.unityads.unity3d.com
 :: adserver.unityads.unity3d.com
 0.0.0.0 adservice.google.com
@@ -407,6 +403,8 @@
 :: analytics.rayjump.com
 0.0.0.0 analytics.tiktok.com
 :: analytics.tiktok.com
+0.0.0.0 analytics.us.tiktok.com
+:: analytics.us.tiktok.com
 0.0.0.0 andrqd.play.aiseet.atianqi.com
 :: andrqd.play.aiseet.atianqi.com
 0.0.0.0 ap.dongdianqiu.com
@@ -575,6 +573,8 @@
 :: cfg.imtt.qq.com
 0.0.0.0 chat1.jd.com
 :: chat1.jd.com
+0.0.0.0 cheka.biz.weibo.com
+:: cheka.biz.weibo.com
 0.0.0.0 chiq-cloud.com
 :: chiq-cloud.com
 0.0.0.0 ck.ads.oppomobile.com
@@ -691,8 +691,6 @@
 :: g2.ganjing.world
 0.0.0.0 game.loveota.com
 :: game.loveota.com
-0.0.0.0 gemini.yahoo.com
-:: gemini.yahoo.com
 0.0.0.0 getui.cn
 :: getui.cn
 0.0.0.0 ggx.cmvideo.cn
@@ -835,6 +833,8 @@
 :: jpush.html5.qq.com
 0.0.0.0 jpush.io
 :: jpush.io
+0.0.0.0 kadmimage.biz.weibo.com
+:: kadmimage.biz.weibo.com
 0.0.0.0 kde.qq.com
 :: kde.qq.com
 0.0.0.0 kepler.jd.com

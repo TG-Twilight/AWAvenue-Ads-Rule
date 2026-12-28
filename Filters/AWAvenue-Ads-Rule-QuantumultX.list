@@ -2,8 +2,8 @@
 #--------------------------------------
 #Total lines: 1013
 #Version: 1.8.0-release
-#Update time: 2026-12-26 14:43:02 UTC+8
-#Update content: 新增拦截领页、旺脉、优量汇、Sigmob、泛为等广告SDK请求域名#225，感谢@lidecpu
+#Update time: 2026-12-29 01:32:23 UTC+8
+#Update content: 新增拦截更多TikTok、Weibo广告域名，移除误拦Google Ads、AdSense、Yahoo广告主后台
 
 #Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 #License: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
@@ -119,7 +119,6 @@ DOMAIN,ads.adfunlink.com,reject
 DOMAIN,ads.auctions.yahoo.com,reject
 DOMAIN,ads.cup.com.cn,reject
 DOMAIN,ads.finance.yahoo.com,reject
-DOMAIN,ads.google.cn,reject
 DOMAIN,ads.huan.tv,reject
 DOMAIN,ads.huantest.com,reject
 DOMAIN,ads.icloseli.cn,reject
@@ -148,7 +147,6 @@ DOMAIN,adse.test.ximalaya.com,reject
 DOMAIN,adse.wsa.ximalaya.com,reject
 DOMAIN,adse.ximalaya.com,reject
 DOMAIN,adsebs.ximalaya.com,reject
-DOMAIN,adsense.google.cn,reject
 DOMAIN,adserver.unityads.unity3d.com,reject
 DOMAIN,adservice.google.com,reject
 DOMAIN,adservice.sigmob.cn,reject
@@ -232,6 +230,7 @@ DOMAIN,analytics.query.yahoo.com,reject
 DOMAIN,analytics.rayjump.com,reject
 DOMAIN,analytics.s3.amazonaws.com,reject
 DOMAIN,analytics.tiktok.com,reject
+DOMAIN,analytics.us.tiktok.com,reject
 DOMAIN,analytics.woozooo.com,reject
 DOMAIN,analyticsengine.s3.amazonaws.com,reject
 DOMAIN,analyze.lemurbrowser.com,reject
@@ -341,6 +340,7 @@ DOMAIN,cdn.liftoff-creatives.io,reject
 DOMAIN,cdn.ynuf.aliapp.org,reject
 DOMAIN,cfg.imtt.qq.com,reject
 DOMAIN,chat1.jd.com,reject
+DOMAIN,cheka.biz.weibo.com,reject
 DOMAIN,chiq-cloud.com,reject
 DOMAIN,ck.ads.oppomobile.com,reject
 DOMAIN,click.chinaliftoff.io,reject
@@ -431,7 +431,6 @@ DOMAIN,g.fancyapi.com,reject
 DOMAIN,g2.ganjing.world,reject
 DOMAIN,game.loveota.com,reject
 DOMAIN,gdfp.gifshow.com,reject
-DOMAIN,gemini.yahoo.com,reject
 DOMAIN,geo.yahoo.com,reject
 DOMAIN,getui.cn,reject
 DOMAIN,ggx.cmvideo.cn,reject
@@ -522,6 +521,7 @@ DOMAIN,jpush.cn,reject
 DOMAIN,jpush.html5.qq.com,reject
 DOMAIN,jpush.io,reject
 DOMAIN,jswebcollects.kugou.com,reject
+DOMAIN,kadmimage.biz.weibo.com,reject
 DOMAIN,kde.qq.com,reject
 DOMAIN,kepler.jd.com,reject
 DOMAIN,kl.67it.com,reject

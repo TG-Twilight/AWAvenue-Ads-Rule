@@ -1,5 +1,5 @@
 #!name=AWAvenue Ads Rule
-#!desc=Update time: 2026-12-26 14:43:03 UTC+8\nHomepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
+#!desc=Update time: 2026-12-29 01:32:24 UTC+8\nHomepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 #!category=广告拦截
 #!author=TG-Twilight[https://github.com/TG-Twilight]
 #!icon=https://avatars.githubusercontent.com/u/121682528?s=144
@@ -116,7 +116,6 @@ DOMAIN,ads.adfunlink.com,REJECT,extended-matching,pre-matching
 DOMAIN,ads.auctions.yahoo.com,REJECT,extended-matching,pre-matching
 DOMAIN,ads.cup.com.cn,REJECT,extended-matching,pre-matching
 DOMAIN,ads.finance.yahoo.com,REJECT,extended-matching,pre-matching
-DOMAIN,ads.google.cn,REJECT,extended-matching,pre-matching
 DOMAIN,ads.huan.tv,REJECT,extended-matching,pre-matching
 DOMAIN,ads.huantest.com,REJECT,extended-matching,pre-matching
 DOMAIN,ads.icloseli.cn,REJECT,extended-matching,pre-matching
@@ -145,7 +144,6 @@ DOMAIN,adse.test.ximalaya.com,REJECT,extended-matching,pre-matching
 DOMAIN,adse.wsa.ximalaya.com,REJECT,extended-matching,pre-matching
 DOMAIN,adse.ximalaya.com,REJECT,extended-matching,pre-matching
 DOMAIN,adsebs.ximalaya.com,REJECT,extended-matching,pre-matching
-DOMAIN,adsense.google.cn,REJECT,extended-matching,pre-matching
 DOMAIN,adserver.unityads.unity3d.com,REJECT,extended-matching,pre-matching
 DOMAIN,adservice.google.com,REJECT,extended-matching,pre-matching
 DOMAIN,adservice.sigmob.cn,REJECT,extended-matching,pre-matching
@@ -229,6 +227,7 @@ DOMAIN,analytics.query.yahoo.com,REJECT,extended-matching,pre-matching
 DOMAIN,analytics.rayjump.com,REJECT,extended-matching,pre-matching
 DOMAIN,analytics.s3.amazonaws.com,REJECT,extended-matching,pre-matching
 DOMAIN,analytics.tiktok.com,REJECT,extended-matching,pre-matching
+DOMAIN,analytics.us.tiktok.com,REJECT,extended-matching,pre-matching
 DOMAIN,analytics.woozooo.com,REJECT,extended-matching,pre-matching
 DOMAIN,analyticsengine.s3.amazonaws.com,REJECT,extended-matching,pre-matching
 DOMAIN,analyze.lemurbrowser.com,REJECT,extended-matching,pre-matching
@@ -338,6 +337,7 @@ DOMAIN,cdn.liftoff-creatives.io,REJECT,extended-matching,pre-matching
 DOMAIN,cdn.ynuf.aliapp.org,REJECT,extended-matching,pre-matching
 DOMAIN,cfg.imtt.qq.com,REJECT,extended-matching,pre-matching
 DOMAIN,chat1.jd.com,REJECT,extended-matching,pre-matching
+DOMAIN,cheka.biz.weibo.com,REJECT,extended-matching,pre-matching
 DOMAIN,chiq-cloud.com,REJECT,extended-matching,pre-matching
 DOMAIN,ck.ads.oppomobile.com,REJECT,extended-matching,pre-matching
 DOMAIN,click.chinaliftoff.io,REJECT,extended-matching,pre-matching
@@ -428,7 +428,6 @@ DOMAIN,g.fancyapi.com,REJECT,extended-matching,pre-matching
 DOMAIN,g2.ganjing.world,REJECT,extended-matching,pre-matching
 DOMAIN,game.loveota.com,REJECT,extended-matching,pre-matching
 DOMAIN,gdfp.gifshow.com,REJECT,extended-matching,pre-matching
-DOMAIN,gemini.yahoo.com,REJECT,extended-matching,pre-matching
 DOMAIN,geo.yahoo.com,REJECT,extended-matching,pre-matching
 DOMAIN,getui.cn,REJECT,extended-matching,pre-matching
 DOMAIN,ggx.cmvideo.cn,REJECT,extended-matching,pre-matching
@@ -519,6 +518,7 @@ DOMAIN,jpush.cn,REJECT,extended-matching,pre-matching
 DOMAIN,jpush.html5.qq.com,REJECT,extended-matching,pre-matching
 DOMAIN,jpush.io,REJECT,extended-matching,pre-matching
 DOMAIN,jswebcollects.kugou.com,REJECT,extended-matching,pre-matching
+DOMAIN,kadmimage.biz.weibo.com,REJECT,extended-matching,pre-matching
 DOMAIN,kde.qq.com,REJECT,extended-matching,pre-matching
 DOMAIN,kepler.jd.com,REJECT,extended-matching,pre-matching
 DOMAIN,kl.67it.com,REJECT,extended-matching,pre-matching

@@ -2,8 +2,8 @@
 !--------------------------------------
 !Total lines: 1324
 !Version: 1.8.0-release
-!Update time: 2026-12-26 14:43:03 UTC+8
-!Update content: 新增拦截领页、旺脉、优量汇、Sigmob、泛为等广告SDK请求域名#225，感谢@lidecpu
+!Update time: 2026-12-29 01:32:24 UTC+8
+!Update content: 新增拦截更多TikTok、Weibo广告域名，移除误拦Google Ads、AdSense、Yahoo广告主后台
 
 !Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 !License: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
@@ -193,8 +193,6 @@ ip dns static add address=240.0.0.1 name=ads.cup.com.cn
 ip dns static add address=:: name=ads.cup.com.cn
 ip dns static add address=240.0.0.1 name=ads.finance.yahoo.com
 ip dns static add address=:: name=ads.finance.yahoo.com
-ip dns static add address=240.0.0.1 name=ads.google.cn
-ip dns static add address=:: name=ads.google.cn
 ip dns static add address=240.0.0.1 name=ads.huan.tv
 ip dns static add address=:: name=ads.huan.tv
 ip dns static add address=240.0.0.1 name=ads.huantest.com
@@ -251,8 +249,6 @@ ip dns static add address=240.0.0.1 name=adse.ximalaya.com
 ip dns static add address=:: name=adse.ximalaya.com
 ip dns static add address=240.0.0.1 name=adsebs.ximalaya.com
 ip dns static add address=:: name=adsebs.ximalaya.com
-ip dns static add address=240.0.0.1 name=adsense.google.cn
-ip dns static add address=:: name=adsense.google.cn
 ip dns static add address=240.0.0.1 name=adserver.unityads.unity3d.com
 ip dns static add address=:: name=adserver.unityads.unity3d.com
 ip dns static add address=240.0.0.1 name=adservice.google.com
@@ -393,6 +389,8 @@ ip dns static add address=240.0.0.1 name=analytics.rayjump.com
 ip dns static add address=:: name=analytics.rayjump.com
 ip dns static add address=240.0.0.1 name=analytics.tiktok.com
 ip dns static add address=:: name=analytics.tiktok.com
+ip dns static add address=240.0.0.1 name=analytics.us.tiktok.com
+ip dns static add address=:: name=analytics.us.tiktok.com
 ip dns static add address=240.0.0.1 name=andrqd.play.aiseet.atianqi.com
 ip dns static add address=:: name=andrqd.play.aiseet.atianqi.com
 ip dns static add address=240.0.0.1 name=ap.dongdianqiu.com
@@ -541,6 +539,8 @@ ip dns static add address=240.0.0.1 name=cdn.iads.unitychina.cn
 ip dns static add address=:: name=cdn.iads.unitychina.cn
 ip dns static add address=240.0.0.1 name=cdn.liftoff-creatives.io
 ip dns static add address=:: name=cdn.liftoff-creatives.io
+ip dns static add address=240.0.0.1 name=cheka.biz.weibo.com
+ip dns static add address=:: name=cheka.biz.weibo.com
 ip dns static add address=240.0.0.1 name=chiq-cloud.com
 ip dns static add address=:: name=chiq-cloud.com
 ip dns static add address=240.0.0.1 name=ck.ads.oppomobile.com
@@ -643,8 +643,6 @@ ip dns static add address=240.0.0.1 name=g.fancyapi.com
 ip dns static add address=:: name=g.fancyapi.com
 ip dns static add address=240.0.0.1 name=g2.ganjing.world
 ip dns static add address=:: name=g2.ganjing.world
-ip dns static add address=240.0.0.1 name=gemini.yahoo.com
-ip dns static add address=:: name=gemini.yahoo.com
 ip dns static add address=240.0.0.1 name=ggx.cmvideo.cn
 ip dns static add address=:: name=ggx.cmvideo.cn
 ip dns static add address=240.0.0.1 name=ggx01.miguvideo.com
@@ -755,6 +753,8 @@ ip dns static add address=240.0.0.1 name=iyfbodn.com
 ip dns static add address=:: name=iyfbodn.com
 ip dns static add address=240.0.0.1 name=jp.ad.gameley.com
 ip dns static add address=:: name=jp.ad.gameley.com
+ip dns static add address=240.0.0.1 name=kadmimage.biz.weibo.com
+ip dns static add address=:: name=kadmimage.biz.weibo.com
 ip dns static add address=240.0.0.1 name=kde.qq.com
 ip dns static add address=:: name=kde.qq.com
 ip dns static add address=240.0.0.1 name=kepler.jd.com

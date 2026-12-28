@@ -107,7 +107,6 @@ full:ads.adfunlink.com
 full:ads.auctions.yahoo.com
 full:ads.cup.com.cn
 full:ads.finance.yahoo.com
-full:ads.google.cn
 full:ads.huan.tv
 full:ads.huantest.com
 full:ads.icloseli.cn
@@ -136,7 +135,6 @@ full:adse.test.ximalaya.com
 full:adse.wsa.ximalaya.com
 full:adse.ximalaya.com
 full:adsebs.ximalaya.com
-full:adsense.google.cn
 full:adserver.unityads.unity3d.com
 full:adservice.google.com
 full:adservice.sigmob.cn
@@ -217,6 +215,7 @@ full:analytics.query.yahoo.com
 full:analytics.rayjump.com
 full:analytics.s3.amazonaws.com
 full:analytics.tiktok.com
+full:analytics.us.tiktok.com
 full:analytics.woozooo.com
 full:analyticsengine.s3.amazonaws.com
 full:analyze.lemurbrowser.com
@@ -316,6 +315,7 @@ full:cdn.hpplay.com.cn
 full:cdn.iads.unitychina.cn
 full:cdn.liftoff-creatives.io
 full:cdn.ynuf.aliapp.org
+full:cheka.biz.weibo.com
 full:chiq-cloud.com
 full:ck.ads.oppomobile.com
 full:click.chinaliftoff.io
@@ -399,7 +399,6 @@ full:g.dtv.cn.miaozhen.com
 full:g.fancyapi.com
 full:g2.ganjing.world
 full:gdfp.gifshow.com
-full:gemini.yahoo.com
 full:geo.yahoo.com
 full:ggx.cmvideo.cn
 full:ggx01.miguvideo.com
@@ -474,6 +473,7 @@ full:iyfbodn.com
 full:janapi.jd.com
 full:jp.ad.gameley.com
 full:jswebcollects.kugou.com
+full:kadmimage.biz.weibo.com
 full:kde.qq.com
 full:kepler.jd.com
 full:kl.67it.com

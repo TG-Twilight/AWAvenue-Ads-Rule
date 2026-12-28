@@ -2,8 +2,8 @@
 #--------------------------------------
 #Total lines: 916
 #Version: 1.8.0-release
-#Update time: 2026-12-26 14:43:03 UTC+8
-#Update content: 新增拦截领页、旺脉、优量汇、Sigmob、泛为等广告SDK请求域名#225，感谢@lidecpu
+#Update time: 2026-12-29 01:32:24 UTC+8
+#Update content: 新增拦截更多TikTok、Weibo广告域名，移除误拦Google Ads、AdSense、Yahoo广告主后台
 
 #Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 #License: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
@@ -118,7 +118,6 @@ payload:
   - DOMAIN,ads.auctions.yahoo.com
   - DOMAIN,ads.cup.com.cn
   - DOMAIN,ads.finance.yahoo.com
-  - DOMAIN,ads.google.cn
   - DOMAIN,ads.huan.tv
   - DOMAIN,ads.huantest.com
   - DOMAIN,ads.icloseli.cn
@@ -147,7 +146,6 @@ payload:
   - DOMAIN,adse.wsa.ximalaya.com
   - DOMAIN,adse.ximalaya.com
   - DOMAIN,adsebs.ximalaya.com
-  - DOMAIN,adsense.google.cn
   - DOMAIN,adserver.unityads.unity3d.com
   - DOMAIN,adservice.google.com
   - DOMAIN,adservice.sigmob.cn
@@ -228,6 +226,7 @@ payload:
   - DOMAIN,analytics.rayjump.com
   - DOMAIN,analytics.s3.amazonaws.com
   - DOMAIN,analytics.tiktok.com
+  - DOMAIN,analytics.us.tiktok.com
   - DOMAIN,analytics.woozooo.com
   - DOMAIN,analyticsengine.s3.amazonaws.com
   - DOMAIN,analyze.lemurbrowser.com
@@ -327,6 +326,7 @@ payload:
   - DOMAIN,cdn.iads.unitychina.cn
   - DOMAIN,cdn.liftoff-creatives.io
   - DOMAIN,cdn.ynuf.aliapp.org
+  - DOMAIN,cheka.biz.weibo.com
   - DOMAIN,chiq-cloud.com
   - DOMAIN,ck.ads.oppomobile.com
   - DOMAIN,click.chinaliftoff.io
@@ -410,7 +410,6 @@ payload:
   - DOMAIN,g.fancyapi.com
   - DOMAIN,g2.ganjing.world
   - DOMAIN,gdfp.gifshow.com
-  - DOMAIN,gemini.yahoo.com
   - DOMAIN,geo.yahoo.com
   - DOMAIN,ggx.cmvideo.cn
   - DOMAIN,ggx01.miguvideo.com
@@ -485,6 +484,7 @@ payload:
   - DOMAIN,janapi.jd.com
   - DOMAIN,jp.ad.gameley.com
   - DOMAIN,jswebcollects.kugou.com
+  - DOMAIN,kadmimage.biz.weibo.com
   - DOMAIN,kde.qq.com
   - DOMAIN,kepler.jd.com
   - DOMAIN,kl.67it.com
