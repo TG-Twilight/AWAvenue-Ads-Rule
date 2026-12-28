@@ -1,5 +1,5 @@
 #!name=AWAvenue Ads Rule
-#!desc=Update time: 2026-12-29 02:20:12 UTC+8\nHomepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
+#!desc=Update time: 2026-12-29 02:52:01 UTC+8\nHomepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 #!category=广告拦截
 #!author=TG-Twilight[https://github.com/TG-Twilight]
 #!icon=https://avatars.githubusercontent.com/u/121682528?s=144
@@ -247,6 +247,7 @@ DOMAIN,bdad.123pan.cn,REJECT,extended-matching,pre-matching
 DOMAIN,bdapi-ads.realmemobile.com,REJECT,extended-matching,pre-matching
 DOMAIN,bdapi-in-ads.realmemobile.com,REJECT,extended-matching,pre-matching
 DOMAIN,bdapi.ads.oppomobile.com,REJECT,extended-matching,pre-matching
+DOMAIN,bdlog.tanx.com,REJECT,extended-matching,pre-matching
 DOMAIN,beizi.biz,REJECT,extended-matching,pre-matching
 DOMAIN,bgg.baidu.com,REJECT,extended-matching,pre-matching
 DOMAIN,bianxian.com,REJECT,extended-matching,pre-matching
@@ -561,6 +562,7 @@ DOMAIN,service.vmos.cn,REJECT,extended-matching,pre-matching
 DOMAIN,sf16-static.i18n-pglstatp.com,REJECT,extended-matching,pre-matching
 DOMAIN,sf3-fe-tos.pglstatp-toutiao.com,REJECT,extended-matching,pre-matching
 DOMAIN,sf6-fe-tos.pglstatp-toutiao.com,REJECT,extended-matching,pre-matching
+DOMAIN,sh.jd.com,REJECT,extended-matching,pre-matching
 DOMAIN,sigmob.com,REJECT,extended-matching,pre-matching
 DOMAIN,skdisplay.jd.com,REJECT,extended-matching,pre-matching
 DOMAIN,sl.hpplay.cn,REJECT,extended-matching,pre-matching

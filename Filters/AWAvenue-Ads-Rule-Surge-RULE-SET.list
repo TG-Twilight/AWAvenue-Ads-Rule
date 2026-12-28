@@ -1,9 +1,9 @@
 #Title: AWAvenue Ads Rule
 #--------------------------------------
-#Total lines: 1027
+#Total lines: 1031
 #Version: 1.8.0-release
-#Update time: 2026-12-29 02:20:12 UTC+8
-#Update content: 新增拦截Weibo、Zhihu、JD广告与埋点域名，修复误拦Weibo个性化广告设置页
+#Update time: 2026-12-29 02:52:01 UTC+8
+#Update content: 新增拦截京x、淘x广告监测与隐私上报域名
 
 #Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 #License: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
@@ -223,6 +223,7 @@ DOMAIN,analysis.chatglm.cn
 DOMAIN,analysis.yozocloud.cn
 DOMAIN,analytics-api.samsunghealthcn.com
 DOMAIN,analytics.adjust.cn
+DOMAIN,analytics.map.qq.com
 DOMAIN,analytics.oceanengine.com
 DOMAIN,analytics.pinterest.com
 DOMAIN,analytics.pointdrive.linkedin.com
@@ -293,6 +294,7 @@ DOMAIN,bdapi-ads.realmemobile.com
 DOMAIN,bdapi-in-ads.realmemobile.com
 DOMAIN,bdapi.ads.oppomobile.com
 DOMAIN,bdcdncnc.inter.71edge.com
+DOMAIN,bdlog.tanx.com
 DOMAIN,beacon-api.aliyuncs.com
 DOMAIN,beacon.qq.com
 DOMAIN,beaconcdn.qq.com
@@ -415,6 +417,7 @@ DOMAIN,events-drcn.op.dbankcloud.cn
 DOMAIN,events.reddit.com
 DOMAIN,events.redditmedia.com
 DOMAIN,eventv1.leidong.rayenergytech.com
+DOMAIN,ex.m.jd.com
 DOMAIN,fancyapi.com
 DOMAIN,fclog.baidu.com
 DOMAIN,feed-image.baidu.com
@@ -806,6 +809,7 @@ DOMAIN,service.vmos.cn
 DOMAIN,sf16-static.i18n-pglstatp.com
 DOMAIN,sf3-fe-tos.pglstatp-toutiao.com
 DOMAIN,sf6-fe-tos.pglstatp-toutiao.com
+DOMAIN,sh.jd.com
 DOMAIN,shihuo-new.log.shihuocdn.cn
 DOMAIN,shihuo.log.shihuocdn.cn
 DOMAIN,shouji.sogou.com

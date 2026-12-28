@@ -213,6 +213,7 @@ full:analysis.chatglm.cn
 full:analysis.yozocloud.cn
 full:analytics-api.samsunghealthcn.com
 full:analytics.adjust.cn
+full:analytics.map.qq.com
 full:analytics.oceanengine.com
 full:analytics.pinterest.com
 full:analytics.pointdrive.linkedin.com
@@ -283,6 +284,7 @@ full:bdapi-ads.realmemobile.com
 full:bdapi-in-ads.realmemobile.com
 full:bdapi.ads.oppomobile.com
 full:bdcdncnc.inter.71edge.com
+full:bdlog.tanx.com
 full:beacon-api.aliyuncs.com
 full:beacon.qq.com
 full:beaconcdn.qq.com
@@ -405,6 +407,7 @@ full:events-drcn.op.dbankcloud.cn
 full:events.reddit.com
 full:events.redditmedia.com
 full:eventv1.leidong.rayenergytech.com
+full:ex.m.jd.com
 full:fancyapi.com
 full:fclog.baidu.com
 full:feed-image.baidu.com
@@ -796,6 +799,7 @@ full:service.vmos.cn
 full:sf16-static.i18n-pglstatp.com
 full:sf3-fe-tos.pglstatp-toutiao.com
 full:sf6-fe-tos.pglstatp-toutiao.com
+full:sh.jd.com
 full:shihuo-new.log.shihuocdn.cn
 full:shihuo.log.shihuocdn.cn
 full:shouji.sogou.com

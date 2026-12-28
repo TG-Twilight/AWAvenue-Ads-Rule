@@ -1,9 +1,9 @@
 !Title: AWAvenue Ads Rule
 !--------------------------------------
-!Total lines: 2010
+!Total lines: 2018
 !Version: 1.8.0-release
-!Update time: 2026-12-29 02:20:12 UTC+8
-!Update content: 新增拦截Weibo、Zhihu、JD广告与埋点域名，修复误拦Weibo个性化广告设置页
+!Update time: 2026-12-29 02:52:01 UTC+8
+!Update content: 新增拦截京x、淘x广告监测与隐私上报域名
 
 !Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 !License: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
@@ -423,6 +423,8 @@
 :: analytics-api.samsunghealthcn.com
 0.0.0.0 analytics.adjust.cn
 :: analytics.adjust.cn
+0.0.0.0 analytics.map.qq.com
+:: analytics.map.qq.com
 0.0.0.0 analytics.oceanengine.com
 :: analytics.oceanengine.com
 0.0.0.0 analytics.pinterest.com
@@ -563,6 +565,8 @@
 :: bdapi.ads.oppomobile.com
 0.0.0.0 bdcdncnc.inter.71edge.com
 :: bdcdncnc.inter.71edge.com
+0.0.0.0 bdlog.tanx.com
+:: bdlog.tanx.com
 0.0.0.0 beacon-api.aliyuncs.com
 :: beacon-api.aliyuncs.com
 0.0.0.0 beacon.qq.com
@@ -809,6 +813,8 @@
 :: events.redditmedia.com
 0.0.0.0 eventv1.leidong.rayenergytech.com
 :: eventv1.leidong.rayenergytech.com
+0.0.0.0 ex.m.jd.com
+:: ex.m.jd.com
 0.0.0.0 fancyapi.com
 :: fancyapi.com
 0.0.0.0 fclog.baidu.com
@@ -1591,6 +1597,8 @@
 :: sf3-fe-tos.pglstatp-toutiao.com
 0.0.0.0 sf6-fe-tos.pglstatp-toutiao.com
 :: sf6-fe-tos.pglstatp-toutiao.com
+0.0.0.0 sh.jd.com
+:: sh.jd.com
 0.0.0.0 shihuo-new.log.shihuocdn.cn
 :: shihuo-new.log.shihuocdn.cn
 0.0.0.0 shihuo.log.shihuocdn.cn

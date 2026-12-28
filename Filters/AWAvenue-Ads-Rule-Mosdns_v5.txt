@@ -1,9 +1,9 @@
 #Title: AWAvenue Ads Rule
 #--------------------------------------
-#Total lines: 1014
+#Total lines: 1018
 #Version: 1.8.0-release
-#Update time: 2026-12-29 02:20:12 UTC+8
-#Update content: 新增拦截Weibo、Zhihu、JD广告与埋点域名，修复误拦Weibo个性化广告设置页
+#Update time: 2026-12-29 02:52:01 UTC+8
+#Update content: 新增拦截京x、淘x广告监测与隐私上报域名
 
 #Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 #License: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
@@ -210,6 +210,7 @@ full:analysis.chatglm.cn
 full:analysis.yozocloud.cn
 full:analytics-api.samsunghealthcn.com
 full:analytics.adjust.cn
+full:analytics.map.qq.com
 full:analytics.oceanengine.com
 full:analytics.pinterest.com
 full:analytics.pointdrive.linkedin.com
@@ -280,6 +281,7 @@ full:bdapi-ads.realmemobile.com
 full:bdapi-in-ads.realmemobile.com
 full:bdapi.ads.oppomobile.com
 full:bdcdncnc.inter.71edge.com
+full:bdlog.tanx.com
 full:beacon-api.aliyuncs.com
 full:beacon.qq.com
 full:beaconcdn.qq.com
@@ -402,6 +404,7 @@ full:events-drcn.op.dbankcloud.cn
 full:events.reddit.com
 full:events.redditmedia.com
 full:eventv1.leidong.rayenergytech.com
+full:ex.m.jd.com
 full:fancyapi.com
 full:fclog.baidu.com
 full:feed-image.baidu.com
@@ -793,6 +796,7 @@ full:service.vmos.cn
 full:sf16-static.i18n-pglstatp.com
 full:sf3-fe-tos.pglstatp-toutiao.com
 full:sf6-fe-tos.pglstatp-toutiao.com
+full:sh.jd.com
 full:shihuo-new.log.shihuocdn.cn
 full:shihuo.log.shihuocdn.cn
 full:shouji.sogou.com

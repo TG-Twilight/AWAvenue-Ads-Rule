@@ -1,9 +1,9 @@
 #Title: AWAvenue Ads Rule (No.Unwelcome)
 #--------------------------------------
-#Total lines: 912
+#Total lines: 916
 #Version: 1.8.0-release
-#Update time: 2026-12-29 02:20:12 UTC+8
-#Update content: 新增拦截Weibo、Zhihu、JD广告与埋点域名，修复误拦Weibo个性化广告设置页
+#Update time: 2026-12-29 02:52:01 UTC+8
+#Update content: 新增拦截京x、淘x广告监测与隐私上报域名
 
 #Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 #License: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
@@ -206,6 +206,7 @@ payload:
   - 'analysis.yozocloud.cn'
   - 'analytics-api.samsunghealthcn.com'
   - 'analytics.adjust.cn'
+  - 'analytics.map.qq.com'
   - 'analytics.oceanengine.com'
   - 'analytics.pinterest.com'
   - 'analytics.pointdrive.linkedin.com'
@@ -270,6 +271,7 @@ payload:
   - 'bdapi-ads.realmemobile.com'
   - 'bdapi-in-ads.realmemobile.com'
   - 'bdapi.ads.oppomobile.com'
+  - 'bdlog.tanx.com'
   - 'beacon-api.aliyuncs.com'
   - 'beacon.qq.com'
   - 'beaconcdn.qq.com'
@@ -382,6 +384,7 @@ payload:
   - 'events.reddit.com'
   - 'events.redditmedia.com'
   - 'eventv1.leidong.rayenergytech.com'
+  - 'ex.m.jd.com'
   - 'fancyapi.com'
   - 'fclog.baidu.com'
   - 'feed-image.baidu.com'
@@ -729,6 +732,7 @@ payload:
   - 'sf16-static.i18n-pglstatp.com'
   - 'sf3-fe-tos.pglstatp-toutiao.com'
   - 'sf6-fe-tos.pglstatp-toutiao.com'
+  - 'sh.jd.com'
   - 'shihuo-new.log.shihuocdn.cn'
   - 'shihuo.log.shihuocdn.cn'
   - 'shouji.sogou.com'

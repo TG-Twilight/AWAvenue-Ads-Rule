@@ -250,6 +250,7 @@ full:bdapi-ads.realmemobile.com
 full:bdapi-in-ads.realmemobile.com
 full:bdapi.ads.oppomobile.com
 full:bdcdncnc.inter.71edge.com
+full:bdlog.tanx.com
 full:beizi.biz
 full:bgg.baidu.com
 full:bianxian.com
@@ -618,6 +619,7 @@ full:service.vmos.cn
 full:sf16-static.i18n-pglstatp.com
 full:sf3-fe-tos.pglstatp-toutiao.com
 full:sf6-fe-tos.pglstatp-toutiao.com
+full:sh.jd.com
 full:sigmob.com
 full:skdisplay.jd.com
 full:sl.hpplay.cn

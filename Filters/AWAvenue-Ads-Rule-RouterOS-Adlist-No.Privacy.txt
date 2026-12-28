@@ -1,9 +1,9 @@
 #Title: AWAvenue Ads Rule (No.Privacy)
 #--------------------------------------
-#Total lines: 1544
+#Total lines: 1548
 #Version: 1.8.0-release
-#Update time: 2026-12-29 02:20:12 UTC+8
-#Update content: 新增拦截Weibo、Zhihu、JD广告与埋点域名，修复误拦Weibo个性化广告设置页
+#Update time: 2026-12-29 02:52:01 UTC+8
+#Update content: 新增拦截京x、淘x广告监测与隐私上报域名
 
 #Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 #License: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
@@ -499,6 +499,8 @@
 :: bdapi.ads.oppomobile.com
 0.0.0.0 bdcdncnc.inter.71edge.com
 :: bdcdncnc.inter.71edge.com
+0.0.0.0 bdlog.tanx.com
+:: bdlog.tanx.com
 0.0.0.0 beizi.biz
 :: beizi.biz
 0.0.0.0 bgg.baidu.com
@@ -1235,6 +1237,8 @@
 :: sf3-fe-tos.pglstatp-toutiao.com
 0.0.0.0 sf6-fe-tos.pglstatp-toutiao.com
 :: sf6-fe-tos.pglstatp-toutiao.com
+0.0.0.0 sh.jd.com
+:: sh.jd.com
 0.0.0.0 sigmob.com
 :: sigmob.com
 0.0.0.0 skdisplay.jd.com

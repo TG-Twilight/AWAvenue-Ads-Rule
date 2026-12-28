@@ -1,9 +1,9 @@
 #Title: AWAvenue Ads Rule (Only.Ads)
 #--------------------------------------
-#Total lines: 678
+#Total lines: 680
 #Version: 1.8.0-release
-#Update time: 2026-12-29 02:20:12 UTC+8
-#Update content: 新增拦截Weibo、Zhihu、JD广告与埋点域名，修复误拦Weibo个性化广告设置页
+#Update time: 2026-12-29 02:52:01 UTC+8
+#Update content: 新增拦截京x、淘x广告监测与隐私上报域名
 
 #Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 #License: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
@@ -244,6 +244,7 @@ domain, bdad.123pan.cn
 domain, bdapi-ads.realmemobile.com
 domain, bdapi-in-ads.realmemobile.com
 domain, bdapi.ads.oppomobile.com
+domain, bdlog.tanx.com
 domain, beizi.biz
 domain, bgg.baidu.com
 domain, bianxian.com
@@ -558,6 +559,7 @@ domain, service.vmos.cn
 domain, sf16-static.i18n-pglstatp.com
 domain, sf3-fe-tos.pglstatp-toutiao.com
 domain, sf6-fe-tos.pglstatp-toutiao.com
+domain, sh.jd.com
 domain, sigmob.com
 domain, skdisplay.jd.com
 domain, sl.hpplay.cn

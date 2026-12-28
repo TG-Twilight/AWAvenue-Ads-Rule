@@ -1,9 +1,9 @@
 !Title: AWAvenue Ads Rule (Only.Ads)
 !--------------------------------------
-!Total lines: 1348
+!Total lines: 1352
 !Version: 1.8.0-release
-!Update time: 2026-12-29 02:20:12 UTC+8
-!Update content: 新增拦截Weibo、Zhihu、JD广告与埋点域名，修复误拦Weibo个性化广告设置页
+!Update time: 2026-12-29 02:52:01 UTC+8
+!Update content: 新增拦截京x、淘x广告监测与隐私上报域名
 
 !Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 !License: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
@@ -473,6 +473,8 @@ ip dns static add address=240.0.0.1 name=bdapi-in-ads.realmemobile.com
 ip dns static add address=:: name=bdapi-in-ads.realmemobile.com
 ip dns static add address=240.0.0.1 name=bdapi.ads.oppomobile.com
 ip dns static add address=:: name=bdapi.ads.oppomobile.com
+ip dns static add address=240.0.0.1 name=bdlog.tanx.com
+ip dns static add address=:: name=bdlog.tanx.com
 ip dns static add address=240.0.0.1 name=beizi.biz
 ip dns static add address=:: name=beizi.biz
 ip dns static add address=240.0.0.1 name=bgg.baidu.com
@@ -1101,6 +1103,8 @@ ip dns static add address=240.0.0.1 name=sf3-fe-tos.pglstatp-toutiao.com
 ip dns static add address=:: name=sf3-fe-tos.pglstatp-toutiao.com
 ip dns static add address=240.0.0.1 name=sf6-fe-tos.pglstatp-toutiao.com
 ip dns static add address=:: name=sf6-fe-tos.pglstatp-toutiao.com
+ip dns static add address=240.0.0.1 name=sh.jd.com
+ip dns static add address=:: name=sh.jd.com
 ip dns static add address=240.0.0.1 name=sigmob.com
 ip dns static add address=:: name=sigmob.com
 ip dns static add address=240.0.0.1 name=skdisplay.jd.com

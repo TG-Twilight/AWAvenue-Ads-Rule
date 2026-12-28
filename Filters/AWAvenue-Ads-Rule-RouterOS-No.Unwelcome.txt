@@ -1,9 +1,9 @@
 !Title: AWAvenue Ads Rule (No.Unwelcome)
 !--------------------------------------
-!Total lines: 1814
+!Total lines: 1822
 !Version: 1.8.0-release
-!Update time: 2026-12-29 02:20:12 UTC+8
-!Update content: 新增拦截Weibo、Zhihu、JD广告与埋点域名，修复误拦Weibo个性化广告设置页
+!Update time: 2026-12-29 02:52:01 UTC+8
+!Update content: 新增拦截京x、淘x广告监测与隐私上报域名
 
 !Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 !License: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
@@ -409,6 +409,8 @@ ip dns static add address=240.0.0.1 name=analytics-api.samsunghealthcn.com
 ip dns static add address=:: name=analytics-api.samsunghealthcn.com
 ip dns static add address=240.0.0.1 name=analytics.adjust.cn
 ip dns static add address=:: name=analytics.adjust.cn
+ip dns static add address=240.0.0.1 name=analytics.map.qq.com
+ip dns static add address=:: name=analytics.map.qq.com
 ip dns static add address=240.0.0.1 name=analytics.oceanengine.com
 ip dns static add address=:: name=analytics.oceanengine.com
 ip dns static add address=240.0.0.1 name=analytics.pinterest.com
@@ -537,6 +539,8 @@ ip dns static add address=240.0.0.1 name=bdapi-in-ads.realmemobile.com
 ip dns static add address=:: name=bdapi-in-ads.realmemobile.com
 ip dns static add address=240.0.0.1 name=bdapi.ads.oppomobile.com
 ip dns static add address=:: name=bdapi.ads.oppomobile.com
+ip dns static add address=240.0.0.1 name=bdlog.tanx.com
+ip dns static add address=:: name=bdlog.tanx.com
 ip dns static add address=240.0.0.1 name=beacon-api.aliyuncs.com
 ip dns static add address=:: name=beacon-api.aliyuncs.com
 ip dns static add address=240.0.0.1 name=beacon.qq.com
@@ -763,6 +767,8 @@ ip dns static add address=240.0.0.1 name=events.redditmedia.com
 ip dns static add address=:: name=events.redditmedia.com
 ip dns static add address=240.0.0.1 name=eventv1.leidong.rayenergytech.com
 ip dns static add address=:: name=eventv1.leidong.rayenergytech.com
+ip dns static add address=240.0.0.1 name=ex.m.jd.com
+ip dns static add address=:: name=ex.m.jd.com
 ip dns static add address=240.0.0.1 name=fancyapi.com
 ip dns static add address=:: name=fancyapi.com
 ip dns static add address=240.0.0.1 name=fclog.baidu.com
@@ -1457,6 +1463,8 @@ ip dns static add address=240.0.0.1 name=sf3-fe-tos.pglstatp-toutiao.com
 ip dns static add address=:: name=sf3-fe-tos.pglstatp-toutiao.com
 ip dns static add address=240.0.0.1 name=sf6-fe-tos.pglstatp-toutiao.com
 ip dns static add address=:: name=sf6-fe-tos.pglstatp-toutiao.com
+ip dns static add address=240.0.0.1 name=sh.jd.com
+ip dns static add address=:: name=sh.jd.com
 ip dns static add address=240.0.0.1 name=shihuo-new.log.shihuocdn.cn
 ip dns static add address=:: name=shihuo-new.log.shihuocdn.cn
 ip dns static add address=240.0.0.1 name=shihuo.log.shihuocdn.cn
