@@ -11,6 +11,7 @@ alogus.umeng.com
 analysis.chatglm.cn
 analysis.yozocloud.cn
 analytics-api.samsunghealthcn.com
+analytics.map.qq.com
 analytics.pinterest.com
 analytics.pointdrive.linkedin.com
 analytics.query.yahoo.com
@@ -68,6 +69,7 @@ events-drcn.op.dbankcloud.cn
 events.reddit.com
 events.redditmedia.com
 eventv1.leidong.rayenergytech.com
+ex.m.jd.com
 firebaselogging-pa.googleapis.com
 flurry.com
 fp-it.fengkongcloud.com

@@ -226,6 +226,7 @@ bdad.123pan.cn
 bdapi-ads.realmemobile.com
 bdapi-in-ads.realmemobile.com
 bdapi.ads.oppomobile.com
+bdlog.tanx.com
 beizi.biz
 bgg.baidu.com
 bianxian.com
@@ -540,6 +541,7 @@ service.vmos.cn
 sf16-static.i18n-pglstatp.com
 sf3-fe-tos.pglstatp-toutiao.com
 sf6-fe-tos.pglstatp-toutiao.com
+sh.jd.com
 sigmob.com
 skdisplay.jd.com
 sl.hpplay.cn
