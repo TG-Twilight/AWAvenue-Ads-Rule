@@ -193,6 +193,7 @@ tj.b.qq.com
 tj.video.qq.com
 tobapplog.ctobsnssdk.com
 toblog.ctobsnssdk.com
+toblog.volceapplog.com
 trace.qq.com
 track.lc.quark.cn
 track.uc.cn

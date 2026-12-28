@@ -61,6 +61,7 @@ saxysec.com
 sdk-ab-config.qquanquan.com
 sdkconf.avlyun.com
 sdkoptedge.chinanetcenter.com
+seeds-sina.xycdn.com
 service.changhong.upgrade2.huan.tv
 slb-p2p.vcloud.ks-live.com
 staging-notify.sec.miui.com
