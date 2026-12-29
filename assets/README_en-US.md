@@ -2,23 +2,19 @@
 
 [中文](/README.md) · **English** · [Website · GLOBAL](https://awavenue.top) · [Website · CHINA](https://doc.awads.cc)
 
-<br/>
-
 # AWAvenue Ads Rule
 
-<img src="https://img.jsdelivr.com/raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/assets/banner-film.webp" alt="AWAvenue" width="720">
+<p><img src="https://img.jsdelivr.com/raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/assets/banner-film.webp" alt="AWAvenue" width="100%"></p>
 
 <p><b>干掉所有无良广告<br>Eliminate All Malicious Ads</b></p>
 
-<br/>
-
-<img src="https://img.shields.io/github/stars/TG-Twilight/AWAvenue-Ads-Rule?style=for-the-badge&colorA=FFEBEB&colorB=FFD9DC&logo=github&logoColor=pink" alt="Stars">
-<a href="https://t.me/AWAvenueAdsRule"><img src="https://img.shields.io/badge/dynamic/json?style=for-the-badge&colorA=DAE9FC&colorB=056DE8&label=Channel&logo=telegram&query=%24.data.totalSubs&url=https%3A%2F%2Fapi.spencerwoo.com%2Fsubstats%2F%3Fsource%3Dtelegram%26queryKey%3DAWAvenueAdsRule" alt="Telegram Channel"></a>
-<a href="https://t.me/AWAvenueAdsChat"><img src="https://img.shields.io/badge/dynamic/json?style=for-the-badge&colorA=DAE9FC&colorB=056DE8&label=Group&logo=telegram&query=%24.data.totalSubs&url=https%3A%2F%2Fapi.spencerwoo.com%2Fsubstats%2F%3Fsource%3Dtelegram%26queryKey%3DAWAvenueAdsChat" alt="Telegram Group"></a>
-<a href="/assets/README_Update.md"><img src="https://img.shields.io/badge/Changelog-FFD9DC?style=for-the-badge&labelColor=FFEBEB&logo=github&logoColor=pink" alt="Changelog"></a>
-<a href="https://afdian.com/a/AdsRule" target="_blank"><img src="https://img.shields.io/badge/Sponsor-ffd700?style=for-the-badge&logo=buy-me-a-coffee&logoColor=white&labelColor=ff9800" alt="Sponsor"></a>
-
-<br/>
+<p>
+  <img src="https://img.shields.io/github/stars/TG-Twilight/AWAvenue-Ads-Rule?style=for-the-badge&colorA=FFEBEB&colorB=FFD9DC&logo=github&logoColor=pink" alt="Stars">
+  <a href="https://t.me/AWAvenueAdsRule"><img src="https://img.shields.io/badge/dynamic/json?style=for-the-badge&colorA=DAE9FC&colorB=056DE8&label=Channel&logo=telegram&query=%24.data.totalSubs&url=https%3A%2F%2Fapi.spencerwoo.com%2Fsubstats%2F%3Fsource%3Dtelegram%26queryKey%3DAWAvenueAdsRule" alt="Telegram Channel"></a>
+  <a href="https://t.me/AWAvenueAdsChat"><img src="https://img.shields.io/badge/dynamic/json?style=for-the-badge&colorA=DAE9FC&colorB=056DE8&label=Group&logo=telegram&query=%24.data.totalSubs&url=https%3A%2F%2Fapi.spencerwoo.com%2Fsubstats%2F%3Fsource%3Dtelegram%26queryKey%3DAWAvenueAdsChat" alt="Telegram Group"></a>
+  <a href="/assets/README_Update.md"><img src="https://img.shields.io/badge/Changelog-FFD9DC?style=for-the-badge&labelColor=FFEBEB&logo=github&logoColor=pink" alt="Changelog"></a>
+  <a href="https://afdian.com/a/AdsRule" target="_blank"><img src="https://img.shields.io/badge/Sponsor-ffd700?style=for-the-badge&logo=buy-me-a-coffee&logoColor=white&labelColor=ff9800" alt="Sponsor"></a>
+</p>
 
 <p>
   <a href="https://trendshift.io/repositories/221045?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-221045#achievements" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/assets/badges/trendshift-2026-09-en.svg" alt="#1 of September 2026 on Trendshift, Adblock Filter List" width="250" height="55"></a>
