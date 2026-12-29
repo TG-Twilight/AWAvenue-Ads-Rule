@@ -6,7 +6,7 @@
 
 # AWAvenue 秋风广告规则
 
-<img src="https://img.jsdelivr.com/raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/assets/banner.webp" alt="AWAvenue" width="720">
+<img src="https://img.jsdelivr.com/raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/assets/banner-dusk.webp" alt="AWAvenue" width="720">
 
 <p><b>干掉所有无良广告<br>Eliminate All Malicious Ads</b></p>
 
@@ -32,8 +32,6 @@
 ## 关于
 
 众多优秀广告规则的上游、开源社区中最棒的广告过滤器列表之一——在广告拦截、隐私保护与流量节省之间做到很好的平衡。
-
-已进入 [AdGuard Home 内置列表](https://github.com/AdguardTeam/HostlistsRegistry)，下游还有 [v2ray-rules-dat](https://github.com/Loyalsoldier/v2ray-rules-dat)（`geosite:category-ads-all`）、[anti-AD](https://github.com/privacy-protection-tools/anti-AD) 等项目。
 
 与其它动辄成千上万条的规则相比，秋风广告规则有着：
 
@@ -126,6 +124,7 @@
 - [**AdGuard Home for Root**](https://github.com/twoone-3/AdGuardHomeForRoot) — Magisk / KernelSU / APatch 版 AGH，自带秋风广告规则  
 - [**AdClose**](https://github.com/zjyzip/AdClose) — Xposed 模块，hook 常见广告，内置秋风广告规则（感谢 @zjyzip）  
 - [**geosite (@elysias123)**](https://github.com/elysias123/geosite) — 适用于 V2Ray / Xray / mihomo / hysteria / Trojan-Go / leaf 等；`geosite:category-ads-AWAvenueAdsRule` 分类里只有秋风广告规则，每天更新  
+- [**v2ray-rules-dat**](https://github.com/Loyalsoldier/v2ray-rules-dat) — V2Ray / Xray / mihomo 等常用的大而全合集；`geosite:category-ads-all` 合并了多家广告列表，秋风广告规则的广告类也在其中，每天更新  
 
 </details>
 

@@ -6,7 +6,7 @@
 
 # AWAvenue Ads Rule
 
-<img src="https://img.jsdelivr.com/raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/assets/banner.webp" alt="AWAvenue" width="720">
+<img src="https://img.jsdelivr.com/raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/assets/banner-dusk.webp" alt="AWAvenue" width="720">
 
 <p><b>干掉所有无良广告<br>Eliminate All Malicious Ads</b></p>
 
@@ -32,8 +32,6 @@
 ## About
 
 An upstream source for many excellent ad-blocking lists, and one of the best open-source filter lists in the community — balancing ad blocking, privacy protection, and bandwidth savings.
-
-It ships in the [built-in AdGuard Home blocklists](https://github.com/AdguardTeam/HostlistsRegistry), and downstream projects include [v2ray-rules-dat](https://github.com/Loyalsoldier/v2ray-rules-dat) (`geosite:category-ads-all`) and [anti-AD](https://github.com/privacy-protection-tools/anti-AD).
 
 Compared with lists that balloon to tens of thousands of rules, AWAvenue focuses on:
 
@@ -126,6 +124,7 @@ Compatible with most ad blockers and proxy clients, for example:
 - [**AdGuard Home for Root**](https://github.com/twoone-3/AdGuardHomeForRoot) — AGH module for Magisk / KernelSU / APatch; ships with AWAvenue  
 - [**AdClose**](https://github.com/zjyzip/AdClose) — Xposed module that hooks common ads; ships with AWAvenue (thanks @zjyzip)  
 - [**geosite (@elysias123)**](https://github.com/elysias123/geosite) — For V2Ray / Xray / mihomo / hysteria / Trojan-Go / leaf, etc.; `geosite:category-ads-AWAvenueAdsRule` contains AWAvenue only, updated daily  
+- [**v2ray-rules-dat**](https://github.com/Loyalsoldier/v2ray-rules-dat) — The popular all-in-one collection for V2Ray / Xray / mihomo, etc.; `geosite:category-ads-all` merges several ad lists, including our Ads category, updated daily  
 
 </details>
 
