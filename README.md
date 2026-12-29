@@ -6,7 +6,7 @@
 
 # AWAvenue 秋风广告规则
 
-<img src="https://img.jsdelivr.com/raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/assets/assets.png" alt="AWAvenue" width="720">
+<img src="https://img.jsdelivr.com/raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/assets/banner.webp" alt="AWAvenue" width="720">
 
 <p><b>干掉所有无良广告<br>Eliminate All Malicious Ads</b></p>
 
@@ -21,11 +21,8 @@
 <br/>
 
 <p>
-  <a href="https://trendshift.io/repositories/221045?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-221045" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/221045/daily?language=Adblock%20Filter%20List" alt="TG-Twilight/AWAvenue-Ads-Rule | Trendshift Daily" width="250" height="55"/></a>
-  <a href="https://www.star-history.com/tg-twilight/awavenue-ads-rule">
-    <img src="https://api.star-history.com/badge?repo=TG-Twilight/AWAvenue-Ads-Rule&theme=light" alt="Star History Rank" width="195" height="55">
-  </a>
-  <a href="https://trendshift.io/repositories/221045?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-221045" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/221045/weekly?language=Adblock%20Filter%20List" alt="TG-Twilight%2FAWAvenue-Ads-Rule | Trendshift" width="250" height="55"/></a>
+  <a href="https://trendshift.io/repositories/221045?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-221045#achievements" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/assets/badges/trendshift-2026-09-zh.svg" alt="Trendshift 广告过滤列表 2026 年 9 月榜第一" width="250" height="55"></a>
+  <a href="https://www.star-history.com/tg-twilight/awavenue-ads-rule"><img src="https://api.star-history.com/badge?repo=TG-Twilight/AWAvenue-Ads-Rule&theme=dark" alt="Star History 全球排名" width="195" height="55"></a>
 </p>
 
 </div>
@@ -35,6 +32,8 @@
 ## 关于
 
 众多优秀广告规则的上游、开源社区中最棒的广告过滤器列表之一——在广告拦截、隐私保护与流量节省之间做到很好的平衡。
+
+已进入 [AdGuard Home 内置列表](https://github.com/AdguardTeam/HostlistsRegistry)，下游还有 [v2ray-rules-dat](https://github.com/Loyalsoldier/v2ray-rules-dat)（`geosite:category-ads-all`）、[anti-AD](https://github.com/privacy-protection-tools/anti-AD) 等项目。
 
 与其它动辄成千上万条的规则相比，秋风广告规则有着：
 
@@ -55,10 +54,10 @@
 
 相较于逐个 App 配置去广告，网络层过滤成本更低、覆盖更广（例如路由器部署），在无感过滤的同时尽量不影响正常使用。
 
-> 截止 2026 年 9 月，可拦截提瓦特大陆现有九成以上的广告 SDK 内容。
+> 截止 2026 年 12 月，可拦截提瓦特大陆现有九成以上的广告 SDK 内容。
 
 > [!IMPORTANT]
-> 提交 Issue / 进群反馈前，请先阅读 [常见问题](https://awavenue.top/Knowledge.html#%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98-%E4%B8%8E%E7%AD%94%E7%96%91)，很多疑问已有说明。
+> 提交 Issue / 进群反馈前，请先阅读 [常见问题](https://awavenue.top/Knowledge.html#%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)，很多疑问已有说明。
 
 ---
 
@@ -79,11 +78,11 @@
 | 线路 | 链接 |
 |:----:|------|
 | GitHub Raw | [订阅地址](https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt) |
-| 天命 CFCDN | [订阅地址](https://github.boki.moe/https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt) |
+| 王富贵镜像（国内推荐） | [订阅地址](https://cdn.uura.cn/AWAvenue/AWAvenue-Ads-Rule.txt) |
+| CXPLAY 镜像 | [订阅地址](https://script.cx.ms/awavenue/AWAvenue-Ads-Rule-Adguard.txt) |
 | jsDelivr (gcore) | [订阅地址](https://gcore.jsdelivr.net/gh/TG-Twilight/AWAvenue-Ads-Rule@main/AWAvenue-Ads-Rule.txt) |
-| ghproxy | [订阅地址](https://ghfast.top/https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt) |
 
-其他格式与更多加速线路见 → [官方网站 · 订阅规则](https://awavenue.top/Sub.html)
+其他工具的格式见 → [官方网站 · 订阅规则](https://awavenue.top/Sub.html)
 
 ### 四种订阅方案
 
@@ -108,11 +107,12 @@
 
 | 类型 | 工具 |
 |------|------|
-| Adblock 语法 | [AdGuard (iOS/Android) / Home / DNS](https://awavenue.top/Sub.html#adguard-ios-android-home-dns-%E8%AE%A2%E9%98%85%E9%93%BE%E6%8E%A5) 等（不含 AdGuard for Chrome） |
-| Hosts | [AdAway、大圣净化](https://awavenue.top/Sub.html#hosts-%E8%AE%A2%E9%98%85%E9%93%BE%E6%8E%A5) 等 |
-| OpenWrt 等 | [Mosdns](https://awavenue.top/Sub.html#hosts-%E8%AE%A2%E9%98%85%E9%93%BE%E6%8E%A5:~:text=%E6%8E%A5%EF%BC%88.list%E6%A0%BC%E5%BC%8F%EF%BC%89-,Mosdns%20V5%20%E8%AE%A2%E9%98%85%E9%93%BE%E6%8E%A5,-AdClose%20rule%E6%A0%BC%E5%BC%8F)、[Dnsmasq](https://awavenue.top/Sub.html#hosts-%E8%AE%A2%E9%98%85%E9%93%BE%E6%8E%A5:~:text=Dnsmasq%E6%A0%BC%E5%BC%8F%E8%AE%A2%E9%98%85%E9%93%BE%E6%8E%A5%EF%BC%88.conf%E6%A0%BC%E5%BC%8F%EF%BC%89)、[广告屏蔽大师 Plus+、DNS 去广告](https://awavenue.top/Sub.html#hosts-%E8%AE%A2%E9%98%85%E9%93%BE%E6%8E%A5) |
-| 代理客户端 | [Clash Meta](https://awavenue.top/Sub.html#clash-%E8%A7%84%E5%88%99%E8%AE%A2%E9%98%85%E9%93%BE%E6%8E%A5)、[Quantumult X](https://awavenue.top/Sub.html#clash-%E8%A7%84%E5%88%99%E8%AE%A2%E9%98%85%E9%93%BE%E6%8E%A5:~:text=QuantumultX%20%E8%AE%A2%E9%98%85%E9%93%BE%E6%8E%A5%EF%BC%88.list%E6%A0%BC%E5%BC%8F%EF%BC%89)、Shadowrocket、Surge、Surfboard 等 |
-| 路由系统 | RouterOS（含 `240.0.0.1` / `0.0.0.0` 格式） |
+| Adblock 语法 | [AdGuard (iOS/Android) / Home / DNS](https://awavenue.top/Sub.html?tool=adguard) 等（不含 AdGuard for Chrome） |
+| Hosts | [AdAway、大圣净化](https://awavenue.top/Sub.html?tool=hosts) 等 |
+| OpenWrt 等 | [MosDNS v5](https://awavenue.top/Sub.html?tool=mosdns)、[Dnsmasq](https://awavenue.top/Sub.html?tool=dnsmasq)、[SmartDNS](https://awavenue.top/Sub.html?tool=smartdns)、[广告屏蔽大师 Plus+、DNS 去广告](https://awavenue.top/Sub.html?tool=hosts) |
+| 代理客户端 | [Clash / Mihomo](https://awavenue.top/Sub.html?tool=clashClassical)、[sing-box](https://awavenue.top/Sub.html?tool=singbox)、[Quantumult X](https://awavenue.top/Sub.html?tool=quantumultX)、[Shadowrocket](https://awavenue.top/Sub.html?tool=shadowrocket)、[Loon](https://awavenue.top/Sub.html?tool=loon)、[Surge / Surfboard](https://awavenue.top/Sub.html?tool=surgeRuleSet) 等 |
+| 路由系统 | RouterOS [AdList](https://awavenue.top/Sub.html?tool=routerosAdlist)（7.15 起）/ [Script](https://awavenue.top/Sub.html?tool=routeros) |
+| 其他 | [AdClose](https://awavenue.top/Sub.html?tool=adclose)、[Geosite](https://awavenue.top/Sub.html?tool=geosite) |
 
 <details>
 <summary><b>推荐的广告过滤工具</b></summary>
@@ -123,9 +123,9 @@
 - [**AdGuard**](https://adguard.com/) — Android / Windows / Mac / iOS  
 - [**AdAway**](https://adaway.org/) — 基于 hosts 的 Android 开源拦截器  
 - [**AdGuard DNS**](https://adguard-dns.io/en/welcome.html) — 自定义 DNS；规则已在 AdGuard DNS Filters 中  
-- [**AdGuard Home For Magisk**](https://github.com/twoone-3/AdGuardHomeForMagisk) — Magisk 版 AGH  
-- [**AdClose**](https://github.com/zjyzip/AdClose) — Xposed 模块，hook 常见广告，内置秋风规则（感谢 @zjyzip）  
-- [**geosite (@elysias123)**](https://github.com/elysias123/geosite) — 适用于 V2Ray / Xray / mihomo / hysteria / Trojan-Go / leaf 等，含秋风分类  
+- [**AdGuard Home for Root**](https://github.com/twoone-3/AdGuardHomeForRoot) — Magisk / KernelSU / APatch 版 AGH，自带秋风广告规则  
+- [**AdClose**](https://github.com/zjyzip/AdClose) — Xposed 模块，hook 常见广告，内置秋风广告规则（感谢 @zjyzip）  
+- [**geosite (@elysias123)**](https://github.com/elysias123/geosite) — 适用于 V2Ray / Xray / mihomo / hysteria / Trojan-Go / leaf 等；`geosite:category-ads-AWAvenueAdsRule` 分类里只有秋风广告规则，每天更新  
 
 </details>
 

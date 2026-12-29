@@ -6,7 +6,7 @@
 
 # AWAvenue Ads Rule
 
-<img src="https://img.jsdelivr.com/raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/assets/assets.png" alt="AWAvenue" width="720">
+<img src="https://img.jsdelivr.com/raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/assets/banner.webp" alt="AWAvenue" width="720">
 
 <p><b>干掉所有无良广告<br>Eliminate All Malicious Ads</b></p>
 
@@ -21,11 +21,8 @@
 <br/>
 
 <p>
-  <a href="https://trendshift.io/repositories/221045?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-221045" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/221045/daily?language=Adblock%20Filter%20List" alt="TG-Twilight/AWAvenue-Ads-Rule | Trendshift Daily" width="250" height="55"/></a>
-  <a href="https://www.star-history.com/tg-twilight/awavenue-ads-rule">
-    <img src="https://api.star-history.com/badge?repo=TG-Twilight/AWAvenue-Ads-Rule&theme=light" alt="Star History Rank" width="195" height="55">
-  </a>
-  <a href="https://trendshift.io/repositories/221045?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-221045" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/221045/weekly?language=Adblock%20Filter%20List" alt="TG-Twilight%2FAWAvenue-Ads-Rule | Trendshift" width="250" height="55"/></a>
+  <a href="https://trendshift.io/repositories/221045?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-221045#achievements" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/assets/badges/trendshift-2026-09-en.svg" alt="#1 of September 2026 on Trendshift, Adblock Filter List" width="250" height="55"></a>
+  <a href="https://www.star-history.com/tg-twilight/awavenue-ads-rule"><img src="https://api.star-history.com/badge?repo=TG-Twilight/AWAvenue-Ads-Rule&theme=dark" alt="Star History Global Rank" width="195" height="55"></a>
 </p>
 
 </div>
@@ -35,6 +32,8 @@
 ## About
 
 An upstream source for many excellent ad-blocking lists, and one of the best open-source filter lists in the community — balancing ad blocking, privacy protection, and bandwidth savings.
+
+It ships in the [built-in AdGuard Home blocklists](https://github.com/AdguardTeam/HostlistsRegistry), and downstream projects include [v2ray-rules-dat](https://github.com/Loyalsoldier/v2ray-rules-dat) (`geosite:category-ads-all`) and [anti-AD](https://github.com/privacy-protection-tools/anti-AD).
 
 Compared with lists that balloon to tens of thousands of rules, AWAvenue focuses on:
 
@@ -55,10 +54,10 @@ After subscribing, you will usually notice:
 
 Compared with per-app ad removal, network-layer filtering costs less, covers more (e.g. router deployment), and stays mostly invisible while you use your apps as usual.
 
-> As of September 2026, we can block over 90% of ad SDK traffic on Teyvat.
+> As of December 2026, we can block over 90% of ad SDK traffic on Teyvat.
 
 > [!IMPORTANT]
-> Before opening an Issue or asking in the group, please read the [FAQ](https://awavenue.top/Knowledge.html#%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98-%E4%B8%8E%E7%AD%94%E7%96%91). Many common questions are already answered there.
+> Before opening an Issue or asking in the group, please read the [FAQ](https://awavenue.top/en/Knowledge.html#faq). Many common questions are already answered there.
 
 ---
 
@@ -79,11 +78,11 @@ For **AdGuard Home / AdGuard / AdGuard DNS** and other tools that support Adbloc
 | Mirror | Link |
 |:------:|------|
 | GitHub Raw | [Subscribe](https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt) |
-| Tianming CFCDN | [Subscribe](https://github.boki.moe/https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt) |
+| Uura mirror (best in mainland China) | [Subscribe](https://cdn.uura.cn/AWAvenue/AWAvenue-Ads-Rule.txt) |
+| CXPLAY mirror | [Subscribe](https://script.cx.ms/awavenue/AWAvenue-Ads-Rule-Adguard.txt) |
 | jsDelivr (gcore) | [Subscribe](https://gcore.jsdelivr.net/gh/TG-Twilight/AWAvenue-Ads-Rule@main/AWAvenue-Ads-Rule.txt) |
-| ghproxy | [Subscribe](https://ghfast.top/https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt) |
 
-More formats and mirrors → [Official site · Subscription](https://awavenue.top/Sub.html)
+Formats for other tools → [Official site · Subscription](https://awavenue.top/en/Sub.html)
 
 ### Four subscription variants
 
@@ -98,7 +97,7 @@ Since 1.7.6-release the rules are split into three categories — **Ads / Privac
 
 "Unwelcome" covers forced updates, P2P/PCDN, push channels and cloud-control delivery. Blocking them does not change ad filtering, but it may affect those features — hence the separate category.
 
-The table lists AdGuard format only; the same four variants exist for every other tool (Clash, Quantumult X, hosts, Mosdns, …) under [`Filters/`](https://github.com/TG-Twilight/AWAvenue-Ads-Rule/tree/main/Filters), named `AWAvenue-Ads-Rule-<tool>-<variant>.<ext>`. The [subscription generator](https://awavenue.top/Sub.html) builds the right link for you, so there is no need to memorise filenames.
+The table lists AdGuard format only; the same four variants exist for every other tool (Clash, Quantumult X, hosts, Mosdns, …) under [`Filters/`](https://github.com/TG-Twilight/AWAvenue-Ads-Rule/tree/main/Filters), named `AWAvenue-Ads-Rule-<tool>-<variant>.<ext>`. The [subscription generator](https://awavenue.top/en/Sub.html) builds the right link for you, so there is no need to memorise filenames.
 
 ---
 
@@ -108,11 +107,12 @@ Compatible with most ad blockers and proxy clients, for example:
 
 | Type | Tools |
 |------|--------|
-| Adblock syntax | [AdGuard (iOS/Android) / Home / DNS](https://awavenue.top/Sub.html#adguard-ios-android-home-dns-%E8%AE%A2%E9%98%85%E9%93%BE%E6%8E%A5) and similar (not AdGuard for Chrome) |
-| Hosts | [AdAway, Dasheng Purification](https://awavenue.top/Sub.html#hosts-%E8%AE%A2%E9%98%85%E9%93%BE%E6%8E%A5), etc. |
-| OpenWrt & friends | [Mosdns](https://awavenue.top/Sub.html#hosts-%E8%AE%A2%E9%98%85%E9%93%BE%E6%8E%A5:~:text=%E6%8E%A5%EF%BC%88.list%E6%A0%BC%E5%BC%8F%EF%BC%89-,Mosdns%20V5%20%E8%AE%A2%E9%98%85%E9%93%BE%E6%8E%A5,-AdClose%20rule%E6%A0%BC%E5%BC%8F), [Dnsmasq](https://awavenue.top/Sub.html#hosts-%E8%AE%A2%E9%98%85%E9%93%BE%E6%8E%A5:~:text=Dnsmasq%E6%A0%BC%E5%BC%8F%E8%AE%A2%E9%98%85%E9%93%BE%E6%8E%A5%EF%BC%88.conf%E6%A0%BC%E5%BC%8F%EF%BC%89), [Ad Blocker Master Plus+, DNS Adblock](https://awavenue.top/Sub.html#hosts-%E8%AE%A2%E9%98%85%E9%93%BE%E6%8E%A5) |
-| Proxy clients | [Clash Meta](https://awavenue.top/Sub.html#clash-%E8%A7%84%E5%88%99%E8%AE%A2%E9%98%85%E9%93%BE%E6%8E%A5), [Quantumult X](https://awavenue.top/Sub.html#clash-%E8%A7%84%E5%88%99%E8%AE%A2%E9%98%85%E9%93%BE%E6%8E%A5:~:text=QuantumultX%20%E8%AE%A2%E9%98%85%E9%93%BE%E6%8E%A5%EF%BC%88.list%E6%A0%BC%E5%BC%8F%EF%BC%89), Shadowrocket, Surge, Surfboard, etc. |
-| Router OS | RouterOS (`240.0.0.1` / `0.0.0.0` formats) |
+| Adblock syntax | [AdGuard (iOS/Android) / Home / DNS](https://awavenue.top/en/Sub.html?tool=adguard) and similar (not AdGuard for Chrome) |
+| Hosts | [AdAway, Dasheng Purification](https://awavenue.top/en/Sub.html?tool=hosts), etc. |
+| OpenWrt & friends | [MosDNS v5](https://awavenue.top/en/Sub.html?tool=mosdns), [Dnsmasq](https://awavenue.top/en/Sub.html?tool=dnsmasq), [SmartDNS](https://awavenue.top/en/Sub.html?tool=smartdns), [Ad Blocker Master Plus+, DNS Adblock](https://awavenue.top/en/Sub.html?tool=hosts) |
+| Proxy clients | [Clash / Mihomo](https://awavenue.top/en/Sub.html?tool=clashClassical), [sing-box](https://awavenue.top/en/Sub.html?tool=singbox), [Quantumult X](https://awavenue.top/en/Sub.html?tool=quantumultX), [Shadowrocket](https://awavenue.top/en/Sub.html?tool=shadowrocket), [Loon](https://awavenue.top/en/Sub.html?tool=loon), [Surge / Surfboard](https://awavenue.top/en/Sub.html?tool=surgeRuleSet), etc. |
+| Router OS | RouterOS [AdList](https://awavenue.top/en/Sub.html?tool=routerosAdlist) (7.15+) / [Script](https://awavenue.top/en/Sub.html?tool=routeros) |
+| Other | [AdClose](https://awavenue.top/en/Sub.html?tool=adclose), [Geosite](https://awavenue.top/en/Sub.html?tool=geosite) |
 
 <details>
 <summary><b>Recommended ad-blocking tools</b></summary>
@@ -123,9 +123,9 @@ Compatible with most ad blockers and proxy clients, for example:
 - [**AdGuard**](https://adguard.com/) — Android / Windows / Mac / iOS  
 - [**AdAway**](https://adaway.org/) — Open-source Android blocker using hosts  
 - [**AdGuard DNS**](https://adguard-dns.io/en/welcome.html) — Custom DNS; rule is in AdGuard DNS Filters  
-- [**AdGuard Home For Magisk**](https://github.com/twoone-3/AdGuardHomeForMagisk) — Magisk build of AGH  
+- [**AdGuard Home for Root**](https://github.com/twoone-3/AdGuardHomeForRoot) — AGH module for Magisk / KernelSU / APatch; ships with AWAvenue  
 - [**AdClose**](https://github.com/zjyzip/AdClose) — Xposed module that hooks common ads; ships with AWAvenue (thanks @zjyzip)  
-- [**geosite (@elysias123)**](https://github.com/elysias123/geosite) — For V2Ray / Xray / mihomo / hysteria / Trojan-Go / leaf, etc., with an AWAvenue category  
+- [**geosite (@elysias123)**](https://github.com/elysias123/geosite) — For V2Ray / Xray / mihomo / hysteria / Trojan-Go / leaf, etc.; `geosite:category-ads-AWAvenueAdsRule` contains AWAvenue only, updated daily  
 
 </details>
 
@@ -133,7 +133,7 @@ Compatible with most ad blockers and proxy clients, for example:
 
 ## How to use
 
-Please start with the official guide → [**Knowledge base**](https://awavenue.top/Knowledge.html)
+Please start with the official guide → [**Knowledge base**](https://awavenue.top/en/Knowledge.html)
 
 This is a personal project, maintained as time allows. Issues and PRs are welcome. Questions? Join [秋風がく山道](https://t.me/AWAvenueAdsChat) and ask politely.
 
