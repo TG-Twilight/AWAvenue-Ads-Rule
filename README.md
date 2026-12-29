@@ -9,20 +9,20 @@
 <p><b>干掉所有无良广告<br>Eliminate All Malicious Ads</b></p>
 
 <p>
-  <a href="https://t.me/AWAvenueAdsRule"><img src="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/assets/readme/btn-channel-zh.svg" alt="频道" width="133" height="36"></a>
-  <a href="https://t.me/AWAvenueAdsChat"><img src="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/assets/readme/btn-group-zh.svg" alt="群聊" width="133" height="36"></a>
-  <a href="/assets/README_Update.md"><img src="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/assets/readme/btn-log-zh.svg" alt="更新日志" width="133" height="36"></a>
-  <a href="https://afdian.com/a/AdsRule"><img src="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/assets/readme/btn-sponsor-zh.svg" alt="赞助我" width="133" height="36"></a>
+  <a href="https://t.me/AWAvenueAdsRule"><picture><source media="(max-width: 500px)" srcset="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/assets/emoji/btn-channel-zh-s.svg"><img src="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/assets/emoji/btn-channel-zh.svg" alt="频道"></picture></a>
+  <a href="https://t.me/AWAvenueAdsChat"><picture><source media="(max-width: 500px)" srcset="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/assets/emoji/btn-group-zh-s.svg"><img src="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/assets/emoji/btn-group-zh.svg" alt="群聊"></picture></a>
+  <a href="/assets/README_Update.md"><picture><source media="(max-width: 500px)" srcset="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/assets/emoji/btn-log-zh-s.svg"><img src="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/assets/emoji/btn-log-zh.svg" alt="更新日志"></picture></a>
+  <a href="https://afdian.com/a/AdsRule"><picture><source media="(max-width: 500px)" srcset="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/assets/emoji/btn-sponsor-zh-s.svg"><img src="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/assets/emoji/btn-sponsor-zh.svg" alt="赞助我"></picture></a>
 </p>
 
 <p>
-  <a href="https://trendshift.io/repositories/221045?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-221045#achievements" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/assets/badges/trendshift-2026-09-zh.svg" alt="Trendshift 广告过滤列表 2026 年 9 月榜第一" width="271" height="77"></a>
-  <a href="https://www.star-history.com/tg-twilight/awavenue-ads-rule"><img src="https://api.star-history.com/badge?repo=TG-Twilight/AWAvenue-Ads-Rule&theme=dark" alt="Star History 全球排名" width="271" height="77"></a>
+  <a href="https://trendshift.io/repositories/221045?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-221045#achievements" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/assets/badges/trendshift-2026-09-zh.svg" alt="Trendshift 广告过滤列表 2026 年 9 月榜第一" width="193" height="55"></a>
+  <a href="https://www.star-history.com/tg-twilight/awavenue-ads-rule"><img src="https://api.star-history.com/badge?repo=TG-Twilight/AWAvenue-Ads-Rule&theme=dark" alt="Star History 全球排名" width="193" height="55"></a>
 </p>
 
 </div>
 
-<p align="center"><img src="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/assets/readme/wire.svg" alt="" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/assets/emoji/wire.svg" alt="" width="100%"></p>
 
 <p align="center">众多优秀广告规则的上游，开源社区中最棒的广告过滤器列表之一。</p>
 
@@ -32,14 +32,14 @@
 
 <table>
 <tr><th width="21%" nowrap>　&nbsp;场　　景　&nbsp;</th><th width="2000">变化</th></tr>
-<tr><td align="center" nowrap><img src="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/assets/readme/clawd-dizzy.svg" alt="" width="40" height="40" align="absmiddle"> 手机应用</td><td>烦人的「摇一摇」广告消失</td></tr>
-<tr><td align="center" nowrap><img src="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/assets/readme/clawd-404.svg" alt="" width="40" height="40" align="absmiddle"> 图文阅读</td><td>订阅号列表、文中、文末的广告流无法加载</td></tr>
-<tr><td align="center" nowrap><img src="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/assets/readme/clawd-music.svg" alt="" width="40" height="40" align="absmiddle"> 视频播放</td><td>自动播放的广告视频绝迹</td></tr>
-<tr><td align="center" nowrap><img src="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/assets/readme/clawd-fail.svg" alt="" width="40" height="40" align="absmiddle"> 电视盒子</td><td>开机广告消失，电视同理</td></tr>
-<tr><td align="center" nowrap><img src="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/assets/readme/clawd-pack.svg" alt="" width="40" height="40" align="absmiddle"> 存储空间</td><td>多出一点，素材不再下载</td></tr>
+<tr><td align="center" nowrap><img src="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/assets/emoji/clawd-dizzy.svg" alt="" width="40" height="40" align="absmiddle"> 手机应用</td><td>烦人的「摇一摇」广告消失</td></tr>
+<tr><td align="center" nowrap><img src="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/assets/emoji/clawd-404.svg" alt="" width="40" height="40" align="absmiddle"> 图文阅读</td><td>订阅号列表、文中、文末的广告流无法加载</td></tr>
+<tr><td align="center" nowrap><img src="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/assets/emoji/clawd-music.svg" alt="" width="40" height="40" align="absmiddle"> 视频播放</td><td>自动播放的广告视频绝迹</td></tr>
+<tr><td align="center" nowrap><img src="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/assets/emoji/clawd-fail.svg" alt="" width="40" height="40" align="absmiddle"> 电视盒子</td><td>开机广告消失，电视同理</td></tr>
+<tr><td align="center" nowrap><img src="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/assets/emoji/clawd-pack.svg" alt="" width="40" height="40" align="absmiddle"> 存储空间</td><td>多出一点，素材不再下载</td></tr>
 </table>
 
-<p align="center"><img src="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/assets/readme/adslot-zh.svg" alt="广告已拦截" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/assets/emoji/adslot-zh.svg" alt="广告已拦截" width="100%"></p>
 
 <h2 align="center">订阅规则</h2>
 
@@ -108,10 +108,10 @@ https://cdn.uura.cn/AWAvenue/AWAvenue-Ads-Rule.txt
 
 <table>
 <tr><th width="21%" nowrap>　&nbsp;情　　况　&nbsp;</th><th width="2000">去处</th></tr>
-<tr><td align="center" nowrap><img src="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/assets/readme/clawd-hi.svg" alt="" width="40" height="40" align="absmiddle"> 初次使用</td><td>先看 <a href="https://awavenue.top/Knowledge.html"><b>使用指南</b></a></td></tr>
-<tr><td align="center" nowrap><img src="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/assets/readme/clawd-think.svg" alt="" width="40" height="40" align="absmiddle"> 遇到疑问</td><td>先翻 <a href="https://awavenue.top/Knowledge.html#%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98"><b>常见问题</b></a>，多有解答</td></tr>
-<tr><td align="center" nowrap><img src="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/assets/readme/clawd-bug.svg" alt="" width="40" height="40" align="absmiddle"> 漏拦误杀</td><td>提交 <a href="https://github.com/TG-Twilight/AWAvenue-Ads-Rule/issues/new/choose"><b>Issue</b></a>，附复现材料</td></tr>
-<tr><td align="center" nowrap><img src="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/assets/readme/clawd-coffee.svg" alt="" width="40" height="40" align="absmiddle"> 闲聊交流</td><td>到 <a href="https://t.me/AWAvenueAdsChat"><b>秋風がく山道</b></a> 礼貌询问</td></tr>
+<tr><td align="center" nowrap><img src="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/assets/emoji/clawd-hi.svg" alt="" width="40" height="40" align="absmiddle"> 初次使用</td><td>先看 <a href="https://awavenue.top/Knowledge.html"><b>使用指南</b></a></td></tr>
+<tr><td align="center" nowrap><img src="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/assets/emoji/clawd-think.svg" alt="" width="40" height="40" align="absmiddle"> 遇到疑问</td><td>先翻 <a href="https://awavenue.top/Knowledge.html#%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98"><b>常见问题</b></a>，多有解答</td></tr>
+<tr><td align="center" nowrap><img src="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/assets/emoji/clawd-bug.svg" alt="" width="40" height="40" align="absmiddle"> 漏拦误杀</td><td>提交 <a href="https://github.com/TG-Twilight/AWAvenue-Ads-Rule/issues/new/choose"><b>Issue</b></a>，附复现材料</td></tr>
+<tr><td align="center" nowrap><img src="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/assets/emoji/clawd-coffee.svg" alt="" width="40" height="40" align="absmiddle"> 闲聊交流</td><td>到 <a href="https://t.me/AWAvenueAdsChat"><b>秋風がく山道</b></a> 礼貌询问</td></tr>
 </table>
 
 <p align="center">个人项目，随缘维护；欢迎 Issue 与 PR。 <img src="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/assets/emoji/maple.svg" alt="🍁" width="20" height="20" align="absmiddle"></p>
@@ -154,7 +154,7 @@ https://cdn.uura.cn/AWAvenue/AWAvenue-Ads-Rule.txt
 </details>
 </div>
 
-<p align="center"><img src="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/assets/readme/wire.svg" alt="" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/assets/emoji/wire.svg" alt="" width="100%"></p>
 
 <div align="center">
 
@@ -164,6 +164,6 @@ https://cdn.uura.cn/AWAvenue/AWAvenue-Ads-Rule.txt
 
 [频道](https://t.me/AWAvenueAdsRule) · [群组](https://t.me/AWAvenueAdsChat) · [秋风塬上](https://awads.cc/)
 
-<img src="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/assets/readme/clawd-bye.svg" alt="BYE" width="60" height="60">
+<img src="https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/assets/emoji/clawd-bye.svg" alt="BYE" width="60" height="60">
 
 </div>
