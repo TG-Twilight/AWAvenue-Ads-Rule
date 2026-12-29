@@ -6,7 +6,7 @@
 
 # AWAvenue Ads Rule
 
-<img src="https://img.jsdelivr.com/raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/assets/banner-dusk.webp" alt="AWAvenue" width="720">
+<img src="https://img.jsdelivr.com/raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/assets/banner-film.webp" alt="AWAvenue" width="720">
 
 <p><b>干掉所有无良广告<br>Eliminate All Malicious Ads</b></p>
 
