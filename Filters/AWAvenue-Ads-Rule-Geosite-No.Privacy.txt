@@ -257,6 +257,7 @@ full:bianxian.com
 full:bid.shanghailingye.cn
 full:bj-td-menta-01-callback.advlion.com
 full:bj.ad.track.66mobi.com
+full:bjuser.jpush.cn
 full:boost-cmp.hismarttv.com
 full:bootpreload.uve.weibo.com
 full:bootrealtime.uve.weibo.com
@@ -287,6 +288,8 @@ full:cdn.chinaliftoff-creatives.io
 full:cdn.hpplay.com.cn
 full:cdn.iads.unitychina.cn
 full:cdn.liftoff-creatives.io
+full:ce3e75d5-ipv6.jpush.cn
+full:ce3e75d5.jpush.cn
 full:cfg.imtt.qq.com
 full:chat1.jd.com
 full:cheka.biz.weibo.com
@@ -304,6 +307,7 @@ full:commercial.shouji.360.cn
 full:conf.hpplay.cn
 full:config.chsmarttv.com
 full:config.inmobi.com
+full:config.jpush.cn
 full:config.unityads.unity3d.com
 full:cpc-service-square.aiclk.com
 full:cpro.baidustatic.com
@@ -399,6 +403,7 @@ full:iadsdk.apple.com
 full:ifs.tanx.com
 full:ii.gdt.qq.com
 full:im-x.jd.com
+full:im64.jpush.cn
 full:image-ad.sm.cn
 full:image.hpplay.cn
 full:images.outbrainimg.com
@@ -415,9 +420,7 @@ full:init.supersonicads.com
 full:inner-hw.huazirc.com
 full:irc.qubiankeji.com
 full:iyfbodn.com
-full:jiguang.cn
 full:jp.ad.gameley.com
-full:jpush.cn
 full:jpush.html5.qq.com
 full:jpush.io
 full:kadmimage.biz.weibo.com
@@ -567,6 +570,7 @@ full:rt.applvn.com
 full:rtb.adxsenmeng.com
 full:rtb.voiceads.cn
 full:s.amazon-adsystem.com
+full:s.jpush.cn
 full:s1.cdn-sg.advlion.com
 full:s8t.teads.tv
 full:saad.ms.zhangyue.net
@@ -621,6 +625,7 @@ full:sf3-fe-tos.pglstatp-toutiao.com
 full:sf6-fe-tos.pglstatp-toutiao.com
 full:sh.jd.com
 full:sigmob.com
+full:sis-ipv6.jpush.cn
 full:skdisplay.jd.com
 full:sl.hpplay.cn
 full:slb-p2p.vcloud.ks-live.com
@@ -628,6 +633,8 @@ full:smad.ms.zhangyue.net
 full:smartad.10010.com
 full:sms.ads.oppomobile.com
 full:ssapi.anythinktech.com
+full:ssp-sdk-api.jiguang.cn
+full:ssp-sdk-status.jiguang.cn
 full:ssp.cloooud.com
 full:staging-notify.sec.miui.com
 full:static-s.iqiyi.com
@@ -635,6 +642,8 @@ full:static.ads-twitter.com
 full:static.fancyapi.com
 full:statichf.shihuocdn.cn
 full:statics.woozooo.com
+full:stats-ipv6.jpush.cn
+full:stats.jpush.cn
 full:stg-data.ads.heytapmobi.com
 full:stun.hitv.com
 full:sugar.zhihu.com
@@ -693,6 +702,7 @@ full:tracelog-debug.aiclk.com
 full:tracelog-debug.qquanquan.com
 full:tracelog-debug.yunxish.com
 full:tracking-adnet.vivo.com.cn
+full:tsis.jpush.cn
 full:tstatic.66mobi.com
 full:tuiguang.meitu.com
 full:tvapp.hpplay.cn
@@ -710,6 +720,7 @@ full:update0.aiclk.com
 full:upgrade-update.hismarttv.com
 full:uranus.jd.com
 full:us.l.qq.com
+full:user.jpush.cn
 full:usr-api.aiclk.com
 full:v.110route.cn
 full:v.adintl.cn

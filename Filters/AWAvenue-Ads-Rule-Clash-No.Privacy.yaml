@@ -1,9 +1,9 @@
 #Title: AWAvenue Ads Rule (No.Privacy)
 #--------------------------------------
-#Total lines: 779
+#Total lines: 790
 #Version: 1.8.0-release
-#Update time: 2026-12-29 02:52:01 UTC+8
-#Update content: 新增拦截京x、淘x广告监测与隐私上报域名
+#Update time: 2026-12-30 22:03:39 UTC+8
+#Update content: 细分拦截极光广告sdk域名
 
 #Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 #License: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
@@ -256,6 +256,7 @@ payload:
   - 'bid.shanghailingye.cn'
   - 'bj-td-menta-01-callback.advlion.com'
   - 'bj.ad.track.66mobi.com'
+  - 'bjuser.jpush.cn'
   - 'boost-cmp.hismarttv.com'
   - 'bootpreload.uve.weibo.com'
   - 'bootrealtime.uve.weibo.com'
@@ -286,6 +287,8 @@ payload:
   - 'cdn.hpplay.com.cn'
   - 'cdn.iads.unitychina.cn'
   - 'cdn.liftoff-creatives.io'
+  - 'ce3e75d5-ipv6.jpush.cn'
+  - 'ce3e75d5.jpush.cn'
   - 'cfg.imtt.qq.com'
   - 'chat1.jd.com'
   - 'cheka.biz.weibo.com'
@@ -303,6 +306,7 @@ payload:
   - 'conf.hpplay.cn'
   - 'config.chsmarttv.com'
   - 'config.inmobi.com'
+  - 'config.jpush.cn'
   - 'config.unityads.unity3d.com'
   - 'cpc-service-square.aiclk.com'
   - 'cpro.baidustatic.com'
@@ -398,6 +402,7 @@ payload:
   - 'ifs.tanx.com'
   - 'ii.gdt.qq.com'
   - 'im-x.jd.com'
+  - 'im64.jpush.cn'
   - 'image-ad.sm.cn'
   - 'image.hpplay.cn'
   - 'images.outbrainimg.com'
@@ -414,9 +419,7 @@ payload:
   - 'inner-hw.huazirc.com'
   - 'irc.qubiankeji.com'
   - 'iyfbodn.com'
-  - 'jiguang.cn'
   - 'jp.ad.gameley.com'
-  - 'jpush.cn'
   - 'jpush.html5.qq.com'
   - 'jpush.io'
   - 'kadmimage.biz.weibo.com'
@@ -566,6 +569,7 @@ payload:
   - 'rtb.adxsenmeng.com'
   - 'rtb.voiceads.cn'
   - 's.amazon-adsystem.com'
+  - 's.jpush.cn'
   - 's1.cdn-sg.advlion.com'
   - 's8t.teads.tv'
   - 'saad.ms.zhangyue.net'
@@ -620,6 +624,7 @@ payload:
   - 'sf6-fe-tos.pglstatp-toutiao.com'
   - 'sh.jd.com'
   - 'sigmob.com'
+  - 'sis-ipv6.jpush.cn'
   - 'skdisplay.jd.com'
   - 'sl.hpplay.cn'
   - 'slb-p2p.vcloud.ks-live.com'
@@ -627,6 +632,8 @@ payload:
   - 'smartad.10010.com'
   - 'sms.ads.oppomobile.com'
   - 'ssapi.anythinktech.com'
+  - 'ssp-sdk-api.jiguang.cn'
+  - 'ssp-sdk-status.jiguang.cn'
   - 'ssp.cloooud.com'
   - 'staging-notify.sec.miui.com'
   - 'static-s.iqiyi.com'
@@ -634,6 +641,8 @@ payload:
   - 'static.fancyapi.com'
   - 'statichf.shihuocdn.cn'
   - 'statics.woozooo.com'
+  - 'stats-ipv6.jpush.cn'
+  - 'stats.jpush.cn'
   - 'stg-data.ads.heytapmobi.com'
   - 'stun.hitv.com'
   - 'sugar.zhihu.com'
@@ -692,6 +701,7 @@ payload:
   - 'tracelog-debug.qquanquan.com'
   - 'tracelog-debug.yunxish.com'
   - 'tracking-adnet.vivo.com.cn'
+  - 'tsis.jpush.cn'
   - 'tstatic.66mobi.com'
   - 'tuiguang.meitu.com'
   - 'tvapp.hpplay.cn'
@@ -709,6 +719,7 @@ payload:
   - 'upgrade-update.hismarttv.com'
   - 'uranus.jd.com'
   - 'us.l.qq.com'
+  - 'user.jpush.cn'
   - 'usr-api.aiclk.com'
   - 'v.110route.cn'
   - 'v.adintl.cn'

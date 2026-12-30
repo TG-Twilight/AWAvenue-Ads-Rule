@@ -748,6 +748,8 @@ full:sms.ads.oppomobile.com
 full:sngmta.qq.com
 full:snowflake.qq.com
 full:ssapi.anythinktech.com
+full:ssp-sdk-api.jiguang.cn
+full:ssp-sdk-status.jiguang.cn
 full:ssp.cloooud.com
 full:stat.dongqiudi.com
 full:stat.y.qq.com

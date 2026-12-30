@@ -1,5 +1,5 @@
 #!name=AWAvenue Ads Rule
-#!desc=Update time: 2026-12-29 02:52:01 UTC+8\nHomepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
+#!desc=Update time: 2026-12-30 22:03:39 UTC+8\nHomepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 #!category=广告拦截
 #!author=TG-Twilight[https://github.com/TG-Twilight]
 #!icon=https://avatars.githubusercontent.com/u/121682528?s=144
@@ -755,6 +755,8 @@ DOMAIN,sms.ads.oppomobile.com,REJECT,extended-matching,pre-matching
 DOMAIN,sngmta.qq.com,REJECT,extended-matching,pre-matching
 DOMAIN,snowflake.qq.com,REJECT,extended-matching,pre-matching
 DOMAIN,ssapi.anythinktech.com,REJECT,extended-matching,pre-matching
+DOMAIN,ssp-sdk-api.jiguang.cn,REJECT,extended-matching,pre-matching
+DOMAIN,ssp-sdk-status.jiguang.cn,REJECT,extended-matching,pre-matching
 DOMAIN,ssp.cloooud.com,REJECT,extended-matching,pre-matching
 DOMAIN,stat.dongqiudi.com,REJECT,extended-matching,pre-matching
 DOMAIN,stat.y.qq.com,REJECT,extended-matching,pre-matching

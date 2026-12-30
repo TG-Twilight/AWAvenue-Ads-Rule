@@ -562,6 +562,8 @@ full:smad.ms.zhangyue.net
 full:smartad.10010.com
 full:sms.ads.oppomobile.com
 full:ssapi.anythinktech.com
+full:ssp-sdk-api.jiguang.cn
+full:ssp-sdk-status.jiguang.cn
 full:ssp.cloooud.com
 full:static-s.iqiyi.com
 full:static.ads-twitter.com

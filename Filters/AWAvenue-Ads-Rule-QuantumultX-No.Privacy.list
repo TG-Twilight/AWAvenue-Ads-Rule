@@ -1,9 +1,9 @@
 #Title: AWAvenue Ads Rule (No.Privacy)
 #--------------------------------------
-#Total lines: 796
+#Total lines: 807
 #Version: 1.8.0-release
-#Update time: 2026-12-29 02:52:01 UTC+8
-#Update content: 新增拦截京x、淘x广告监测与隐私上报域名
+#Update time: 2026-12-30 22:03:39 UTC+8
+#Update content: 细分拦截极光广告sdk域名
 
 #Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 #License: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
@@ -268,6 +268,7 @@ DOMAIN,bianxian.com,reject
 DOMAIN,bid.shanghailingye.cn,reject
 DOMAIN,bj-td-menta-01-callback.advlion.com,reject
 DOMAIN,bj.ad.track.66mobi.com,reject
+DOMAIN,bjuser.jpush.cn,reject
 DOMAIN,boost-cmp.hismarttv.com,reject
 DOMAIN,bootpreload.uve.weibo.com,reject
 DOMAIN,bootrealtime.uve.weibo.com,reject
@@ -298,6 +299,8 @@ DOMAIN,cdn.chinaliftoff-creatives.io,reject
 DOMAIN,cdn.hpplay.com.cn,reject
 DOMAIN,cdn.iads.unitychina.cn,reject
 DOMAIN,cdn.liftoff-creatives.io,reject
+DOMAIN,ce3e75d5-ipv6.jpush.cn,reject
+DOMAIN,ce3e75d5.jpush.cn,reject
 DOMAIN,cfg.imtt.qq.com,reject
 DOMAIN,chat1.jd.com,reject
 DOMAIN,cheka.biz.weibo.com,reject
@@ -315,6 +318,7 @@ DOMAIN,commercial.shouji.360.cn,reject
 DOMAIN,conf.hpplay.cn,reject
 DOMAIN,config.chsmarttv.com,reject
 DOMAIN,config.inmobi.com,reject
+DOMAIN,config.jpush.cn,reject
 DOMAIN,config.unityads.unity3d.com,reject
 DOMAIN,cpc-service-square.aiclk.com,reject
 DOMAIN,cpro.baidustatic.com,reject
@@ -410,6 +414,7 @@ DOMAIN,iadsdk.apple.com,reject
 DOMAIN,ifs.tanx.com,reject
 DOMAIN,ii.gdt.qq.com,reject
 DOMAIN,im-x.jd.com,reject
+DOMAIN,im64.jpush.cn,reject
 DOMAIN,image-ad.sm.cn,reject
 DOMAIN,image.hpplay.cn,reject
 DOMAIN,images.outbrainimg.com,reject
@@ -426,9 +431,7 @@ DOMAIN,init.supersonicads.com,reject
 DOMAIN,inner-hw.huazirc.com,reject
 DOMAIN,irc.qubiankeji.com,reject
 DOMAIN,iyfbodn.com,reject
-DOMAIN,jiguang.cn,reject
 DOMAIN,jp.ad.gameley.com,reject
-DOMAIN,jpush.cn,reject
 DOMAIN,jpush.html5.qq.com,reject
 DOMAIN,jpush.io,reject
 DOMAIN,kadmimage.biz.weibo.com,reject
@@ -578,6 +581,7 @@ DOMAIN,rt.applvn.com,reject
 DOMAIN,rtb.adxsenmeng.com,reject
 DOMAIN,rtb.voiceads.cn,reject
 DOMAIN,s.amazon-adsystem.com,reject
+DOMAIN,s.jpush.cn,reject
 DOMAIN,s1.cdn-sg.advlion.com,reject
 DOMAIN,s8t.teads.tv,reject
 DOMAIN,saad.ms.zhangyue.net,reject
@@ -632,6 +636,7 @@ DOMAIN,sf3-fe-tos.pglstatp-toutiao.com,reject
 DOMAIN,sf6-fe-tos.pglstatp-toutiao.com,reject
 DOMAIN,sh.jd.com,reject
 DOMAIN,sigmob.com,reject
+DOMAIN,sis-ipv6.jpush.cn,reject
 DOMAIN,skdisplay.jd.com,reject
 DOMAIN,sl.hpplay.cn,reject
 DOMAIN,slb-p2p.vcloud.ks-live.com,reject
@@ -639,6 +644,8 @@ DOMAIN,smad.ms.zhangyue.net,reject
 DOMAIN,smartad.10010.com,reject
 DOMAIN,sms.ads.oppomobile.com,reject
 DOMAIN,ssapi.anythinktech.com,reject
+DOMAIN,ssp-sdk-api.jiguang.cn,reject
+DOMAIN,ssp-sdk-status.jiguang.cn,reject
 DOMAIN,ssp.cloooud.com,reject
 DOMAIN,staging-notify.sec.miui.com,reject
 DOMAIN,static-s.iqiyi.com,reject
@@ -646,6 +653,8 @@ DOMAIN,static.ads-twitter.com,reject
 DOMAIN,static.fancyapi.com,reject
 DOMAIN,statichf.shihuocdn.cn,reject
 DOMAIN,statics.woozooo.com,reject
+DOMAIN,stats-ipv6.jpush.cn,reject
+DOMAIN,stats.jpush.cn,reject
 DOMAIN,stg-data.ads.heytapmobi.com,reject
 DOMAIN,stun.hitv.com,reject
 DOMAIN,sugar.zhihu.com,reject
@@ -704,6 +713,7 @@ DOMAIN,tracelog-debug.aiclk.com,reject
 DOMAIN,tracelog-debug.qquanquan.com,reject
 DOMAIN,tracelog-debug.yunxish.com,reject
 DOMAIN,tracking-adnet.vivo.com.cn,reject
+DOMAIN,tsis.jpush.cn,reject
 DOMAIN,tstatic.66mobi.com,reject
 DOMAIN,tuiguang.meitu.com,reject
 DOMAIN,tvapp.hpplay.cn,reject
@@ -721,6 +731,7 @@ DOMAIN,update0.aiclk.com,reject
 DOMAIN,upgrade-update.hismarttv.com,reject
 DOMAIN,uranus.jd.com,reject
 DOMAIN,us.l.qq.com,reject
+DOMAIN,user.jpush.cn,reject
 DOMAIN,usr-api.aiclk.com,reject
 DOMAIN,v.110route.cn,reject
 DOMAIN,v.adintl.cn,reject

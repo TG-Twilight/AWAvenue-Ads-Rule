@@ -1,9 +1,9 @@
 #Title: AWAvenue Ads Rule
 #--------------------------------------
-#Total lines: 2018
+#Total lines: 2040
 #Version: 1.8.0-release
-#Update time: 2026-12-29 02:52:01 UTC+8
-#Update content: 新增拦截京x、淘x广告监测与隐私上报域名
+#Update time: 2026-12-30 22:03:39 UTC+8
+#Update content: 细分拦截极光广告sdk域名
 
 #Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 #License: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
@@ -589,6 +589,8 @@
 :: bj-td-menta-01-callback.advlion.com
 0.0.0.0 bj.ad.track.66mobi.com
 :: bj.ad.track.66mobi.com
+0.0.0.0 bjuser.jpush.cn
+:: bjuser.jpush.cn
 0.0.0.0 books-analytics-events.apple.com
 :: books-analytics-events.apple.com
 0.0.0.0 boost-cmp.hismarttv.com
@@ -659,6 +661,10 @@
 :: cdn.liftoff-creatives.io
 0.0.0.0 cdn.ynuf.aliapp.org
 :: cdn.ynuf.aliapp.org
+0.0.0.0 ce3e75d5-ipv6.jpush.cn
+:: ce3e75d5-ipv6.jpush.cn
+0.0.0.0 ce3e75d5.jpush.cn
+:: ce3e75d5.jpush.cn
 0.0.0.0 cfg.imtt.qq.com
 :: cfg.imtt.qq.com
 0.0.0.0 chat1.jd.com
@@ -711,6 +717,8 @@
 :: config.chsmarttv.com
 0.0.0.0 config.inmobi.com
 :: config.inmobi.com
+0.0.0.0 config.jpush.cn
+:: config.jpush.cn
 0.0.0.0 config.unityads.unity3d.com
 :: config.unityads.unity3d.com
 0.0.0.0 cpc-service-square.aiclk.com
@@ -973,6 +981,8 @@
 :: ii.gdt.qq.com
 0.0.0.0 im-x.jd.com
 :: im-x.jd.com
+0.0.0.0 im64.jpush.cn
+:: im64.jpush.cn
 0.0.0.0 image-ad.sm.cn
 :: image-ad.sm.cn
 0.0.0.0 image.hpplay.cn
@@ -1019,12 +1029,8 @@
 :: iyfbodn.com
 0.0.0.0 janapi.jd.com
 :: janapi.jd.com
-0.0.0.0 jiguang.cn
-:: jiguang.cn
 0.0.0.0 jp.ad.gameley.com
 :: jp.ad.gameley.com
-0.0.0.0 jpush.cn
-:: jpush.cn
 0.0.0.0 jpush.html5.qq.com
 :: jpush.html5.qq.com
 0.0.0.0 jpush.io
@@ -1481,6 +1487,8 @@
 :: rtb.voiceads.cn
 0.0.0.0 s.amazon-adsystem.com
 :: s.amazon-adsystem.com
+0.0.0.0 s.jpush.cn
+:: s.jpush.cn
 0.0.0.0 s1.cdn-sg.advlion.com
 :: s1.cdn-sg.advlion.com
 0.0.0.0 s8t.teads.tv
@@ -1607,6 +1615,8 @@
 :: shouji.sogou.com
 0.0.0.0 sigmob.com
 :: sigmob.com
+0.0.0.0 sis-ipv6.jpush.cn
+:: sis-ipv6.jpush.cn
 0.0.0.0 skdisplay.jd.com
 :: skdisplay.jd.com
 0.0.0.0 sl.hpplay.cn
@@ -1627,6 +1637,10 @@
 :: snowflake.qq.com
 0.0.0.0 ssapi.anythinktech.com
 :: ssapi.anythinktech.com
+0.0.0.0 ssp-sdk-api.jiguang.cn
+:: ssp-sdk-api.jiguang.cn
+0.0.0.0 ssp-sdk-status.jiguang.cn
+:: ssp-sdk-status.jiguang.cn
 0.0.0.0 ssp.cloooud.com
 :: ssp.cloooud.com
 0.0.0.0 staging-notify.sec.miui.com
@@ -1645,6 +1659,10 @@
 :: statichf.shihuocdn.cn
 0.0.0.0 statics.woozooo.com
 :: statics.woozooo.com
+0.0.0.0 stats-ipv6.jpush.cn
+:: stats-ipv6.jpush.cn
+0.0.0.0 stats.jpush.cn
+:: stats.jpush.cn
 0.0.0.0 stats.wp.com
 :: stats.wp.com
 0.0.0.0 statsigapi.net
@@ -1799,6 +1817,8 @@
 :: tracking.miui.com
 0.0.0.0 tracking.rus.miui.com
 :: tracking.rus.miui.com
+0.0.0.0 tsis.jpush.cn
+:: tsis.jpush.cn
 0.0.0.0 tstatic.66mobi.com
 :: tstatic.66mobi.com
 0.0.0.0 tuiguang.meitu.com
@@ -1869,6 +1889,8 @@
 :: uranus.jd.com
 0.0.0.0 us.l.qq.com
 :: us.l.qq.com
+0.0.0.0 user.jpush.cn
+:: user.jpush.cn
 0.0.0.0 usr-api.aiclk.com
 :: usr-api.aiclk.com
 0.0.0.0 utoken.umeng.com

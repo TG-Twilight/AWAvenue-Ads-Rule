@@ -1,9 +1,9 @@
 #Title: AWAvenue Ads Rule (No.Unwelcome)
 #--------------------------------------
-#Total lines: 916
+#Total lines: 918
 #Version: 1.8.0-release
-#Update time: 2026-12-29 02:52:01 UTC+8
-#Update content: 新增拦截京x、淘x广告监测与隐私上报域名
+#Update time: 2026-12-30 22:03:39 UTC+8
+#Update content: 细分拦截极光广告sdk域名
 
 #Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 #License: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
@@ -746,6 +746,8 @@ payload:
   - 'sngmta.qq.com'
   - 'snowflake.qq.com'
   - 'ssapi.anythinktech.com'
+  - 'ssp-sdk-api.jiguang.cn'
+  - 'ssp-sdk-status.jiguang.cn'
   - 'ssp.cloooud.com'
   - 'stat.dongqiudi.com'
   - 'stat.y.qq.com'

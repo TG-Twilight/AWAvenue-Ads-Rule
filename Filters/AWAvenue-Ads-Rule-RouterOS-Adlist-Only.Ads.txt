@@ -1,9 +1,9 @@
 #Title: AWAvenue Ads Rule (Only.Ads)
 #--------------------------------------
-#Total lines: 1352
+#Total lines: 1356
 #Version: 1.8.0-release
-#Update time: 2026-12-29 02:52:01 UTC+8
-#Update content: 新增拦截京x、淘x广告监测与隐私上报域名
+#Update time: 2026-12-30 22:03:39 UTC+8
+#Update content: 细分拦截极光广告sdk域名
 
 #Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 #License: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
@@ -1123,6 +1123,10 @@
 :: sms.ads.oppomobile.com
 0.0.0.0 ssapi.anythinktech.com
 :: ssapi.anythinktech.com
+0.0.0.0 ssp-sdk-api.jiguang.cn
+:: ssp-sdk-api.jiguang.cn
+0.0.0.0 ssp-sdk-status.jiguang.cn
+:: ssp-sdk-status.jiguang.cn
 0.0.0.0 ssp.cloooud.com
 :: ssp.cloooud.com
 0.0.0.0 static-s.iqiyi.com

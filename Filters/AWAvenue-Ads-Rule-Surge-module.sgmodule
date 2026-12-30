@@ -1,5 +1,5 @@
 #!name=AWAvenue Ads Rule
-#!desc=Update time: 2026-12-29 02:52:01 UTC+8\nHomepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
+#!desc=Update time: 2026-12-30 22:03:39 UTC+8\nHomepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 #!category=广告拦截
 #!author=TG-Twilight[https://github.com/TG-Twilight]
 #!icon=https://avatars.githubusercontent.com/u/121682528?s=144
@@ -303,6 +303,7 @@ DOMAIN,bianxian.com,REJECT,extended-matching,pre-matching
 DOMAIN,bid.shanghailingye.cn,REJECT,extended-matching,pre-matching
 DOMAIN,bj-td-menta-01-callback.advlion.com,REJECT,extended-matching,pre-matching
 DOMAIN,bj.ad.track.66mobi.com,REJECT,extended-matching,pre-matching
+DOMAIN,bjuser.jpush.cn,REJECT,extended-matching,pre-matching
 DOMAIN,books-analytics-events.apple.com,REJECT,extended-matching,pre-matching
 DOMAIN,boost-cmp.hismarttv.com,REJECT,extended-matching,pre-matching
 DOMAIN,bootpreload.uve.weibo.com,REJECT,extended-matching,pre-matching
@@ -338,6 +339,8 @@ DOMAIN,cdn.hpplay.com.cn,REJECT,extended-matching,pre-matching
 DOMAIN,cdn.iads.unitychina.cn,REJECT,extended-matching,pre-matching
 DOMAIN,cdn.liftoff-creatives.io,REJECT,extended-matching,pre-matching
 DOMAIN,cdn.ynuf.aliapp.org,REJECT,extended-matching,pre-matching
+DOMAIN,ce3e75d5-ipv6.jpush.cn,REJECT,extended-matching,pre-matching
+DOMAIN,ce3e75d5.jpush.cn,REJECT,extended-matching,pre-matching
 DOMAIN,cfg.imtt.qq.com,REJECT,extended-matching,pre-matching
 DOMAIN,chat1.jd.com,REJECT,extended-matching,pre-matching
 DOMAIN,cheka.biz.weibo.com,REJECT,extended-matching,pre-matching
@@ -364,6 +367,7 @@ DOMAIN,commercial.shouji.360.cn,REJECT,extended-matching,pre-matching
 DOMAIN,conf.hpplay.cn,REJECT,extended-matching,pre-matching
 DOMAIN,config.chsmarttv.com,REJECT,extended-matching,pre-matching
 DOMAIN,config.inmobi.com,REJECT,extended-matching,pre-matching
+DOMAIN,config.jpush.cn,REJECT,extended-matching,pre-matching
 DOMAIN,config.unityads.unity3d.com,REJECT,extended-matching,pre-matching
 DOMAIN,cpc-service-square.aiclk.com,REJECT,extended-matching,pre-matching
 DOMAIN,cpro.baidustatic.com,REJECT,extended-matching,pre-matching
@@ -494,6 +498,7 @@ DOMAIN,ifacelog.iqiyi.com,REJECT,extended-matching,pre-matching
 DOMAIN,ifs.tanx.com,REJECT,extended-matching,pre-matching
 DOMAIN,ii.gdt.qq.com,REJECT,extended-matching,pre-matching
 DOMAIN,im-x.jd.com,REJECT,extended-matching,pre-matching
+DOMAIN,im64.jpush.cn,REJECT,extended-matching,pre-matching
 DOMAIN,image-ad.sm.cn,REJECT,extended-matching,pre-matching
 DOMAIN,image.hpplay.cn,REJECT,extended-matching,pre-matching
 DOMAIN,images.outbrainimg.com,REJECT,extended-matching,pre-matching
@@ -517,9 +522,7 @@ DOMAIN,irc.qubiankeji.com,REJECT,extended-matching,pre-matching
 DOMAIN,ixav-cse.avlyun.com,REJECT,extended-matching,pre-matching
 DOMAIN,iyfbodn.com,REJECT,extended-matching,pre-matching
 DOMAIN,janapi.jd.com,REJECT,extended-matching,pre-matching
-DOMAIN,jiguang.cn,REJECT,extended-matching,pre-matching
 DOMAIN,jp.ad.gameley.com,REJECT,extended-matching,pre-matching
-DOMAIN,jpush.cn,REJECT,extended-matching,pre-matching
 DOMAIN,jpush.html5.qq.com,REJECT,extended-matching,pre-matching
 DOMAIN,jpush.io,REJECT,extended-matching,pre-matching
 DOMAIN,jswebcollects.kugou.com,REJECT,extended-matching,pre-matching
@@ -748,6 +751,7 @@ DOMAIN,rt.applvn.com,REJECT,extended-matching,pre-matching
 DOMAIN,rtb.adxsenmeng.com,REJECT,extended-matching,pre-matching
 DOMAIN,rtb.voiceads.cn,REJECT,extended-matching,pre-matching
 DOMAIN,s.amazon-adsystem.com,REJECT,extended-matching,pre-matching
+DOMAIN,s.jpush.cn,REJECT,extended-matching,pre-matching
 DOMAIN,s1.cdn-sg.advlion.com,REJECT,extended-matching,pre-matching
 DOMAIN,s8t.teads.tv,REJECT,extended-matching,pre-matching
 DOMAIN,saad.ms.zhangyue.net,REJECT,extended-matching,pre-matching
@@ -811,6 +815,7 @@ DOMAIN,shihuo-new.log.shihuocdn.cn,REJECT,extended-matching,pre-matching
 DOMAIN,shihuo.log.shihuocdn.cn,REJECT,extended-matching,pre-matching
 DOMAIN,shouji.sogou.com,REJECT,extended-matching,pre-matching
 DOMAIN,sigmob.com,REJECT,extended-matching,pre-matching
+DOMAIN,sis-ipv6.jpush.cn,REJECT,extended-matching,pre-matching
 DOMAIN,skdisplay.jd.com,REJECT,extended-matching,pre-matching
 DOMAIN,sl.hpplay.cn,REJECT,extended-matching,pre-matching
 DOMAIN,slb-p2p.vcloud.ks-live.com,REJECT,extended-matching,pre-matching
@@ -821,6 +826,8 @@ DOMAIN,sms.ads.oppomobile.com,REJECT,extended-matching,pre-matching
 DOMAIN,sngmta.qq.com,REJECT,extended-matching,pre-matching
 DOMAIN,snowflake.qq.com,REJECT,extended-matching,pre-matching
 DOMAIN,ssapi.anythinktech.com,REJECT,extended-matching,pre-matching
+DOMAIN,ssp-sdk-api.jiguang.cn,REJECT,extended-matching,pre-matching
+DOMAIN,ssp-sdk-status.jiguang.cn,REJECT,extended-matching,pre-matching
 DOMAIN,ssp.cloooud.com,REJECT,extended-matching,pre-matching
 DOMAIN,staging-notify.sec.miui.com,REJECT,extended-matching,pre-matching
 DOMAIN,stat.dongqiudi.com,REJECT,extended-matching,pre-matching
@@ -830,6 +837,8 @@ DOMAIN,static.ads-twitter.com,REJECT,extended-matching,pre-matching
 DOMAIN,static.fancyapi.com,REJECT,extended-matching,pre-matching
 DOMAIN,statichf.shihuocdn.cn,REJECT,extended-matching,pre-matching
 DOMAIN,statics.woozooo.com,REJECT,extended-matching,pre-matching
+DOMAIN,stats-ipv6.jpush.cn,REJECT,extended-matching,pre-matching
+DOMAIN,stats.jpush.cn,REJECT,extended-matching,pre-matching
 DOMAIN,stats.wp.com,REJECT,extended-matching,pre-matching
 DOMAIN,statsigapi.net,REJECT,extended-matching,pre-matching
 DOMAIN,stg-data.ads.heytapmobi.com,REJECT,extended-matching,pre-matching
@@ -907,6 +916,7 @@ DOMAIN,tracker.gitee.com,REJECT,extended-matching,pre-matching
 DOMAIN,tracking-adnet.vivo.com.cn,REJECT,extended-matching,pre-matching
 DOMAIN,tracking.miui.com,REJECT,extended-matching,pre-matching
 DOMAIN,tracking.rus.miui.com,REJECT,extended-matching,pre-matching
+DOMAIN,tsis.jpush.cn,REJECT,extended-matching,pre-matching
 DOMAIN,tstatic.66mobi.com,REJECT,extended-matching,pre-matching
 DOMAIN,tuiguang.meitu.com,REJECT,extended-matching,pre-matching
 DOMAIN,tvapp.hpplay.cn,REJECT,extended-matching,pre-matching
@@ -941,6 +951,7 @@ DOMAIN,update0.aiclk.com,REJECT,extended-matching,pre-matching
 DOMAIN,upgrade-update.hismarttv.com,REJECT,extended-matching,pre-matching
 DOMAIN,uranus.jd.com,REJECT,extended-matching,pre-matching
 DOMAIN,us.l.qq.com,REJECT,extended-matching,pre-matching
+DOMAIN,user.jpush.cn,REJECT,extended-matching,pre-matching
 DOMAIN,usr-api.aiclk.com,REJECT,extended-matching,pre-matching
 DOMAIN,utoken.umeng.com,REJECT,extended-matching,pre-matching
 DOMAIN,v.110route.cn,REJECT,extended-matching,pre-matching

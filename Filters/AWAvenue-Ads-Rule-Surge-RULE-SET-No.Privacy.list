@@ -1,9 +1,9 @@
 #Title: AWAvenue Ads Rule (No.Privacy)
 #--------------------------------------
-#Total lines: 796
+#Total lines: 807
 #Version: 1.8.0-release
-#Update time: 2026-12-29 02:52:01 UTC+8
-#Update content: 新增拦截京x、淘x广告监测与隐私上报域名
+#Update time: 2026-12-30 22:03:39 UTC+8
+#Update content: 细分拦截极光广告sdk域名
 
 #Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 #License: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
@@ -268,6 +268,7 @@ DOMAIN,bianxian.com
 DOMAIN,bid.shanghailingye.cn
 DOMAIN,bj-td-menta-01-callback.advlion.com
 DOMAIN,bj.ad.track.66mobi.com
+DOMAIN,bjuser.jpush.cn
 DOMAIN,boost-cmp.hismarttv.com
 DOMAIN,bootpreload.uve.weibo.com
 DOMAIN,bootrealtime.uve.weibo.com
@@ -298,6 +299,8 @@ DOMAIN,cdn.chinaliftoff-creatives.io
 DOMAIN,cdn.hpplay.com.cn
 DOMAIN,cdn.iads.unitychina.cn
 DOMAIN,cdn.liftoff-creatives.io
+DOMAIN,ce3e75d5-ipv6.jpush.cn
+DOMAIN,ce3e75d5.jpush.cn
 DOMAIN,cfg.imtt.qq.com
 DOMAIN,chat1.jd.com
 DOMAIN,cheka.biz.weibo.com
@@ -315,6 +318,7 @@ DOMAIN,commercial.shouji.360.cn
 DOMAIN,conf.hpplay.cn
 DOMAIN,config.chsmarttv.com
 DOMAIN,config.inmobi.com
+DOMAIN,config.jpush.cn
 DOMAIN,config.unityads.unity3d.com
 DOMAIN,cpc-service-square.aiclk.com
 DOMAIN,cpro.baidustatic.com
@@ -410,6 +414,7 @@ DOMAIN,iadsdk.apple.com
 DOMAIN,ifs.tanx.com
 DOMAIN,ii.gdt.qq.com
 DOMAIN,im-x.jd.com
+DOMAIN,im64.jpush.cn
 DOMAIN,image-ad.sm.cn
 DOMAIN,image.hpplay.cn
 DOMAIN,images.outbrainimg.com
@@ -426,9 +431,7 @@ DOMAIN,init.supersonicads.com
 DOMAIN,inner-hw.huazirc.com
 DOMAIN,irc.qubiankeji.com
 DOMAIN,iyfbodn.com
-DOMAIN,jiguang.cn
 DOMAIN,jp.ad.gameley.com
-DOMAIN,jpush.cn
 DOMAIN,jpush.html5.qq.com
 DOMAIN,jpush.io
 DOMAIN,kadmimage.biz.weibo.com
@@ -578,6 +581,7 @@ DOMAIN,rt.applvn.com
 DOMAIN,rtb.adxsenmeng.com
 DOMAIN,rtb.voiceads.cn
 DOMAIN,s.amazon-adsystem.com
+DOMAIN,s.jpush.cn
 DOMAIN,s1.cdn-sg.advlion.com
 DOMAIN,s8t.teads.tv
 DOMAIN,saad.ms.zhangyue.net
@@ -632,6 +636,7 @@ DOMAIN,sf3-fe-tos.pglstatp-toutiao.com
 DOMAIN,sf6-fe-tos.pglstatp-toutiao.com
 DOMAIN,sh.jd.com
 DOMAIN,sigmob.com
+DOMAIN,sis-ipv6.jpush.cn
 DOMAIN,skdisplay.jd.com
 DOMAIN,sl.hpplay.cn
 DOMAIN,slb-p2p.vcloud.ks-live.com
@@ -639,6 +644,8 @@ DOMAIN,smad.ms.zhangyue.net
 DOMAIN,smartad.10010.com
 DOMAIN,sms.ads.oppomobile.com
 DOMAIN,ssapi.anythinktech.com
+DOMAIN,ssp-sdk-api.jiguang.cn
+DOMAIN,ssp-sdk-status.jiguang.cn
 DOMAIN,ssp.cloooud.com
 DOMAIN,staging-notify.sec.miui.com
 DOMAIN,static-s.iqiyi.com
@@ -646,6 +653,8 @@ DOMAIN,static.ads-twitter.com
 DOMAIN,static.fancyapi.com
 DOMAIN,statichf.shihuocdn.cn
 DOMAIN,statics.woozooo.com
+DOMAIN,stats-ipv6.jpush.cn
+DOMAIN,stats.jpush.cn
 DOMAIN,stg-data.ads.heytapmobi.com
 DOMAIN,stun.hitv.com
 DOMAIN,sugar.zhihu.com
@@ -704,6 +713,7 @@ DOMAIN,tracelog-debug.aiclk.com
 DOMAIN,tracelog-debug.qquanquan.com
 DOMAIN,tracelog-debug.yunxish.com
 DOMAIN,tracking-adnet.vivo.com.cn
+DOMAIN,tsis.jpush.cn
 DOMAIN,tstatic.66mobi.com
 DOMAIN,tuiguang.meitu.com
 DOMAIN,tvapp.hpplay.cn
@@ -721,6 +731,7 @@ DOMAIN,update0.aiclk.com
 DOMAIN,upgrade-update.hismarttv.com
 DOMAIN,uranus.jd.com
 DOMAIN,us.l.qq.com
+DOMAIN,user.jpush.cn
 DOMAIN,usr-api.aiclk.com
 DOMAIN,v.110route.cn
 DOMAIN,v.adintl.cn
