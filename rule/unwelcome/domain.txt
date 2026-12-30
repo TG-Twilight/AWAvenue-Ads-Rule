@@ -9,10 +9,14 @@ apd-pcdnwxstat.teg.tencent-cloud.net
 appcfg.v.qq.com
 aspect-upush.umeng.com
 bdcdncnc.inter.71edge.com
+bjuser.jpush.cn
 browsercfg-drcn.cloud.dbankcloud.cn
 cdn-plugin-sync-upgrade-juui.hismarttv.com
+ce3e75d5-ipv6.jpush.cn
+ce3e75d5.jpush.cn
 cfg.imtt.qq.com
 chat1.jd.com
+config.jpush.cn
 dm.toutiao.com
 domain.aishengji.com
 download.changhong.upgrade2.huan.tv
@@ -31,9 +35,8 @@ httpdns.bcelive.com
 httpdns.ocloud.oppomobile.com
 hw-p2p-pull.video-voip.com
 hw-p2p.pull.yximgs.com
+im64.jpush.cn
 imdns.hpplay.cn
-jiguang.cn
-jpush.cn
 jpush.html5.qq.com
 jpush.io
 ks-p2p-v2.pull.yximgs.com
@@ -56,6 +59,7 @@ pkoplink.com
 policy.video.ptqy.gitv.tv
 qn-cdnfile1pcdn.msstatic.com
 rms-drcn.platform.dbankcloud.cn
+s.jpush.cn
 saas.hpplay.cn
 saxysec.com
 sdk-ab-config.qquanquan.com
@@ -63,8 +67,11 @@ sdkconf.avlyun.com
 sdkoptedge.chinanetcenter.com
 seeds-sina.xycdn.com
 service.changhong.upgrade2.huan.tv
+sis-ipv6.jpush.cn
 slb-p2p.vcloud.ks-live.com
 staging-notify.sec.miui.com
+stats-ipv6.jpush.cn
+stats.jpush.cn
 stun.hitv.com
 szbdyd.com
 tmfmazu-wangka.m.qq.com
@@ -83,6 +90,7 @@ tnc3-bjlgy.bytedance.com
 tnc3-bjlgy.snssdk.com
 tnc3-bjlgy.toutiaoapi.com
 tpa-hcdn.iqiyi.com
+tsis.jpush.cn
 tx-kmpaudio.pull.yximgs.com
 tx-p2p-pull.live-voip.com
 tx-p2p-v2.pull.yximgs.com
@@ -91,6 +99,7 @@ update.avlyun.sec.miui.com
 update.lejiao.tv
 upgrade-update.hismarttv.com
 uranus.jd.com
+user.jpush.cn
 w1.askwai.com
 w1.gskwai.com
 w1.kskwai.com
